@@ -1,0 +1,4418 @@
+[
+  {
+    "codigo": "05001",
+    "descripcion": "MEDELLÍN"
+  },
+  {
+    "codigo": "05002",
+    "descripcion": "ABEJORRAL"
+  },
+  {
+    "codigo": "05004",
+    "descripcion": "ABRIAQUÍ"
+  },
+  {
+    "codigo": "05021",
+    "descripcion": "ALEJANDRÍA"
+  },
+  {
+    "codigo": "05030",
+    "descripcion": "AMAGÁ"
+  },
+  {
+    "codigo": "05031",
+    "descripcion": "AMALFI"
+  },
+  {
+    "codigo": "05034",
+    "descripcion": "ANDES"
+  },
+  {
+    "codigo": "05036",
+    "descripcion": "ANGELÓPOLIS"
+  },
+  {
+    "codigo": "05038",
+    "descripcion": "ANGOSTURA"
+  },
+  {
+    "codigo": "05038",
+    "descripcion": "ANORÍ"
+  },
+  {
+    "codigo": "05042",
+    "descripcion": "SANTAFÉ DE ANTIOQUIA"
+  },
+  {
+    "codigo": "05044",
+    "descripcion": "ANZA"
+  },
+  {
+    "codigo": "05045",
+    "descripcion": "APARTADÓ"
+  },
+  {
+    "codigo": "05051",
+    "descripcion": "ARBOLETES"
+  },
+  {
+    "codigo": "05055",
+    "descripcion": "ARGELIA"
+  },
+  {
+    "codigo": "05059",
+    "descripcion": "ARMENIA"
+  },
+  {
+    "codigo": "05079",
+    "descripcion": "BARBOSA"
+  },
+  {
+    "codigo": "05086",
+    "descripcion": "BELMIRA"
+  },
+  {
+    "codigo": "05088",
+    "descripcion": "BELLO"
+  },
+  {
+    "codigo": "05091",
+    "descripcion": "BETANIA"
+  },
+  {
+    "codigo": "05093",
+    "descripcion": "BETULIA"
+  },
+  {
+    "codigo": "05101",
+    "descripcion": "CIUDAD BOLÍVAR"
+  },
+  {
+    "codigo": "05107",
+    "descripcion": "BRICEÑO"
+  },
+  {
+    "codigo": "05113",
+    "descripcion": "BURITICÁ"
+  },
+  {
+    "codigo": "05120",
+    "descripcion": "CÁCERES"
+  },
+  {
+    "codigo": "05125",
+    "descripcion": "CAICEDO"
+  },
+  {
+    "codigo": "05129",
+    "descripcion": "CALDAS"
+  },
+  {
+    "codigo": "05134",
+    "descripcion": "CAMPAMENTO"
+  },
+  {
+    "codigo": "05138",
+    "descripcion": "CAÑASGORDAS"
+  },
+  {
+    "codigo": "05142",
+    "descripcion": "CARACOLÍ"
+  },
+  {
+    "codigo": "05145",
+    "descripcion": "CARAMANTA"
+  },
+  {
+    "codigo": "05147",
+    "descripcion": "CAREPA"
+  },
+  {
+    "codigo": "05148",
+    "descripcion": "EL CARMEN DE VIBORAL"
+  },
+  {
+    "codigo": "05150",
+    "descripcion": "CAROLINA"
+  },
+  {
+    "codigo": "05154",
+    "descripcion": "CAUCASIA Códigos"
+  },
+  {
+    "codigo": "05172",
+    "descripcion": "CHIGORODÓ Municipios"
+  },
+  {
+    "codigo": "05190",
+    "descripcion": "CISNEROS"
+  },
+  {
+    "codigo": "05197",
+    "descripcion": "COCORNÁ"
+  },
+  {
+    "codigo": "05206",
+    "descripcion": "CONCEPCIÓN"
+  },
+  {
+    "codigo": "05212",
+    "descripcion": "COPACABANA"
+  },
+  {
+    "codigo": "05234",
+    "descripcion": "DABEIBA"
+  },
+  {
+    "codigo": "05237",
+    "descripcion": "DON MATÍAS"
+  },
+  {
+    "codigo": "05238",
+    "descripcion": "EBÉJICO"
+  },
+  {
+    "codigo": "05250",
+    "descripcion": "EL BAGRE"
+  },
+  {
+    "codigo": "05264",
+    "descripcion": "ENTRERRIOS"
+  },
+  {
+    "codigo": "05266",
+    "descripcion": "ENVIGADO"
+  },
+  {
+    "codigo": "05282",
+    "descripcion": "FREDONIA"
+  },
+  {
+    "codigo": "05284",
+    "descripcion": "FRONTINO"
+  },
+  {
+    "codigo": "05306",
+    "descripcion": "GIRALDO"
+  },
+  {
+    "codigo": "05308",
+    "descripcion": "GIRARDOTA"
+  },
+  {
+    "codigo": "05310",
+    "descripcion": "GÓMEZ PLATA"
+  },
+  {
+    "codigo": "05313",
+    "descripcion": "GRANADA"
+  },
+  {
+    "codigo": "05315",
+    "descripcion": "GUADALUPE"
+  },
+  {
+    "codigo": "05318",
+    "descripcion": "GUARNE"
+  },
+  {
+    "codigo": "05321",
+    "descripcion": "GUATAPE"
+  },
+  {
+    "codigo": "05347",
+    "descripcion": "HELICONIA"
+  },
+  {
+    "codigo": "05353",
+    "descripcion": "HISPANIA"
+  },
+  {
+    "codigo": "05360",
+    "descripcion": "ITAGUI"
+  },
+  {
+    "codigo": "05361",
+    "descripcion": "ITUANGO"
+  },
+  {
+    "codigo": "05364",
+    "descripcion": "JARDÍN"
+  },
+  {
+    "codigo": "05368",
+    "descripcion": "JERICÓ"
+  },
+  {
+    "codigo": "05376",
+    "descripcion": "LA CEJA"
+  },
+  {
+    "codigo": "05380",
+    "descripcion": "LA ESTRELLA"
+  },
+  {
+    "codigo": "05390",
+    "descripcion": "LA PINTADA"
+  },
+  {
+    "codigo": "05380",
+    "descripcion": "LA UNIÓN"
+  },
+  {
+    "codigo": "05411",
+    "descripcion": "LIBORINA"
+  },
+  {
+    "codigo": "05425",
+    "descripcion": "MACEO"
+  },
+  {
+    "codigo": "05438",
+    "descripcion": "MARINILLA"
+  },
+  {
+    "codigo": "05467",
+    "descripcion": "MONTEBELLO"
+  },
+  {
+    "codigo": "05475",
+    "descripcion": "MURINDÓ"
+  },
+  {
+    "codigo": "05480",
+    "descripcion": "MUTATÁ"
+  },
+  {
+    "codigo": "05483",
+    "descripcion": "NARIÑO"
+  },
+  {
+    "codigo": "05490",
+    "descripcion": "NECOCLÍ"
+  },
+  {
+    "codigo": "05495",
+    "descripcion": "NECHÍ"
+  },
+  {
+    "codigo": "05501",
+    "descripcion": "OLAYA"
+  },
+  {
+    "codigo": "05541",
+    "descripcion": "PEÑOL"
+  },
+  {
+    "codigo": "05543",
+    "descripcion": "PEQUE"
+  },
+  {
+    "codigo": "05576",
+    "descripcion": "PUEBLORRICO"
+  },
+  {
+    "codigo": "05579",
+    "descripcion": "PUERTO BERRÍO"
+  },
+  {
+    "codigo": "05585",
+    "descripcion": "PUERTO NARE"
+  },
+  {
+    "codigo": "05591",
+    "descripcion": "PUERTO TRIUNFO"
+  },
+  {
+    "codigo": "05604",
+    "descripcion": "REMEDIOS"
+  },
+  {
+    "codigo": "05607",
+    "descripcion": "RETIRO"
+  },
+  {
+    "codigo": "05615",
+    "descripcion": "RIONEGRO"
+  },
+  {
+    "codigo": "05628",
+    "descripcion": "SABANALARGA"
+  },
+  {
+    "codigo": "05631",
+    "descripcion": "SABANETA"
+  },
+  {
+    "codigo": "05642",
+    "descripcion": "SALGAR"
+  },
+  {
+    "codigo": "05647",
+    "descripcion": "SAN ANDRÉS DE CUERQUÍA"
+  },
+  {
+    "codigo": "05649",
+    "descripcion": "SAN CARLOS"
+  },
+  {
+    "codigo": "05652",
+    "descripcion": "SAN FRANCISCO"
+  },
+  {
+    "codigo": "05656",
+    "descripcion": "SAN JERÓNIMO"
+  },
+  {
+    "codigo": "05658",
+    "descripcion": "SAN JOSÉ DE LA MONTAÑA"
+  },
+  {
+    "codigo": "05659",
+    "descripcion": "SAN JUAN DE URABÁ"
+  },
+  {
+    "codigo": "05660",
+    "descripcion": "SAN LUIS"
+  },
+  {
+    "codigo": "05664",
+    "descripcion": "SAN PEDRO"
+  },
+  {
+    "codigo": "05665",
+    "descripcion": "SAN PEDRO DE URABA"
+  },
+  {
+    "codigo": "05667",
+    "descripcion": "SAN RAFAEL"
+  },
+  {
+    "codigo": "05670",
+    "descripcion": "SAN ROQUE"
+  },
+  {
+    "codigo": "05674",
+    "descripcion": "SAN VICENTE"
+  },
+  {
+    "codigo": "05679",
+    "descripcion": "SANTA BÁRBARA"
+  },
+  {
+    "codigo": "05686",
+    "descripcion": "SANTA ROSA DE OSOS"
+  },
+  {
+    "codigo": "05690",
+    "descripcion": "SANTO DOMINGO"
+  },
+  {
+    "codigo": "05697",
+    "descripcion": "EL SANTUARIO"
+  },
+  {
+    "codigo": "05736",
+    "descripcion": "SEGOVIA"
+  },
+  {
+    "codigo": "05756",
+    "descripcion": "SONSON"
+  },
+  {
+    "codigo": "05761",
+    "descripcion": "SOPETRÁN"
+  },
+  {
+    "codigo": "05789",
+    "descripcion": "TÁMESIS"
+  },
+  {
+    "codigo": "05790",
+    "descripcion": "TARAZÁ"
+  },
+  {
+    "codigo": "05792",
+    "descripcion": "TARSO"
+  },
+  {
+    "codigo": "05809",
+    "descripcion": "TITIRIBÍ"
+  },
+  {
+    "codigo": "05819",
+    "descripcion": "TOLEDO"
+  },
+  {
+    "codigo": "05837",
+    "descripcion": "TURBO"
+  },
+  {
+    "codigo": "05842",
+    "descripcion": "URAMITA"
+  },
+  {
+    "codigo": "05847",
+    "descripcion": "URRAO Códigos"
+  },
+  {
+    "codigo": "05854",
+    "descripcion": "VALDIVIA Municipios"
+  },
+  {
+    "codigo": "05856",
+    "descripcion": "VALPARAÍSO"
+  },
+  {
+    "codigo": "05858",
+    "descripcion": "VEGACHÍ"
+  },
+  {
+    "codigo": "05861",
+    "descripcion": "VENECIA"
+  },
+  {
+    "codigo": "05885",
+    "descripcion": "YALÍ"
+  },
+  {
+    "codigo": "05887",
+    "descripcion": "YARUMAL"
+  },
+  {
+    "codigo": "05890",
+    "descripcion": "YOLOMBÓ"
+  },
+  {
+    "codigo": "05893",
+    "descripcion": "YONDÓ"
+  },
+  {
+    "codigo": "05895",
+    "descripcion": "ZARAGOZA"
+  },
+  {
+    "codigo": "08001",
+    "descripcion": "BARRANQUILLA"
+  },
+  {
+    "codigo": "08078",
+    "descripcion": "BARANOA"
+  },
+  {
+    "codigo": "08137",
+    "descripcion": "CAMPO DE LA CRUZ"
+  },
+  {
+    "codigo": "08141",
+    "descripcion": "CANDELARIA"
+  },
+  {
+    "codigo": "08296",
+    "descripcion": "GALAPA"
+  },
+  {
+    "codigo": "08372",
+    "descripcion": "JUAN DE ACOSTA"
+  },
+  {
+    "codigo": "08421",
+    "descripcion": "LURUACO"
+  },
+  {
+    "codigo": "08433",
+    "descripcion": "MALAMBO"
+  },
+  {
+    "codigo": "08436",
+    "descripcion": "MANATÍ"
+  },
+  {
+    "codigo": "08520",
+    "descripcion": "PALMAR DE VARELA"
+  },
+  {
+    "codigo": "08549",
+    "descripcion": "PIOJÓ"
+  },
+  {
+    "codigo": "08558",
+    "descripcion": "POLONUEVO"
+  },
+  {
+    "codigo": "08560",
+    "descripcion": "PONEDERA"
+  },
+  {
+    "codigo": "08573",
+    "descripcion": "PUERTO COLOMBIA"
+  },
+  {
+    "codigo": "08606",
+    "descripcion": "REPELÓN"
+  },
+  {
+    "codigo": "08634",
+    "descripcion": "SABANAGRANDE"
+  },
+  {
+    "codigo": "08638",
+    "descripcion": "SABANALARGA"
+  },
+  {
+    "codigo": "08675",
+    "descripcion": "SANTA LUCÍA"
+  },
+  {
+    "codigo": "08685",
+    "descripcion": "SANTO TOMÁS"
+  },
+  {
+    "codigo": "08758",
+    "descripcion": "SOLEDAD"
+  },
+  {
+    "codigo": "08770",
+    "descripcion": "SUAN"
+  },
+  {
+    "codigo": "08832",
+    "descripcion": "TUBARÁ"
+  },
+  {
+    "codigo": "08849",
+    "descripcion": "USIACURÍ"
+  },
+  {
+    "codigo": "11001",
+    "descripcion": "BOGOTÁ, D.C."
+  },
+  {
+    "codigo": "13001",
+    "descripcion": "CARTAGENA"
+  },
+  {
+    "codigo": "13006",
+    "descripcion": "ACHÍ"
+  },
+  {
+    "codigo": "13030",
+    "descripcion": "ALTOS DEL ROSARIO"
+  },
+  {
+    "codigo": "13042",
+    "descripcion": "ARENAL"
+  },
+  {
+    "codigo": "13052",
+    "descripcion": "ARJONA"
+  },
+  {
+    "codigo": "13062",
+    "descripcion": "ARROYOHONDO"
+  },
+  {
+    "codigo": "13074",
+    "descripcion": "BARRANCO DE LOBA"
+  },
+  {
+    "codigo": "13138",
+    "descripcion": "CALAMAR"
+  },
+  {
+    "codigo": "13160",
+    "descripcion": "CANTAGALLO"
+  },
+  {
+    "codigo": "13188",
+    "descripcion": "CICUCO"
+  },
+  {
+    "codigo": "13212",
+    "descripcion": "CÓRDOBA"
+  },
+  {
+    "codigo": "13222",
+    "descripcion": "CLEMENCIA"
+  },
+  {
+    "codigo": "13244",
+    "descripcion": "EL CARMEN DE BOLÍVAR"
+  },
+  {
+    "codigo": "13248",
+    "descripcion": "EL GUAMO"
+  },
+  {
+    "codigo": "13268",
+    "descripcion": "EL PEÑÓN"
+  },
+  {
+    "codigo": "13300",
+    "descripcion": "HATILLO DE LOBA"
+  },
+  {
+    "codigo": "13430",
+    "descripcion": "MAGANGUÉ"
+  },
+  {
+    "codigo": "13433",
+    "descripcion": "MAHATES"
+  },
+  {
+    "codigo": "13438",
+    "descripcion": "MARGARITA"
+  },
+  {
+    "codigo": "13442",
+    "descripcion": "MARÍA LA BAJA"
+  },
+  {
+    "codigo": "13458",
+    "descripcion": "MONTECRISTO"
+  },
+  {
+    "codigo": "13468",
+    "descripcion": "MOMPÓS"
+  },
+  {
+    "codigo": "13473",
+    "descripcion": "MORALES"
+  },
+  {
+    "codigo": "13549",
+    "descripcion": "PINILLOS"
+  },
+  {
+    "codigo": "13580",
+    "descripcion": "REGIDOR"
+  },
+  {
+    "codigo": "13600",
+    "descripcion": "RÍO VIEJO"
+  },
+  {
+    "codigo": "13620",
+    "descripcion": "SAN CRISTÓBAL"
+  },
+  {
+    "codigo": "13647",
+    "descripcion": "SAN ESTANISLAO"
+  },
+  {
+    "codigo": "13650",
+    "descripcion": "SAN FERNANDO"
+  },
+  {
+    "codigo": "13654",
+    "descripcion": "SAN JACINTO"
+  },
+  {
+    "codigo": "13655",
+    "descripcion": "SAN JACINTO DEL CAUCA"
+  },
+  {
+    "codigo": "13657",
+    "descripcion": "SAN JUAN NEPOMUCENO"
+  },
+  {
+    "codigo": "13667",
+    "descripcion": "SAN MARTÍN DE LOBA"
+  },
+  {
+    "codigo": "13670",
+    "descripcion": "SAN PABLO"
+  },
+  {
+    "codigo": "13673",
+    "descripcion": "SANTA CATALINA"
+  },
+  {
+    "codigo": "13683",
+    "descripcion": "SANTA ROSA"
+  },
+  {
+    "codigo": "13688",
+    "descripcion": "SANTA ROSA DEL SUR"
+  },
+  {
+    "codigo": "13744",
+    "descripcion": "SIMITÍ"
+  },
+  {
+    "codigo": "13760",
+    "descripcion": "SOPLAVIENTO"
+  },
+  {
+    "codigo": "13780",
+    "descripcion": "TALAIGUA NUEVO"
+  },
+  {
+    "codigo": "13810",
+    "descripcion": "TIQUISIO"
+  },
+  {
+    "codigo": "13836",
+    "descripcion": "TURBACO"
+  },
+  {
+    "codigo": "13838",
+    "descripcion": "TURBANÁ"
+  },
+  {
+    "codigo": "13873",
+    "descripcion": "VILLANUEVA"
+  },
+  {
+    "codigo": "13894",
+    "descripcion": "ZAMBRANO"
+  },
+  {
+    "codigo": "15001",
+    "descripcion": "TUNJA Códigos"
+  },
+  {
+    "codigo": "15022",
+    "descripcion": "ALMEIDA"
+  },
+  {
+    "codigo": "15047",
+    "descripcion": "AQUITANIA"
+  },
+  {
+    "codigo": "15051",
+    "descripcion": "ARCABUCO"
+  },
+  {
+    "codigo": "15087",
+    "descripcion": "BELÉN"
+  },
+  {
+    "codigo": "15092",
+    "descripcion": "BETÉITIVA"
+  },
+  {
+    "codigo": "15097",
+    "descripcion": "BOAVITA"
+  },
+  {
+    "codigo": "15104",
+    "descripcion": "BOYACÁ"
+  },
+  {
+    "codigo": "15106",
+    "descripcion": "BRICEÑO"
+  },
+  {
+    "codigo": "15109",
+    "descripcion": "BUENAVISTA"
+  },
+  {
+    "codigo": "15114",
+    "descripcion": "BUSBANZÁ"
+  },
+  {
+    "codigo": "15131",
+    "descripcion": "CALDAS"
+  },
+  {
+    "codigo": "15135",
+    "descripcion": "CAMPOHERMOSO"
+  },
+  {
+    "codigo": "15162",
+    "descripcion": "CERINZA"
+  },
+  {
+    "codigo": "15172",
+    "descripcion": "CHINAVITA"
+  },
+  {
+    "codigo": "15176",
+    "descripcion": "CHIQUINQUIRÁ"
+  },
+  {
+    "codigo": "15180",
+    "descripcion": "CHISCAS"
+  },
+  {
+    "codigo": "15183",
+    "descripcion": "CHITA"
+  },
+  {
+    "codigo": "15185",
+    "descripcion": "CHITARAQUE"
+  },
+  {
+    "codigo": "15187",
+    "descripcion": "CHIVATÁ"
+  },
+  {
+    "codigo": "15189",
+    "descripcion": "CIÉNEGA"
+  },
+  {
+    "codigo": "15204",
+    "descripcion": "CÓMBITA"
+  },
+  {
+    "codigo": "15212",
+    "descripcion": "COPER"
+  },
+  {
+    "codigo": "15215",
+    "descripcion": "CORRALES"
+  },
+  {
+    "codigo": "15218",
+    "descripcion": "COVARACHÍA"
+  },
+  {
+    "codigo": "15223",
+    "descripcion": "CUBARÁ"
+  },
+  {
+    "codigo": "15224",
+    "descripcion": "CUCAITA"
+  },
+  {
+    "codigo": "15226",
+    "descripcion": "CUÍTIVA"
+  },
+  {
+    "codigo": "15232",
+    "descripcion": "CHÍQUIZA"
+  },
+  {
+    "codigo": "15236",
+    "descripcion": "CHIVOR"
+  },
+  {
+    "codigo": "15238",
+    "descripcion": "DUITAMA"
+  },
+  {
+    "codigo": "15244",
+    "descripcion": "EL COCUY"
+  },
+  {
+    "codigo": "15248",
+    "descripcion": "EL ESPINO"
+  },
+  {
+    "codigo": "15272",
+    "descripcion": "FIRAVITOBA"
+  },
+  {
+    "codigo": "15276",
+    "descripcion": "FLORESTA"
+  },
+  {
+    "codigo": "15293",
+    "descripcion": "GACHANTIVÁ"
+  },
+  {
+    "codigo": "15296",
+    "descripcion": "GAMEZA"
+  },
+  {
+    "codigo": "15299",
+    "descripcion": "GARAGOA"
+  },
+  {
+    "codigo": "15317",
+    "descripcion": "GUACAMAYAS"
+  },
+  {
+    "codigo": "15322",
+    "descripcion": "GUATEQUE"
+  },
+  {
+    "codigo": "15325",
+    "descripcion": "GUAYATÁ"
+  },
+  {
+    "codigo": "15332",
+    "descripcion": "GÜICÁN"
+  },
+  {
+    "codigo": "15362",
+    "descripcion": "IZA"
+  },
+  {
+    "codigo": "15367",
+    "descripcion": "JENESANO"
+  },
+  {
+    "codigo": "15368",
+    "descripcion": "JERICÓ"
+  },
+  {
+    "codigo": "15377",
+    "descripcion": "LABRANZAGRANDE"
+  },
+  {
+    "codigo": "15380",
+    "descripcion": "LA CAPILLA"
+  },
+  {
+    "codigo": "15381",
+    "descripcion": "LA VICTORIA"
+  },
+  {
+    "codigo": "15383",
+    "descripcion": "LA UVITA"
+  },
+  {
+    "codigo": "15387",
+    "descripcion": "VILLA DE LEYVA"
+  },
+  {
+    "codigo": "15425",
+    "descripcion": "MACANAL"
+  },
+  {
+    "codigo": "15442",
+    "descripcion": "MARIPÍ"
+  },
+  {
+    "codigo": "15455",
+    "descripcion": "MIRAFLORES"
+  },
+  {
+    "codigo": "15464",
+    "descripcion": "MONGUA"
+  },
+  {
+    "codigo": "15466",
+    "descripcion": "MONGUÍ"
+  },
+  {
+    "codigo": "15469",
+    "descripcion": "MONIQUIRÁ"
+  },
+  {
+    "codigo": "15476",
+    "descripcion": "MOTAVITA"
+  },
+  {
+    "codigo": "15480",
+    "descripcion": "MUZO"
+  },
+  {
+    "codigo": "15491",
+    "descripcion": "NOBSA"
+  },
+  {
+    "codigo": "15494",
+    "descripcion": "NUEVO COLÓN"
+  },
+  {
+    "codigo": "15500",
+    "descripcion": "OICATÁ"
+  },
+  {
+    "codigo": "15507",
+    "descripcion": "OTANCHE"
+  },
+  {
+    "codigo": "15511",
+    "descripcion": "PACHAVITA"
+  },
+  {
+    "codigo": "15514",
+    "descripcion": "PÁEZ"
+  },
+  {
+    "codigo": "15516",
+    "descripcion": "PAIPA"
+  },
+  {
+    "codigo": "15518",
+    "descripcion": "PAJARITO"
+  },
+  {
+    "codigo": "15522",
+    "descripcion": "PANQUEBA"
+  },
+  {
+    "codigo": "15531",
+    "descripcion": "PAUNA"
+  },
+  {
+    "codigo": "15533",
+    "descripcion": "PAYA"
+  },
+  {
+    "codigo": "15537",
+    "descripcion": "PAZ DE RÍO"
+  },
+  {
+    "codigo": "15542",
+    "descripcion": "PESCA"
+  },
+  {
+    "codigo": "15550",
+    "descripcion": "PISBA"
+  },
+  {
+    "codigo": "15572",
+    "descripcion": "PUERTO BOYACÁ"
+  },
+  {
+    "codigo": "15580",
+    "descripcion": "QUÍPAMA"
+  },
+  {
+    "codigo": "15599",
+    "descripcion": "RAMIRIQUÍ"
+  },
+  {
+    "codigo": "15600",
+    "descripcion": "RÁQUIRA"
+  },
+  {
+    "codigo": "15621",
+    "descripcion": "RONDÓN"
+  },
+  {
+    "codigo": "15632",
+    "descripcion": "SABOYÁ"
+  },
+  {
+    "codigo": "15638",
+    "descripcion": "SÁCHICA"
+  },
+  {
+    "codigo": "15646",
+    "descripcion": "SAMACÁ"
+  },
+  {
+    "codigo": "15660",
+    "descripcion": "SAN EDUARDO"
+  },
+  {
+    "codigo": "15664",
+    "descripcion": "SAN JOSÉ DE PARE"
+  },
+  {
+    "codigo": "15667",
+    "descripcion": "SAN LUIS DE GACENO"
+  },
+  {
+    "codigo": "15673",
+    "descripcion": "SAN MATEO"
+  },
+  {
+    "codigo": "15681",
+    "descripcion": "SAN PABLO DE BORBUR"
+  },
+  {
+    "codigo": "15686",
+    "descripcion": "SANTANA"
+  },
+  {
+    "codigo": "15690",
+    "descripcion": "SANTA MARÍA"
+  },
+  {
+    "codigo": "15693",
+    "descripcion": "SANTA ROSA DE VITERBO"
+  },
+  {
+    "codigo": "15696",
+    "descripcion": "SANTA SOFÍA"
+  },
+  {
+    "codigo": "15720",
+    "descripcion": "SATIVANORTE"
+  },
+  {
+    "codigo": "15723",
+    "descripcion": "SATIVASUR"
+  },
+  {
+    "codigo": "15738",
+    "descripcion": "SIACHOQUE"
+  },
+  {
+    "codigo": "15753",
+    "descripcion": "SOATÁ"
+  },
+  {
+    "codigo": "15755",
+    "descripcion": "SOCOTÁ"
+  },
+  {
+    "codigo": "15757",
+    "descripcion": "SOCHA"
+  },
+  {
+    "codigo": "15759",
+    "descripcion": "SOGAMOSO"
+  },
+  {
+    "codigo": "15761",
+    "descripcion": "SOMONDOCO"
+  },
+  {
+    "codigo": "15762",
+    "descripcion": "SORA"
+  },
+  {
+    "codigo": "15763",
+    "descripcion": "SOTAQUIRÁ"
+  },
+  {
+    "codigo": "15764",
+    "descripcion": "SORACÁ"
+  },
+  {
+    "codigo": "15774",
+    "descripcion": "SUSACÓN"
+  },
+  {
+    "codigo": "15776",
+    "descripcion": "SUTAMARCHÁN"
+  },
+  {
+    "codigo": "15778",
+    "descripcion": "SUTATENZA"
+  },
+  {
+    "codigo": "15790",
+    "descripcion": "TASCO"
+  },
+  {
+    "codigo": "15798",
+    "descripcion": "TENZA"
+  },
+  {
+    "codigo": "15804",
+    "descripcion": "TIBANÁ"
+  },
+  {
+    "codigo": "15806",
+    "descripcion": "TIBASOSA"
+  },
+  {
+    "codigo": "15808",
+    "descripcion": "TINJACÁ"
+  },
+  {
+    "codigo": "15810",
+    "descripcion": "TIPACOQUE"
+  },
+  {
+    "codigo": "15814",
+    "descripcion": "TOCA"
+  },
+  {
+    "codigo": "15816",
+    "descripcion": "TOGÜÍ"
+  },
+  {
+    "codigo": "15820",
+    "descripcion": "TÓPAGA"
+  },
+  {
+    "codigo": "15822",
+    "descripcion": "TOTA"
+  },
+  {
+    "codigo": "15832",
+    "descripcion": "TUNUNGUÁ"
+  },
+  {
+    "codigo": "15835",
+    "descripcion": "TURMEQUÉ"
+  },
+  {
+    "codigo": "15837",
+    "descripcion": "TUTA"
+  },
+  {
+    "codigo": "15839",
+    "descripcion": "TUTAZÁ"
+  },
+  {
+    "codigo": "15842",
+    "descripcion": "UMBITA"
+  },
+  {
+    "codigo": "15861",
+    "descripcion": "VENTAQUEMADA"
+  },
+  {
+    "codigo": "15879",
+    "descripcion": "VIRACACHÁ"
+  },
+  {
+    "codigo": "15897",
+    "descripcion": "ZETAQUIRA"
+  },
+  {
+    "codigo": "17001",
+    "descripcion": "MANIZALES"
+  },
+  {
+    "codigo": "17013",
+    "descripcion": "AGUADAS"
+  },
+  {
+    "codigo": "17042",
+    "descripcion": "ANSERMA"
+  },
+  {
+    "codigo": "17050",
+    "descripcion": "ARANZAZU"
+  },
+  {
+    "codigo": "17088",
+    "descripcion": "BELALCÁZAR"
+  },
+  {
+    "codigo": "17174",
+    "descripcion": "CHINCHINÁ"
+  },
+  {
+    "codigo": "17272",
+    "descripcion": "FILADELFIA"
+  },
+  {
+    "codigo": "17380",
+    "descripcion": "LA DORADA"
+  },
+  {
+    "codigo": "17388",
+    "descripcion": "LA MERCED"
+  },
+  {
+    "codigo": "17433",
+    "descripcion": "MANZANARES"
+  },
+  {
+    "codigo": "17442",
+    "descripcion": "MARMATO"
+  },
+  {
+    "codigo": "17444",
+    "descripcion": "MARQUETALIA"
+  },
+  {
+    "codigo": "17446",
+    "descripcion": "MARULANDA"
+  },
+  {
+    "codigo": "17486",
+    "descripcion": "NEIRA"
+  },
+  {
+    "codigo": "17495",
+    "descripcion": "NORCASIA"
+  },
+  {
+    "codigo": "17513",
+    "descripcion": "PÁCORA"
+  },
+  {
+    "codigo": "17524",
+    "descripcion": "PALESTINA"
+  },
+  {
+    "codigo": "17541",
+    "descripcion": "PENSILVANIA"
+  },
+  {
+    "codigo": "17614",
+    "descripcion": "RIOSUCIO"
+  },
+  {
+    "codigo": "17616",
+    "descripcion": "RISARALDA"
+  },
+  {
+    "codigo": "17653",
+    "descripcion": "SALAMINA"
+  },
+  {
+    "codigo": "17662",
+    "descripcion": "SAMANÁ"
+  },
+  {
+    "codigo": "17665",
+    "descripcion": "SAN JOSÉ"
+  },
+  {
+    "codigo": "17777",
+    "descripcion": "SUPÍA"
+  },
+  {
+    "codigo": "17867",
+    "descripcion": "VICTORIA"
+  },
+  {
+    "codigo": "17873",
+    "descripcion": "VILLAMARÍA"
+  },
+  {
+    "codigo": "17877",
+    "descripcion": "VITERBO"
+  },
+  {
+    "codigo": "18001",
+    "descripcion": "FLORENCIA"
+  },
+  {
+    "codigo": "18029",
+    "descripcion": "ALBANIA"
+  },
+  {
+    "codigo": "18094",
+    "descripcion": "BELÉN DE LOS ANDAQUIES"
+  },
+  {
+    "codigo": "18150",
+    "descripcion": "CARTAGENA DEL CHAIRÁ"
+  },
+  {
+    "codigo": "18205",
+    "descripcion": "CURILLO"
+  },
+  {
+    "codigo": "18247",
+    "descripcion": "EL DONCELLO"
+  },
+  {
+    "codigo": "18256",
+    "descripcion": "EL PAUJIL"
+  },
+  {
+    "codigo": "18410",
+    "descripcion": "LA MONTAÑITA"
+  },
+  {
+    "codigo": "18460",
+    "descripcion": "MILÁN"
+  },
+  {
+    "codigo": "18479",
+    "descripcion": "MORELIA"
+  },
+  {
+    "codigo": "18592",
+    "descripcion": "PUERTO RICO Códigos"
+  },
+  {
+    "codigo": "18610",
+    "descripcion": "SAN JOSÉ DEL FRAGUA"
+  },
+  {
+    "codigo": "18753",
+    "descripcion": "SAN VICENTE DEL CAGUÁN"
+  },
+  {
+    "codigo": "18756",
+    "descripcion": "SOLANO"
+  },
+  {
+    "codigo": "18785",
+    "descripcion": "SOLITA"
+  },
+  {
+    "codigo": "19001",
+    "descripcion": "POPAYÁN"
+  },
+  {
+    "codigo": "19022",
+    "descripcion": "ALMAGUER"
+  },
+  {
+    "codigo": "19050",
+    "descripcion": "ARGELIA"
+  },
+  {
+    "codigo": "19075",
+    "descripcion": "BALBOA"
+  },
+  {
+    "codigo": "19100",
+    "descripcion": "BOLÍVAR"
+  },
+  {
+    "codigo": "19110",
+    "descripcion": "BUENOS AIRES"
+  },
+  {
+    "codigo": "19130",
+    "descripcion": "CAJIBÍO"
+  },
+  {
+    "codigo": "19137",
+    "descripcion": "CALDONO"
+  },
+  {
+    "codigo": "19142",
+    "descripcion": "CALOTO"
+  },
+  {
+    "codigo": "19212",
+    "descripcion": "CORINTO"
+  },
+  {
+    "codigo": "19256",
+    "descripcion": "EL TAMBO"
+  },
+  {
+    "codigo": "19290",
+    "descripcion": "FLORENCIA"
+  },
+  {
+    "codigo": "19300",
+    "descripcion": "GUACHENÉ"
+  },
+  {
+    "codigo": "19318",
+    "descripcion": "GUAPI"
+  },
+  {
+    "codigo": "19355",
+    "descripcion": "INZÁ"
+  },
+  {
+    "codigo": "19364",
+    "descripcion": "JAMBALÓ"
+  },
+  {
+    "codigo": "19392",
+    "descripcion": "LA SIERRA"
+  },
+  {
+    "codigo": "19397",
+    "descripcion": "LA VEGA"
+  },
+  {
+    "codigo": "19418",
+    "descripcion": "LÓPEZ"
+  },
+  {
+    "codigo": "19450",
+    "descripcion": "MERCADERES"
+  },
+  {
+    "codigo": "19455",
+    "descripcion": "MIRANDA"
+  },
+  {
+    "codigo": "19473",
+    "descripcion": "MORALES"
+  },
+  {
+    "codigo": "19513",
+    "descripcion": "PADILLA"
+  },
+  {
+    "codigo": "19517",
+    "descripcion": "PAEZ"
+  },
+  {
+    "codigo": "19532",
+    "descripcion": "PATÍA"
+  },
+  {
+    "codigo": "19533",
+    "descripcion": "PIAMONTE"
+  },
+  {
+    "codigo": "19548",
+    "descripcion": "PIENDAMÓ"
+  },
+  {
+    "codigo": "19573",
+    "descripcion": "PUERTO TEJADA"
+  },
+  {
+    "codigo": "19585",
+    "descripcion": "PURACÉ"
+  },
+  {
+    "codigo": "19622",
+    "descripcion": "ROSAS"
+  },
+  {
+    "codigo": "19693",
+    "descripcion": "SAN SEBASTIÁN"
+  },
+  {
+    "codigo": "19698",
+    "descripcion": "SANTANDER DE QUILICHAO"
+  },
+  {
+    "codigo": "19701",
+    "descripcion": "SANTA ROSA"
+  },
+  {
+    "codigo": "19743",
+    "descripcion": "SILVIA"
+  },
+  {
+    "codigo": "19760",
+    "descripcion": "SOTARA"
+  },
+  {
+    "codigo": "19780",
+    "descripcion": "SUÁREZ"
+  },
+  {
+    "codigo": "19785",
+    "descripcion": "SUCRE"
+  },
+  {
+    "codigo": "19807",
+    "descripcion": "TIMBÍO"
+  },
+  {
+    "codigo": "19809",
+    "descripcion": "TIMBIQUÍ"
+  },
+  {
+    "codigo": "19821",
+    "descripcion": "TORIBIO"
+  },
+  {
+    "codigo": "19824",
+    "descripcion": "TOTORÓ"
+  },
+  {
+    "codigo": "19845",
+    "descripcion": "VILLA RICA"
+  },
+  {
+    "codigo": "20001",
+    "descripcion": "VALLEDUPAR"
+  },
+  {
+    "codigo": "20011",
+    "descripcion": "AGUACHICA"
+  },
+  {
+    "codigo": "20013",
+    "descripcion": "AGUSTÍN CODAZZI"
+  },
+  {
+    "codigo": "20032",
+    "descripcion": "ASTREA"
+  },
+  {
+    "codigo": "20045",
+    "descripcion": "BECERRIL"
+  },
+  {
+    "codigo": "20060",
+    "descripcion": "BOSCONIA"
+  },
+  {
+    "codigo": "20175",
+    "descripcion": "CHIMICHAGUA"
+  },
+  {
+    "codigo": "20178",
+    "descripcion": "CHIRIGUANÁ"
+  },
+  {
+    "codigo": "20228",
+    "descripcion": "CURUMANÍ"
+  },
+  {
+    "codigo": "20238",
+    "descripcion": "EL COPEY"
+  },
+  {
+    "codigo": "20250",
+    "descripcion": "EL PASO"
+  },
+  {
+    "codigo": "20295",
+    "descripcion": "GAMARRA"
+  },
+  {
+    "codigo": "20310",
+    "descripcion": "GONZÁLEZ"
+  },
+  {
+    "codigo": "20383",
+    "descripcion": "LA GLORIA"
+  },
+  {
+    "codigo": "20380",
+    "descripcion": "LA JAGUA DE IBIRICO"
+  },
+  {
+    "codigo": "20443",
+    "descripcion": "MANAURE"
+  },
+  {
+    "codigo": "20517",
+    "descripcion": "PAILITAS"
+  },
+  {
+    "codigo": "20550",
+    "descripcion": "PELAYA"
+  },
+  {
+    "codigo": "20570",
+    "descripcion": "PUEBLO BELLO"
+  },
+  {
+    "codigo": "20614",
+    "descripcion": "RÍO DE ORO"
+  },
+  {
+    "codigo": "20621",
+    "descripcion": "LA PAZ"
+  },
+  {
+    "codigo": "20710",
+    "descripcion": "SAN ALBERTO"
+  },
+  {
+    "codigo": "20750",
+    "descripcion": "SAN DIEGO"
+  },
+  {
+    "codigo": "20770",
+    "descripcion": "SAN MARTÍN"
+  },
+  {
+    "codigo": "20787",
+    "descripcion": "TAMALAMEQUE"
+  },
+  {
+    "codigo": "23001",
+    "descripcion": "MONTERÍA"
+  },
+  {
+    "codigo": "23068",
+    "descripcion": "AYAPEL"
+  },
+  {
+    "codigo": "23079",
+    "descripcion": "BUENAVISTA"
+  },
+  {
+    "codigo": "23090",
+    "descripcion": "CANALETE"
+  },
+  {
+    "codigo": "23162",
+    "descripcion": "CERETÉ"
+  },
+  {
+    "codigo": "23168",
+    "descripcion": "CHIMÁ"
+  },
+  {
+    "codigo": "23182",
+    "descripcion": "CHINÚ"
+  },
+  {
+    "codigo": "23189",
+    "descripcion": "CIÉNAGA DE ORO Códigos"
+  },
+  {
+    "codigo": "23300",
+    "descripcion": "COTORRA"
+  },
+  {
+    "codigo": "23350",
+    "descripcion": "LA APARTADA"
+  },
+  {
+    "codigo": "23417",
+    "descripcion": "LORICA"
+  },
+  {
+    "codigo": "23419",
+    "descripcion": "LOS CÓRDOBAS"
+  },
+  {
+    "codigo": "23500",
+    "descripcion": "MOÑITOS"
+  },
+  {
+    "codigo": "23555",
+    "descripcion": "PLANETA RICA"
+  },
+  {
+    "codigo": "23570",
+    "descripcion": "PUEBLO NUEVO"
+  },
+  {
+    "codigo": "23574",
+    "descripcion": "PUERTO ESCONDIDO"
+  },
+  {
+    "codigo": "23580",
+    "descripcion": "PUERTO LIBERTADOR"
+  },
+  {
+    "codigo": "23586",
+    "descripcion": "PURÍSIMA"
+  },
+  {
+    "codigo": "23660",
+    "descripcion": "SAHAGÚN"
+  },
+  {
+    "codigo": "23670",
+    "descripcion": "SAN ANDRÉS SOTAVENTO"
+  },
+  {
+    "codigo": "23672",
+    "descripcion": "SAN ANTERO"
+  },
+  {
+    "codigo": "23675",
+    "descripcion": "SAN BERNARDO DEL VIENTO"
+  },
+  {
+    "codigo": "23678",
+    "descripcion": "SAN CARLOS"
+  },
+  {
+    "codigo": "23686",
+    "descripcion": "SAN PELAYO"
+  },
+  {
+    "codigo": "23807",
+    "descripcion": "TIERRALTA"
+  },
+  {
+    "codigo": "23855",
+    "descripcion": "VALENCIA"
+  },
+  {
+    "codigo": "25001",
+    "descripcion": "AGUA DE DIOS"
+  },
+  {
+    "codigo": "25019",
+    "descripcion": "ALBÁN"
+  },
+  {
+    "codigo": "25035",
+    "descripcion": "ANAPOIMA"
+  },
+  {
+    "codigo": "25038",
+    "descripcion": "ANOLAIMA"
+  },
+  {
+    "codigo": "25053",
+    "descripcion": "ARBELÁEZ"
+  },
+  {
+    "codigo": "25086",
+    "descripcion": "BELTRÁN"
+  },
+  {
+    "codigo": "25095",
+    "descripcion": "BITUIMA"
+  },
+  {
+    "codigo": "25099",
+    "descripcion": "BOJACÁ"
+  },
+  {
+    "codigo": "25120",
+    "descripcion": "CABRERA"
+  },
+  {
+    "codigo": "25123",
+    "descripcion": "CACHIPAY"
+  },
+  {
+    "codigo": "25126",
+    "descripcion": "CAJICÁ"
+  },
+  {
+    "codigo": "25148",
+    "descripcion": "CAPARRAPÍ"
+  },
+  {
+    "codigo": "25151",
+    "descripcion": "CAQUEZA"
+  },
+  {
+    "codigo": "25154",
+    "descripcion": "CARMEN DE CARUPA"
+  },
+  {
+    "codigo": "25168",
+    "descripcion": "CHAGUANÍ"
+  },
+  {
+    "codigo": "25175",
+    "descripcion": "CHÍA"
+  },
+  {
+    "codigo": "25178",
+    "descripcion": "CHIPAQUE"
+  },
+  {
+    "codigo": "25181",
+    "descripcion": "CHOACHÍ"
+  },
+  {
+    "codigo": "25183",
+    "descripcion": "CHOCONTÁ"
+  },
+  {
+    "codigo": "25200",
+    "descripcion": "COGUA"
+  },
+  {
+    "codigo": "25214",
+    "descripcion": "COTA"
+  },
+  {
+    "codigo": "25224",
+    "descripcion": "CUCUNUBÁ"
+  },
+  {
+    "codigo": "25245",
+    "descripcion": "EL COLEGIO"
+  },
+  {
+    "codigo": "25258",
+    "descripcion": "EL PEÑÓN"
+  },
+  {
+    "codigo": "25260",
+    "descripcion": "EL ROSAL"
+  },
+  {
+    "codigo": "25269",
+    "descripcion": "FACATATIVÁ"
+  },
+  {
+    "codigo": "25279",
+    "descripcion": "FOMEQUE"
+  },
+  {
+    "codigo": "25281",
+    "descripcion": "FOSCA"
+  },
+  {
+    "codigo": "25286",
+    "descripcion": "FUNZA"
+  },
+  {
+    "codigo": "25288",
+    "descripcion": "FÚQUENE"
+  },
+  {
+    "codigo": "25290",
+    "descripcion": "FUSAGASUGÁ"
+  },
+  {
+    "codigo": "25293",
+    "descripcion": "GACHALA"
+  },
+  {
+    "codigo": "25295",
+    "descripcion": "GACHANCIPÁ"
+  },
+  {
+    "codigo": "25297",
+    "descripcion": "GACHETÁ"
+  },
+  {
+    "codigo": "25299",
+    "descripcion": "GAMA"
+  },
+  {
+    "codigo": "25307",
+    "descripcion": "GIRARDOT"
+  },
+  {
+    "codigo": "25312",
+    "descripcion": "GRANADA"
+  },
+  {
+    "codigo": "25317",
+    "descripcion": "GUACHETÁ"
+  },
+  {
+    "codigo": "25320",
+    "descripcion": "GUADUAS"
+  },
+  {
+    "codigo": "25322",
+    "descripcion": "GUASCA"
+  },
+  {
+    "codigo": "25324",
+    "descripcion": "GUATAQUÍ"
+  },
+  {
+    "codigo": "25326",
+    "descripcion": "GUATAVITA"
+  },
+  {
+    "codigo": "25328",
+    "descripcion": "GUAYABAL DE SIQUIMA"
+  },
+  {
+    "codigo": "25335",
+    "descripcion": "GUAYABETAL"
+  },
+  {
+    "codigo": "25339",
+    "descripcion": "GUTIÉRREZ"
+  },
+  {
+    "codigo": "25368",
+    "descripcion": "JERUSALÉN"
+  },
+  {
+    "codigo": "25372",
+    "descripcion": "JUNÍN"
+  },
+  {
+    "codigo": "25377",
+    "descripcion": "LA CALERA"
+  },
+  {
+    "codigo": "25386",
+    "descripcion": "LA MESA"
+  },
+  {
+    "codigo": "25394",
+    "descripcion": "LA PALMA"
+  },
+  {
+    "codigo": "25398",
+    "descripcion": "LA PEÑA"
+  },
+  {
+    "codigo": "25382",
+    "descripcion": "LA VEGA"
+  },
+  {
+    "codigo": "25387",
+    "descripcion": "LENGUAZAQUE"
+  },
+  {
+    "codigo": "25426",
+    "descripcion": "MACHETA"
+  },
+  {
+    "codigo": "25430",
+    "descripcion": "MADRID"
+  },
+  {
+    "codigo": "25436",
+    "descripcion": "MANTA"
+  },
+  {
+    "codigo": "25438",
+    "descripcion": "MEDINA"
+  },
+  {
+    "codigo": "25473",
+    "descripcion": "MOSQUERA"
+  },
+  {
+    "codigo": "25483",
+    "descripcion": "NARIÑO"
+  },
+  {
+    "codigo": "25486",
+    "descripcion": "NEMOCÓN Códigos"
+  },
+  {
+    "codigo": "25488",
+    "descripcion": "NILO"
+  },
+  {
+    "codigo": "25489",
+    "descripcion": "NIMAIMA"
+  },
+  {
+    "codigo": "25491",
+    "descripcion": "NOCAIMA"
+  },
+  {
+    "codigo": "25506",
+    "descripcion": "VENECIA"
+  },
+  {
+    "codigo": "25518",
+    "descripcion": "PAIME"
+  },
+  {
+    "codigo": "25524",
+    "descripcion": "PANDI"
+  },
+  {
+    "codigo": "25530",
+    "descripcion": "PARATEBUENO"
+  },
+  {
+    "codigo": "25535",
+    "descripcion": "PASCA"
+  },
+  {
+    "codigo": "25572",
+    "descripcion": "PUERTO SALGAR"
+  },
+  {
+    "codigo": "25580",
+    "descripcion": "PULÍ"
+  },
+  {
+    "codigo": "25592",
+    "descripcion": "QUEBRADANEGRA"
+  },
+  {
+    "codigo": "25594",
+    "descripcion": "QUETAME"
+  },
+  {
+    "codigo": "25596",
+    "descripcion": "QUIPILE"
+  },
+  {
+    "codigo": "25599",
+    "descripcion": "APULO"
+  },
+  {
+    "codigo": "25612",
+    "descripcion": "RICAURTE"
+  },
+  {
+    "codigo": "25645",
+    "descripcion": "SAN ANTONIO DEL TEQUENDAMA"
+  },
+  {
+    "codigo": "25649",
+    "descripcion": "SAN BERNARDO"
+  },
+  {
+    "codigo": "25653",
+    "descripcion": "SAN CAYETANO"
+  },
+  {
+    "codigo": "25658",
+    "descripcion": "SAN FRANCISCO"
+  },
+  {
+    "codigo": "25662",
+    "descripcion": "SAN JUAN DE RÍO SECO"
+  },
+  {
+    "codigo": "25718",
+    "descripcion": "SASAIMA"
+  },
+  {
+    "codigo": "25736",
+    "descripcion": "SESQUILÉ"
+  },
+  {
+    "codigo": "25738",
+    "descripcion": "SIBATÉ"
+  },
+  {
+    "codigo": "25743",
+    "descripcion": "SILVANIA"
+  },
+  {
+    "codigo": "25745",
+    "descripcion": "SIMIJACA"
+  },
+  {
+    "codigo": "25754",
+    "descripcion": "SOACHA"
+  },
+  {
+    "codigo": "25758",
+    "descripcion": "SOPÓ"
+  },
+  {
+    "codigo": "25769",
+    "descripcion": "SUBACHOQUE"
+  },
+  {
+    "codigo": "25772",
+    "descripcion": "SUESCA"
+  },
+  {
+    "codigo": "25777",
+    "descripcion": "SUPATÁ"
+  },
+  {
+    "codigo": "25779",
+    "descripcion": "SUSA"
+  },
+  {
+    "codigo": "25781",
+    "descripcion": "SUTATAUSA"
+  },
+  {
+    "codigo": "25785",
+    "descripcion": "TABIO"
+  },
+  {
+    "codigo": "25793",
+    "descripcion": "TAUSA"
+  },
+  {
+    "codigo": "25797",
+    "descripcion": "TENA"
+  },
+  {
+    "codigo": "25799",
+    "descripcion": "TENJO"
+  },
+  {
+    "codigo": "25805",
+    "descripcion": "TIBACUY"
+  },
+  {
+    "codigo": "25807",
+    "descripcion": "TIBIRITA"
+  },
+  {
+    "codigo": "25815",
+    "descripcion": "TOCAIMA"
+  },
+  {
+    "codigo": "25817",
+    "descripcion": "TOCANCIPÁ"
+  },
+  {
+    "codigo": "25823",
+    "descripcion": "TOPAIPÍ"
+  },
+  {
+    "codigo": "25839",
+    "descripcion": "UBALÁ"
+  },
+  {
+    "codigo": "25841",
+    "descripcion": "UBAQUE"
+  },
+  {
+    "codigo": "25843",
+    "descripcion": "VILLA DE SAN DIEGO DE UBATE"
+  },
+  {
+    "codigo": "25845",
+    "descripcion": "UNE"
+  },
+  {
+    "codigo": "25851",
+    "descripcion": "ÚTICA"
+  },
+  {
+    "codigo": "25862",
+    "descripcion": "VERGARA"
+  },
+  {
+    "codigo": "25867",
+    "descripcion": "VIANÍ"
+  },
+  {
+    "codigo": "25871",
+    "descripcion": "VILLAGÓMEZ"
+  },
+  {
+    "codigo": "25873",
+    "descripcion": "VILLAPINZÓN"
+  },
+  {
+    "codigo": "25875",
+    "descripcion": "VILLETA"
+  },
+  {
+    "codigo": "25878",
+    "descripcion": "VIOTÁ"
+  },
+  {
+    "codigo": "25885",
+    "descripcion": "YACOPÍ"
+  },
+  {
+    "codigo": "25898",
+    "descripcion": "ZIPACÓN"
+  },
+  {
+    "codigo": "25899",
+    "descripcion": "ZIPAQUIRÁ"
+  },
+  {
+    "codigo": "27001",
+    "descripcion": "QUIBDÓ"
+  },
+  {
+    "codigo": "27006",
+    "descripcion": "ACANDÍ"
+  },
+  {
+    "codigo": "27025",
+    "descripcion": "ALTO BAUDO"
+  },
+  {
+    "codigo": "27050",
+    "descripcion": "ATRATO"
+  },
+  {
+    "codigo": "27073",
+    "descripcion": "BAGADÓ"
+  },
+  {
+    "codigo": "27075",
+    "descripcion": "BAHÍA SOLANO"
+  },
+  {
+    "codigo": "27077",
+    "descripcion": "BAJO BAUDÓ"
+  },
+  {
+    "codigo": "27086",
+    "descripcion": "BELÉN DE BAJIRÁ"
+  },
+  {
+    "codigo": "27099",
+    "descripcion": "BOJAYA"
+  },
+  {
+    "codigo": "27135",
+    "descripcion": "EL CANTÓN DEL SAN PABLO"
+  },
+  {
+    "codigo": "27150",
+    "descripcion": "CARMEN DEL DARIEN"
+  },
+  {
+    "codigo": "27160",
+    "descripcion": "CÉRTEGUI"
+  },
+  {
+    "codigo": "27205",
+    "descripcion": "CONDOTO"
+  },
+  {
+    "codigo": "27245",
+    "descripcion": "EL CARMEN DE ATRATO"
+  },
+  {
+    "codigo": "27250",
+    "descripcion": "EL LITORAL DEL SAN JUAN"
+  },
+  {
+    "codigo": "27361",
+    "descripcion": "ISTMINA"
+  },
+  {
+    "codigo": "27372",
+    "descripcion": "JURADÓ"
+  },
+  {
+    "codigo": "27413",
+    "descripcion": "LLORÓ"
+  },
+  {
+    "codigo": "27425",
+    "descripcion": "MEDIO ATRATO"
+  },
+  {
+    "codigo": "27430",
+    "descripcion": "MEDIO BAUDÓ"
+  },
+  {
+    "codigo": "27450",
+    "descripcion": "MEDIO SAN JUAN"
+  },
+  {
+    "codigo": "27491",
+    "descripcion": "NÓVITA"
+  },
+  {
+    "codigo": "27495",
+    "descripcion": "NUQUÍ"
+  },
+  {
+    "codigo": "27580",
+    "descripcion": "RÍO IRO Códigos"
+  },
+  {
+    "codigo": "27600",
+    "descripcion": "RÍO QUITO Municipios"
+  },
+  {
+    "codigo": "27615",
+    "descripcion": "RIOSUCIO"
+  },
+  {
+    "codigo": "27660",
+    "descripcion": "SAN JOSÉ DEL PALMAR"
+  },
+  {
+    "codigo": "27745",
+    "descripcion": "SIPÍ"
+  },
+  {
+    "codigo": "27800",
+    "descripcion": "UNGUÍA"
+  },
+  {
+    "codigo": "27810",
+    "descripcion": "UNIÓN PANAMERICANA"
+  },
+  {
+    "codigo": "41001",
+    "descripcion": "NEIVA"
+  },
+  {
+    "codigo": "41006",
+    "descripcion": "ACEVEDO"
+  },
+  {
+    "codigo": "41013",
+    "descripcion": "AGRADO"
+  },
+  {
+    "codigo": "41016",
+    "descripcion": "AIPE"
+  },
+  {
+    "codigo": "41020",
+    "descripcion": "ALGECIRAS"
+  },
+  {
+    "codigo": "41026",
+    "descripcion": "ALTAMIRA"
+  },
+  {
+    "codigo": "41078",
+    "descripcion": "BARAYA"
+  },
+  {
+    "codigo": "41132",
+    "descripcion": "CAMPOALEGRE"
+  },
+  {
+    "codigo": "41206",
+    "descripcion": "COLOMBIA"
+  },
+  {
+    "codigo": "41244",
+    "descripcion": "ELÍAS"
+  },
+  {
+    "codigo": "41298",
+    "descripcion": "GARZÓN"
+  },
+  {
+    "codigo": "41306",
+    "descripcion": "GIGANTE"
+  },
+  {
+    "codigo": "41319",
+    "descripcion": "GUADALUPE"
+  },
+  {
+    "codigo": "41349",
+    "descripcion": "HOBO"
+  },
+  {
+    "codigo": "41357",
+    "descripcion": "IQUIRA"
+  },
+  {
+    "codigo": "41359",
+    "descripcion": "ISNOS"
+  },
+  {
+    "codigo": "41378",
+    "descripcion": "LA ARGENTINA"
+  },
+  {
+    "codigo": "41396",
+    "descripcion": "LA PLATA"
+  },
+  {
+    "codigo": "41483",
+    "descripcion": "NÁTAGA"
+  },
+  {
+    "codigo": "41503",
+    "descripcion": "OPORAPA"
+  },
+  {
+    "codigo": "41518",
+    "descripcion": "PAICOL"
+  },
+  {
+    "codigo": "41524",
+    "descripcion": "PALERMO"
+  },
+  {
+    "codigo": "41530",
+    "descripcion": "PALESTINA"
+  },
+  {
+    "codigo": "41548",
+    "descripcion": "PITAL"
+  },
+  {
+    "codigo": "41551",
+    "descripcion": "PITALITO"
+  },
+  {
+    "codigo": "41615",
+    "descripcion": "RIVERA"
+  },
+  {
+    "codigo": "41660",
+    "descripcion": "SALADOBLANCO"
+  },
+  {
+    "codigo": "41668",
+    "descripcion": "SAN AGUSTÍN"
+  },
+  {
+    "codigo": "41676",
+    "descripcion": "SANTA MARÍA"
+  },
+  {
+    "codigo": "41770",
+    "descripcion": "SUAZA"
+  },
+  {
+    "codigo": "41791",
+    "descripcion": "TARQUI"
+  },
+  {
+    "codigo": "41797",
+    "descripcion": "TESALIA"
+  },
+  {
+    "codigo": "41799",
+    "descripcion": "TELLO"
+  },
+  {
+    "codigo": "41801",
+    "descripcion": "TERUEL"
+  },
+  {
+    "codigo": "41807",
+    "descripcion": "TIMANÁ"
+  },
+  {
+    "codigo": "41872",
+    "descripcion": "VILLAVIEJA"
+  },
+  {
+    "codigo": "41885",
+    "descripcion": "YAGUARÁ"
+  },
+  {
+    "codigo": "43801",
+    "descripcion": "RIOHACHA"
+  },
+  {
+    "codigo": "43835",
+    "descripcion": "ALBANIA"
+  },
+  {
+    "codigo": "43878",
+    "descripcion": "BARRANCAS"
+  },
+  {
+    "codigo": "43890",
+    "descripcion": "DIBULLA"
+  },
+  {
+    "codigo": "43898",
+    "descripcion": "DISTRACCIÓN"
+  },
+  {
+    "codigo": "44110",
+    "descripcion": "EL MOLINO"
+  },
+  {
+    "codigo": "44279",
+    "descripcion": "FONSECA"
+  },
+  {
+    "codigo": "44378",
+    "descripcion": "HATONUEVO"
+  },
+  {
+    "codigo": "44420",
+    "descripcion": "LA JAGUA DEL PILAR"
+  },
+  {
+    "codigo": "44430",
+    "descripcion": "MAICAO"
+  },
+  {
+    "codigo": "44560",
+    "descripcion": "MANAURE"
+  },
+  {
+    "codigo": "44650",
+    "descripcion": "SAN JUAN DEL CESAR"
+  },
+  {
+    "codigo": "44847",
+    "descripcion": "URIBIA"
+  },
+  {
+    "codigo": "44855",
+    "descripcion": "URUMITA"
+  },
+  {
+    "codigo": "44874",
+    "descripcion": "VILLANUEVA"
+  },
+  {
+    "codigo": "47001",
+    "descripcion": "SANTA MARTA"
+  },
+  {
+    "codigo": "47030",
+    "descripcion": "ALGARROBO"
+  },
+  {
+    "codigo": "47053",
+    "descripcion": "ARACATACA"
+  },
+  {
+    "codigo": "47058",
+    "descripcion": "ARIGUANÍ"
+  },
+  {
+    "codigo": "47161",
+    "descripcion": "CERRO SAN ANTONIO"
+  },
+  {
+    "codigo": "47170",
+    "descripcion": "CHIBOLO"
+  },
+  {
+    "codigo": "47189",
+    "descripcion": "CIÉNAGA"
+  },
+  {
+    "codigo": "47205",
+    "descripcion": "CONCORDIA"
+  },
+  {
+    "codigo": "47245",
+    "descripcion": "EL BANCO"
+  },
+  {
+    "codigo": "47258",
+    "descripcion": "EL PIÑON"
+  },
+  {
+    "codigo": "47268",
+    "descripcion": "EL RETÉN"
+  },
+  {
+    "codigo": "47288",
+    "descripcion": "FUNDACIÓN"
+  },
+  {
+    "codigo": "47318",
+    "descripcion": "GUAMAL"
+  },
+  {
+    "codigo": "47460",
+    "descripcion": "NUEVA GRANADA"
+  },
+  {
+    "codigo": "47541",
+    "descripcion": "PEDRAZA"
+  },
+  {
+    "codigo": "47545",
+    "descripcion": "PIJIÑO DEL CARMEN"
+  },
+  {
+    "codigo": "47551",
+    "descripcion": "PIVIJAY"
+  },
+  {
+    "codigo": "47555",
+    "descripcion": "PLATO"
+  },
+  {
+    "codigo": "47570",
+    "descripcion": "PUEBLOVIEJO"
+  },
+  {
+    "codigo": "47605",
+    "descripcion": "REMOLINO"
+  },
+  {
+    "codigo": "47660",
+    "descripcion": "SABANAS DE SAN ANGEL Códigos"
+  },
+  {
+    "codigo": "47675",
+    "descripcion": "SALAMINA"
+  },
+  {
+    "codigo": "47692",
+    "descripcion": "SAN SEBASTIÁN DE BUENAVISTA"
+  },
+  {
+    "codigo": "47703",
+    "descripcion": "SAN ZENÓN"
+  },
+  {
+    "codigo": "47707",
+    "descripcion": "SANTA ANA"
+  },
+  {
+    "codigo": "47745",
+    "descripcion": "SITIONUEVO"
+  },
+  {
+    "codigo": "47798",
+    "descripcion": "TENERIFE"
+  },
+  {
+    "codigo": "47960",
+    "descripcion": "ZAPAYÁN"
+  },
+  {
+    "codigo": "47980",
+    "descripcion": "ZONA BANANERA"
+  },
+  {
+    "codigo": "50001",
+    "descripcion": "VILLAVICENCIO"
+  },
+  {
+    "codigo": "50006",
+    "descripcion": "ACACÍAS"
+  },
+  {
+    "codigo": "50110",
+    "descripcion": "BARRANCA DE UPÍA"
+  },
+  {
+    "codigo": "50124",
+    "descripcion": "CABUYARO"
+  },
+  {
+    "codigo": "50150",
+    "descripcion": "CASTILLA LA NUEVA"
+  },
+  {
+    "codigo": "50223",
+    "descripcion": "CUBARRAL"
+  },
+  {
+    "codigo": "50226",
+    "descripcion": "CUMARAL"
+  },
+  {
+    "codigo": "50245",
+    "descripcion": "EL CALVARIO"
+  },
+  {
+    "codigo": "50251",
+    "descripcion": "EL CASTILLO"
+  },
+  {
+    "codigo": "50270",
+    "descripcion": "EL DORADO"
+  },
+  {
+    "codigo": "50287",
+    "descripcion": "FUENTE DE ORO"
+  },
+  {
+    "codigo": "50313",
+    "descripcion": "GRANADA"
+  },
+  {
+    "codigo": "50318",
+    "descripcion": "GUAMAL"
+  },
+  {
+    "codigo": "50325",
+    "descripcion": "MAPIRIPÁN"
+  },
+  {
+    "codigo": "50330",
+    "descripcion": "MESETAS"
+  },
+  {
+    "codigo": "50350",
+    "descripcion": "LA MACARENA"
+  },
+  {
+    "codigo": "50370",
+    "descripcion": "URIBE"
+  },
+  {
+    "codigo": "50380",
+    "descripcion": "LEJANÍAS"
+  },
+  {
+    "codigo": "50450",
+    "descripcion": "PUERTO CONCORDIA"
+  },
+  {
+    "codigo": "50568",
+    "descripcion": "PUERTO GAITÁN"
+  },
+  {
+    "codigo": "50573",
+    "descripcion": "PUERTO LÓPEZ"
+  },
+  {
+    "codigo": "50577",
+    "descripcion": "PUERTO LLERAS"
+  },
+  {
+    "codigo": "50590",
+    "descripcion": "PUERTO RICO"
+  },
+  {
+    "codigo": "50606",
+    "descripcion": "RESTREPO"
+  },
+  {
+    "codigo": "50680",
+    "descripcion": "SAN CARLOS DE GUAROA"
+  },
+  {
+    "codigo": "50683",
+    "descripcion": "SAN JUAN DE ARAMA"
+  },
+  {
+    "codigo": "50686",
+    "descripcion": "SAN JUANITO"
+  },
+  {
+    "codigo": "50689",
+    "descripcion": "SAN MARTÍN"
+  },
+  {
+    "codigo": "50711",
+    "descripcion": "VISTAHERMOSA"
+  },
+  {
+    "codigo": "52001",
+    "descripcion": "PASTO"
+  },
+  {
+    "codigo": "52019",
+    "descripcion": "ALBÁN"
+  },
+  {
+    "codigo": "52022",
+    "descripcion": "ALDANA"
+  },
+  {
+    "codigo": "52036",
+    "descripcion": "ANCUYÁ"
+  },
+  {
+    "codigo": "52051",
+    "descripcion": "ARBOLEDA"
+  },
+  {
+    "codigo": "52079",
+    "descripcion": "BARBACOAS"
+  },
+  {
+    "codigo": "52083",
+    "descripcion": "BELÉN"
+  },
+  {
+    "codigo": "52110",
+    "descripcion": "BUESACO"
+  },
+  {
+    "codigo": "52203",
+    "descripcion": "COLÓN"
+  },
+  {
+    "codigo": "52207",
+    "descripcion": "CONSACA"
+  },
+  {
+    "codigo": "52210",
+    "descripcion": "CONTADERO"
+  },
+  {
+    "codigo": "52215",
+    "descripcion": "CÓRDOBA"
+  },
+  {
+    "codigo": "52224",
+    "descripcion": "CUASPUD"
+  },
+  {
+    "codigo": "52227",
+    "descripcion": "CUMBAL"
+  },
+  {
+    "codigo": "52233",
+    "descripcion": "CUMBITARA"
+  },
+  {
+    "codigo": "52238",
+    "descripcion": "CHACHAGÜÍ"
+  },
+  {
+    "codigo": "52250",
+    "descripcion": "EL CHARCO"
+  },
+  {
+    "codigo": "52254",
+    "descripcion": "EL PEÑOL"
+  },
+  {
+    "codigo": "52256",
+    "descripcion": "EL ROSARIO"
+  },
+  {
+    "codigo": "52258",
+    "descripcion": "EL TABLÓN DE GÓMEZ"
+  },
+  {
+    "codigo": "52260",
+    "descripcion": "EL TAMBO"
+  },
+  {
+    "codigo": "52287",
+    "descripcion": "FUNES"
+  },
+  {
+    "codigo": "52317",
+    "descripcion": "GUACHUCAL"
+  },
+  {
+    "codigo": "52320",
+    "descripcion": "GUAITARILLA"
+  },
+  {
+    "codigo": "52323",
+    "descripcion": "GUALMATÁN"
+  },
+  {
+    "codigo": "52352",
+    "descripcion": "ILES"
+  },
+  {
+    "codigo": "52354",
+    "descripcion": "IMUÉS"
+  },
+  {
+    "codigo": "52356",
+    "descripcion": "IPIALES"
+  },
+  {
+    "codigo": "52378",
+    "descripcion": "LA CRUZ"
+  },
+  {
+    "codigo": "52381",
+    "descripcion": "LA FLORIDA"
+  },
+  {
+    "codigo": "52385",
+    "descripcion": "LA LLANADA"
+  },
+  {
+    "codigo": "52390",
+    "descripcion": "LA TOLA"
+  },
+  {
+    "codigo": "52399",
+    "descripcion": "LA UNIÓN"
+  },
+  {
+    "codigo": "52385",
+    "descripcion": "LEIVA"
+  },
+  {
+    "codigo": "52411",
+    "descripcion": "LINARES"
+  },
+  {
+    "codigo": "52418",
+    "descripcion": "LOS ANDES"
+  },
+  {
+    "codigo": "52427",
+    "descripcion": "MAGÜI"
+  },
+  {
+    "codigo": "52435",
+    "descripcion": "MALLAMA"
+  },
+  {
+    "codigo": "52473",
+    "descripcion": "MOSQUERA"
+  },
+  {
+    "codigo": "52480",
+    "descripcion": "NARIÑO"
+  },
+  {
+    "codigo": "52490",
+    "descripcion": "OLAYA HERRERA"
+  },
+  {
+    "codigo": "52506",
+    "descripcion": "OSPINA Códigos"
+  },
+  {
+    "codigo": "52520",
+    "descripcion": "FRANCISCO PIZARRO"
+  },
+  {
+    "codigo": "52538",
+    "descripcion": "POLICARPA"
+  },
+  {
+    "codigo": "52560",
+    "descripcion": "POTOSÍ"
+  },
+  {
+    "codigo": "52565",
+    "descripcion": "PROVIDENCIA"
+  },
+  {
+    "codigo": "52585",
+    "descripcion": "PUPIALES"
+  },
+  {
+    "codigo": "52612",
+    "descripcion": "RICAURTE"
+  },
+  {
+    "codigo": "52621",
+    "descripcion": "ROBERTO PAYÁN"
+  },
+  {
+    "codigo": "52678",
+    "descripcion": "SAMANIEGO"
+  },
+  {
+    "codigo": "52683",
+    "descripcion": "SANDONÁ"
+  },
+  {
+    "codigo": "52685",
+    "descripcion": "SAN BERNARDO"
+  },
+  {
+    "codigo": "52687",
+    "descripcion": "SAN LORENZO"
+  },
+  {
+    "codigo": "52693",
+    "descripcion": "SAN PABLO"
+  },
+  {
+    "codigo": "52694",
+    "descripcion": "SAN PEDRO DE CARTAGO"
+  },
+  {
+    "codigo": "52696",
+    "descripcion": "SANTA BÁRBARA"
+  },
+  {
+    "codigo": "52699",
+    "descripcion": "SANTACRUZ"
+  },
+  {
+    "codigo": "52720",
+    "descripcion": "SAPUYES"
+  },
+  {
+    "codigo": "52786",
+    "descripcion": "TAMINANGO"
+  },
+  {
+    "codigo": "52788",
+    "descripcion": "TANGUA"
+  },
+  {
+    "codigo": "52835",
+    "descripcion": "SAN ANDRES DE TUMACO"
+  },
+  {
+    "codigo": "52838",
+    "descripcion": "TÚQUERRES"
+  },
+  {
+    "codigo": "52885",
+    "descripcion": "YACUANQUER"
+  },
+  {
+    "codigo": "53801",
+    "descripcion": "CÚCUTA"
+  },
+  {
+    "codigo": "53803",
+    "descripcion": "ABREGO"
+  },
+  {
+    "codigo": "53851",
+    "descripcion": "ARBOLEDAS"
+  },
+  {
+    "codigo": "53899",
+    "descripcion": "BOCHALEMA"
+  },
+  {
+    "codigo": "54109",
+    "descripcion": "BUCARASICA"
+  },
+  {
+    "codigo": "54125",
+    "descripcion": "CÁCOTA"
+  },
+  {
+    "codigo": "54128",
+    "descripcion": "CACHIRÁ"
+  },
+  {
+    "codigo": "54172",
+    "descripcion": "CHINÁCOTA"
+  },
+  {
+    "codigo": "54174",
+    "descripcion": "CHITAGÁ"
+  },
+  {
+    "codigo": "54206",
+    "descripcion": "CONVENCIÓN"
+  },
+  {
+    "codigo": "54223",
+    "descripcion": "CUCUTILLA"
+  },
+  {
+    "codigo": "54239",
+    "descripcion": "DURANIA"
+  },
+  {
+    "codigo": "54245",
+    "descripcion": "EL CARMEN"
+  },
+  {
+    "codigo": "54250",
+    "descripcion": "EL TARRA"
+  },
+  {
+    "codigo": "54261",
+    "descripcion": "EL ZULIA"
+  },
+  {
+    "codigo": "54313",
+    "descripcion": "GRAMALOTE"
+  },
+  {
+    "codigo": "54344",
+    "descripcion": "HACARÍ"
+  },
+  {
+    "codigo": "54347",
+    "descripcion": "HERRÁN"
+  },
+  {
+    "codigo": "54377",
+    "descripcion": "LABATECA"
+  },
+  {
+    "codigo": "54385",
+    "descripcion": "LA ESPERANZA"
+  },
+  {
+    "codigo": "54398",
+    "descripcion": "LA PLAYA"
+  },
+  {
+    "codigo": "54385",
+    "descripcion": "LOS PATIOS"
+  },
+  {
+    "codigo": "54418",
+    "descripcion": "LOURDES"
+  },
+  {
+    "codigo": "54480",
+    "descripcion": "MUTISCUA"
+  },
+  {
+    "codigo": "54498",
+    "descripcion": "OCAÑA"
+  },
+  {
+    "codigo": "54518",
+    "descripcion": "PAMPLONA"
+  },
+  {
+    "codigo": "54520",
+    "descripcion": "PAMPLONITA"
+  },
+  {
+    "codigo": "54553",
+    "descripcion": "PUERTO SANTANDER"
+  },
+  {
+    "codigo": "54599",
+    "descripcion": "RAGONVALIA"
+  },
+  {
+    "codigo": "54660",
+    "descripcion": "SALAZAR"
+  },
+  {
+    "codigo": "54670",
+    "descripcion": "SAN CALIXTO"
+  },
+  {
+    "codigo": "54673",
+    "descripcion": "SAN CAYETANO"
+  },
+  {
+    "codigo": "54680",
+    "descripcion": "SANTIAGO"
+  },
+  {
+    "codigo": "54720",
+    "descripcion": "SARDINATA"
+  },
+  {
+    "codigo": "54743",
+    "descripcion": "SILOS"
+  },
+  {
+    "codigo": "54800",
+    "descripcion": "TEORAMA"
+  },
+  {
+    "codigo": "54810",
+    "descripcion": "TIBÚ"
+  },
+  {
+    "codigo": "54820",
+    "descripcion": "TOLEDO"
+  },
+  {
+    "codigo": "54871",
+    "descripcion": "VILLA CARO"
+  },
+  {
+    "codigo": "54874",
+    "descripcion": "VILLA DEL ROSARIO"
+  },
+  {
+    "codigo": "63001",
+    "descripcion": "ARMENIA"
+  },
+  {
+    "codigo": "63111",
+    "descripcion": "BUENAVISTA"
+  },
+  {
+    "codigo": "63130",
+    "descripcion": "CALARCA"
+  },
+  {
+    "codigo": "63190",
+    "descripcion": "CIRCASIA"
+  },
+  {
+    "codigo": "63212",
+    "descripcion": "CÓRDOBA"
+  },
+  {
+    "codigo": "63272",
+    "descripcion": "FILANDIA"
+  },
+  {
+    "codigo": "63302",
+    "descripcion": "GÉNOVA"
+  },
+  {
+    "codigo": "63381",
+    "descripcion": "LA TEBAIDA"
+  },
+  {
+    "codigo": "63470",
+    "descripcion": "MONTENEGRO"
+  },
+  {
+    "codigo": "63548",
+    "descripcion": "PIJAO"
+  },
+  {
+    "codigo": "63594",
+    "descripcion": "QUIMBAYA"
+  },
+  {
+    "codigo": "63690",
+    "descripcion": "SALENTO"
+  },
+  {
+    "codigo": "66001",
+    "descripcion": "PEREIRA"
+  },
+  {
+    "codigo": "66045",
+    "descripcion": "APÍA"
+  },
+  {
+    "codigo": "66075",
+    "descripcion": "BALBOA"
+  },
+  {
+    "codigo": "66088",
+    "descripcion": "BELÉN DE UMBRÍA"
+  },
+  {
+    "codigo": "66170",
+    "descripcion": "DOSQUEBRADAS"
+  },
+  {
+    "codigo": "66318",
+    "descripcion": "GUÁTICA Códigos"
+  },
+  {
+    "codigo": "66383",
+    "descripcion": "LA CELIA"
+  },
+  {
+    "codigo": "66380",
+    "descripcion": "LA VIRGINIA"
+  },
+  {
+    "codigo": "66438",
+    "descripcion": "MARSELLA"
+  },
+  {
+    "codigo": "66456",
+    "descripcion": "MISTRATÓ"
+  },
+  {
+    "codigo": "66594",
+    "descripcion": "QUINCHÍA"
+  },
+  {
+    "codigo": "66682",
+    "descripcion": "SANTA ROSA DE CABAL"
+  },
+  {
+    "codigo": "66687",
+    "descripcion": "SANTUARIO"
+  },
+  {
+    "codigo": "68001",
+    "descripcion": "BUCARAMANGA"
+  },
+  {
+    "codigo": "68013",
+    "descripcion": "AGUADA"
+  },
+  {
+    "codigo": "68020",
+    "descripcion": "ALBANIA"
+  },
+  {
+    "codigo": "68051",
+    "descripcion": "ARATOCA"
+  },
+  {
+    "codigo": "68077",
+    "descripcion": "BARBOSA"
+  },
+  {
+    "codigo": "68079",
+    "descripcion": "BARICHARA"
+  },
+  {
+    "codigo": "68081",
+    "descripcion": "BARRANCABERMEJA"
+  },
+  {
+    "codigo": "68092",
+    "descripcion": "BETULIA"
+  },
+  {
+    "codigo": "68101",
+    "descripcion": "BOLÍVAR"
+  },
+  {
+    "codigo": "68121",
+    "descripcion": "CABRERA"
+  },
+  {
+    "codigo": "68132",
+    "descripcion": "CALIFORNIA"
+  },
+  {
+    "codigo": "68147",
+    "descripcion": "CAPITANEJO"
+  },
+  {
+    "codigo": "68152",
+    "descripcion": "CARCASÍ"
+  },
+  {
+    "codigo": "68160",
+    "descripcion": "CEPITÁ"
+  },
+  {
+    "codigo": "68162",
+    "descripcion": "CERRITO"
+  },
+  {
+    "codigo": "68167",
+    "descripcion": "CHARALÁ"
+  },
+  {
+    "codigo": "68169",
+    "descripcion": "CHARTA"
+  },
+  {
+    "codigo": "68176",
+    "descripcion": "CHIMA"
+  },
+  {
+    "codigo": "68179",
+    "descripcion": "CHIPATÁ"
+  },
+  {
+    "codigo": "68190",
+    "descripcion": "CIMITARRA"
+  },
+  {
+    "codigo": "68207",
+    "descripcion": "CONCEPCIÓN"
+  },
+  {
+    "codigo": "68209",
+    "descripcion": "CONFINES"
+  },
+  {
+    "codigo": "68211",
+    "descripcion": "CONTRATACIÓN"
+  },
+  {
+    "codigo": "68217",
+    "descripcion": "COROMORO"
+  },
+  {
+    "codigo": "68229",
+    "descripcion": "CURITÍ"
+  },
+  {
+    "codigo": "68235",
+    "descripcion": "EL CARMEN DE CHUCURÍ"
+  },
+  {
+    "codigo": "68245",
+    "descripcion": "EL GUACAMAYO"
+  },
+  {
+    "codigo": "68250",
+    "descripcion": "EL PEÑÓN"
+  },
+  {
+    "codigo": "68255",
+    "descripcion": "EL PLAYÓN"
+  },
+  {
+    "codigo": "68264",
+    "descripcion": "ENCINO"
+  },
+  {
+    "codigo": "68266",
+    "descripcion": "ENCISO"
+  },
+  {
+    "codigo": "68271",
+    "descripcion": "FLORIÁN"
+  },
+  {
+    "codigo": "68276",
+    "descripcion": "FLORIDABLANCA"
+  },
+  {
+    "codigo": "68296",
+    "descripcion": "GALÁN"
+  },
+  {
+    "codigo": "68298",
+    "descripcion": "GAMBITA"
+  },
+  {
+    "codigo": "68307",
+    "descripcion": "GIRÓN"
+  },
+  {
+    "codigo": "68318",
+    "descripcion": "GUACA"
+  },
+  {
+    "codigo": "68320",
+    "descripcion": "GUADALUPE"
+  },
+  {
+    "codigo": "68322",
+    "descripcion": "GUAPOTÁ"
+  },
+  {
+    "codigo": "68324",
+    "descripcion": "GUAVATÁ"
+  },
+  {
+    "codigo": "68327",
+    "descripcion": "GÜEPSA"
+  },
+  {
+    "codigo": "68344",
+    "descripcion": "HATO"
+  },
+  {
+    "codigo": "68368",
+    "descripcion": "JESÚS MARÍA"
+  },
+  {
+    "codigo": "68370",
+    "descripcion": "JORDÁN"
+  },
+  {
+    "codigo": "68377",
+    "descripcion": "LA BELLEZA"
+  },
+  {
+    "codigo": "68385",
+    "descripcion": "LANDÁZURI"
+  },
+  {
+    "codigo": "68397",
+    "descripcion": "LA PAZ"
+  },
+  {
+    "codigo": "68386",
+    "descripcion": "LEBRÍJA"
+  },
+  {
+    "codigo": "68418",
+    "descripcion": "LOS SANTOS"
+  },
+  {
+    "codigo": "68425",
+    "descripcion": "MACARAVITA"
+  },
+  {
+    "codigo": "68432",
+    "descripcion": "MÁLAGA"
+  },
+  {
+    "codigo": "68444",
+    "descripcion": "MATANZA"
+  },
+  {
+    "codigo": "68464",
+    "descripcion": "MOGOTES"
+  },
+  {
+    "codigo": "68468",
+    "descripcion": "MOLAGAVITA"
+  },
+  {
+    "codigo": "68498",
+    "descripcion": "OCAMONTE"
+  },
+  {
+    "codigo": "68500",
+    "descripcion": "OIBA"
+  },
+  {
+    "codigo": "68502",
+    "descripcion": "ONZAGA"
+  },
+  {
+    "codigo": "68522",
+    "descripcion": "PALMAR"
+  },
+  {
+    "codigo": "68524",
+    "descripcion": "PALMAS DEL SOCORRO"
+  },
+  {
+    "codigo": "68533",
+    "descripcion": "PÁRAMO"
+  },
+  {
+    "codigo": "68547",
+    "descripcion": "PIEDECUESTA"
+  },
+  {
+    "codigo": "68549",
+    "descripcion": "PINCHOTE"
+  },
+  {
+    "codigo": "68572",
+    "descripcion": "PUENTE NACIONAL"
+  },
+  {
+    "codigo": "68573",
+    "descripcion": "PUERTO PARRA"
+  },
+  {
+    "codigo": "68575",
+    "descripcion": "PUERTO WILCHES"
+  },
+  {
+    "codigo": "68615",
+    "descripcion": "RIONEGRO"
+  },
+  {
+    "codigo": "68655",
+    "descripcion": "SABANA DE TORRES"
+  },
+  {
+    "codigo": "68669",
+    "descripcion": "SAN ANDRÉS"
+  },
+  {
+    "codigo": "68673",
+    "descripcion": "SAN BENITO"
+  },
+  {
+    "codigo": "68679",
+    "descripcion": "SAN GIL"
+  },
+  {
+    "codigo": "68682",
+    "descripcion": "SAN JOAQUÍN"
+  },
+  {
+    "codigo": "68684",
+    "descripcion": "SAN JOSÉ DE MIRANDA Códigos"
+  },
+  {
+    "codigo": "68686",
+    "descripcion": "SAN MIGUEL"
+  },
+  {
+    "codigo": "68689",
+    "descripcion": "SAN VICENTE DE CHUCURÍ"
+  },
+  {
+    "codigo": "68705",
+    "descripcion": "SANTA BÁRBARA"
+  },
+  {
+    "codigo": "68720",
+    "descripcion": "SANTA HELENA DEL OPÓN"
+  },
+  {
+    "codigo": "68755",
+    "descripcion": "SOCORRO"
+  },
+  {
+    "codigo": "68770",
+    "descripcion": "SUAITA"
+  },
+  {
+    "codigo": "68773",
+    "descripcion": "SUCRE"
+  },
+  {
+    "codigo": "68780",
+    "descripcion": "SURATÁ"
+  },
+  {
+    "codigo": "68820",
+    "descripcion": "TONA"
+  },
+  {
+    "codigo": "68855",
+    "descripcion": "VALLE DE SAN JOSÉ"
+  },
+  {
+    "codigo": "68861",
+    "descripcion": "VÉLEZ"
+  },
+  {
+    "codigo": "68867",
+    "descripcion": "VETAS"
+  },
+  {
+    "codigo": "68872",
+    "descripcion": "VILLANUEVA"
+  },
+  {
+    "codigo": "68895",
+    "descripcion": "ZAPATOCA"
+  },
+  {
+    "codigo": "70001",
+    "descripcion": "SINCELEJO"
+  },
+  {
+    "codigo": "70110",
+    "descripcion": "BUENAVISTA"
+  },
+  {
+    "codigo": "70124",
+    "descripcion": "CAIMITO"
+  },
+  {
+    "codigo": "70204",
+    "descripcion": "COLOSO"
+  },
+  {
+    "codigo": "70215",
+    "descripcion": "COROZAL"
+  },
+  {
+    "codigo": "70221",
+    "descripcion": "COVEÑAS"
+  },
+  {
+    "codigo": "70230",
+    "descripcion": "CHALÁN"
+  },
+  {
+    "codigo": "70233",
+    "descripcion": "EL ROBLE"
+  },
+  {
+    "codigo": "70235",
+    "descripcion": "GALERAS"
+  },
+  {
+    "codigo": "70265",
+    "descripcion": "GUARANDA"
+  },
+  {
+    "codigo": "70380",
+    "descripcion": "LA UNIÓN"
+  },
+  {
+    "codigo": "70418",
+    "descripcion": "LOS PALMITOS"
+  },
+  {
+    "codigo": "70429",
+    "descripcion": "MAJAGUAL"
+  },
+  {
+    "codigo": "70473",
+    "descripcion": "MORROA"
+  },
+  {
+    "codigo": "70508",
+    "descripcion": "OVEJAS"
+  },
+  {
+    "codigo": "70523",
+    "descripcion": "PALMITO"
+  },
+  {
+    "codigo": "70670",
+    "descripcion": "SAMPUÉS"
+  },
+  {
+    "codigo": "70678",
+    "descripcion": "SAN BENITO ABAD"
+  },
+  {
+    "codigo": "70702",
+    "descripcion": "SAN JUAN DE BETULIA"
+  },
+  {
+    "codigo": "70708",
+    "descripcion": "SAN MARCOS"
+  },
+  {
+    "codigo": "70713",
+    "descripcion": "SAN ONOFRE"
+  },
+  {
+    "codigo": "70717",
+    "descripcion": "SAN PEDRO"
+  },
+  {
+    "codigo": "70742",
+    "descripcion": "SAN LUIS DE SINCÉ"
+  },
+  {
+    "codigo": "70771",
+    "descripcion": "SUCRE"
+  },
+  {
+    "codigo": "70820",
+    "descripcion": "SANTIAGO DE TOLÚ"
+  },
+  {
+    "codigo": "70823",
+    "descripcion": "TOLÚ VIEJO"
+  },
+  {
+    "codigo": "73001",
+    "descripcion": "IBAGUÉ"
+  },
+  {
+    "codigo": "73024",
+    "descripcion": "ALPUJARRA"
+  },
+  {
+    "codigo": "73026",
+    "descripcion": "ALVARADO"
+  },
+  {
+    "codigo": "73030",
+    "descripcion": "AMBALEMA"
+  },
+  {
+    "codigo": "73043",
+    "descripcion": "ANZOÁTEGUI"
+  },
+  {
+    "codigo": "73055",
+    "descripcion": "ARMERO"
+  },
+  {
+    "codigo": "73067",
+    "descripcion": "ATACO"
+  },
+  {
+    "codigo": "73124",
+    "descripcion": "CAJAMARCA"
+  },
+  {
+    "codigo": "73148",
+    "descripcion": "CARMEN DE APICALÁ"
+  },
+  {
+    "codigo": "73152",
+    "descripcion": "CASABIANCA"
+  },
+  {
+    "codigo": "73168",
+    "descripcion": "CHAPARRAL"
+  },
+  {
+    "codigo": "73200",
+    "descripcion": "COELLO"
+  },
+  {
+    "codigo": "73217",
+    "descripcion": "COYAIMA"
+  },
+  {
+    "codigo": "73226",
+    "descripcion": "CUNDAY"
+  },
+  {
+    "codigo": "73236",
+    "descripcion": "DOLORES"
+  },
+  {
+    "codigo": "73268",
+    "descripcion": "ESPINAL"
+  },
+  {
+    "codigo": "73270",
+    "descripcion": "FALAN"
+  },
+  {
+    "codigo": "73275",
+    "descripcion": "FLANDES"
+  },
+  {
+    "codigo": "73283",
+    "descripcion": "FRESNO"
+  },
+  {
+    "codigo": "73319",
+    "descripcion": "GUAMO"
+  },
+  {
+    "codigo": "73347",
+    "descripcion": "HERVEO"
+  },
+  {
+    "codigo": "73349",
+    "descripcion": "HONDA"
+  },
+  {
+    "codigo": "73352",
+    "descripcion": "ICONONZO"
+  },
+  {
+    "codigo": "73388",
+    "descripcion": "LÉRIDA"
+  },
+  {
+    "codigo": "73411",
+    "descripcion": "LÍBANO"
+  },
+  {
+    "codigo": "73443",
+    "descripcion": "MARIQUITA"
+  },
+  {
+    "codigo": "73449",
+    "descripcion": "MELGAR"
+  },
+  {
+    "codigo": "73461",
+    "descripcion": "MURILLO"
+  },
+  {
+    "codigo": "73483",
+    "descripcion": "NATAGAIMA"
+  },
+  {
+    "codigo": "73504",
+    "descripcion": "ORTEGA"
+  },
+  {
+    "codigo": "73520",
+    "descripcion": "PALOCABILDO"
+  },
+  {
+    "codigo": "73547",
+    "descripcion": "PIEDRAS"
+  },
+  {
+    "codigo": "73555",
+    "descripcion": "PLANADAS"
+  },
+  {
+    "codigo": "73563",
+    "descripcion": "PRADO"
+  },
+  {
+    "codigo": "73585",
+    "descripcion": "PURIFICACIÓN"
+  },
+  {
+    "codigo": "73616",
+    "descripcion": "RIOBLANCO"
+  },
+  {
+    "codigo": "73622",
+    "descripcion": "RONCESVALLES"
+  },
+  {
+    "codigo": "73624",
+    "descripcion": "ROVIRA"
+  },
+  {
+    "codigo": "73671",
+    "descripcion": "SALDAÑA Códigos"
+  },
+  {
+    "codigo": "73675",
+    "descripcion": "SAN ANTONIO"
+  },
+  {
+    "codigo": "73678",
+    "descripcion": "SAN LUIS"
+  },
+  {
+    "codigo": "73686",
+    "descripcion": "SANTA ISABEL"
+  },
+  {
+    "codigo": "73770",
+    "descripcion": "SUÁREZ"
+  },
+  {
+    "codigo": "73870",
+    "descripcion": "VILLAHERMOSA"
+  },
+  {
+    "codigo": "73873",
+    "descripcion": "VILLARRICA"
+  },
+  {
+    "codigo": "76001",
+    "descripcion": "CALI"
+  },
+  {
+    "codigo": "76020",
+    "descripcion": "ALCALÁ"
+  },
+  {
+    "codigo": "76036",
+    "descripcion": "ANDALUCÍA"
+  },
+  {
+    "codigo": "76041",
+    "descripcion": "ANSERMANUEVO"
+  },
+  {
+    "codigo": "76054",
+    "descripcion": "ARGELIA"
+  },
+  {
+    "codigo": "76100",
+    "descripcion": "BOLÍVAR"
+  },
+  {
+    "codigo": "76109",
+    "descripcion": "BUENAVENTURA"
+  },
+  {
+    "codigo": "76111",
+    "descripcion": "GUADALAJARA DE BUGA"
+  },
+  {
+    "codigo": "76113",
+    "descripcion": "BUGALAGRANDE"
+  },
+  {
+    "codigo": "76122",
+    "descripcion": "CAICEDONIA"
+  },
+  {
+    "codigo": "76126",
+    "descripcion": "CALIMA"
+  },
+  {
+    "codigo": "76130",
+    "descripcion": "CANDELARIA"
+  },
+  {
+    "codigo": "76147",
+    "descripcion": "CARTAGO"
+  },
+  {
+    "codigo": "76233",
+    "descripcion": "DAGUA"
+  },
+  {
+    "codigo": "76243",
+    "descripcion": "EL ÁGUILA"
+  },
+  {
+    "codigo": "76246",
+    "descripcion": "EL CAIRO"
+  },
+  {
+    "codigo": "76248",
+    "descripcion": "EL CERRITO"
+  },
+  {
+    "codigo": "76250",
+    "descripcion": "EL DOVIO"
+  },
+  {
+    "codigo": "76275",
+    "descripcion": "FLORIDA"
+  },
+  {
+    "codigo": "76306",
+    "descripcion": "GINEBRA"
+  },
+  {
+    "codigo": "76318",
+    "descripcion": "GUACARÍ"
+  },
+  {
+    "codigo": "76364",
+    "descripcion": "JAMUNDÍ"
+  },
+  {
+    "codigo": "76377",
+    "descripcion": "LA CUMBRE"
+  },
+  {
+    "codigo": "76380",
+    "descripcion": "LA UNIÓN"
+  },
+  {
+    "codigo": "76383",
+    "descripcion": "LA VICTORIA"
+  },
+  {
+    "codigo": "76497",
+    "descripcion": "OBANDO"
+  },
+  {
+    "codigo": "76520",
+    "descripcion": "PALMIRA"
+  },
+  {
+    "codigo": "76563",
+    "descripcion": "PRADERA"
+  },
+  {
+    "codigo": "76606",
+    "descripcion": "RESTREPO"
+  },
+  {
+    "codigo": "76616",
+    "descripcion": "RIOFRÍO"
+  },
+  {
+    "codigo": "76622",
+    "descripcion": "ROLDANILLO"
+  },
+  {
+    "codigo": "76670",
+    "descripcion": "SAN PEDRO"
+  },
+  {
+    "codigo": "76736",
+    "descripcion": "SEVILLA"
+  },
+  {
+    "codigo": "76823",
+    "descripcion": "TORO"
+  },
+  {
+    "codigo": "76828",
+    "descripcion": "TRUJILLO"
+  },
+  {
+    "codigo": "76834",
+    "descripcion": "TULUÁ"
+  },
+  {
+    "codigo": "76845",
+    "descripcion": "ULLOA"
+  },
+  {
+    "codigo": "76863",
+    "descripcion": "VERSALLES"
+  },
+  {
+    "codigo": "76869",
+    "descripcion": "VIJES"
+  },
+  {
+    "codigo": "76890",
+    "descripcion": "YOTOCO"
+  },
+  {
+    "codigo": "76892",
+    "descripcion": "YUMBO"
+  },
+  {
+    "codigo": "76895",
+    "descripcion": "ZARZAL"
+  },
+  {
+    "codigo": "81001",
+    "descripcion": "ARAUCA"
+  },
+  {
+    "codigo": "81065",
+    "descripcion": "ARAUQUITA"
+  },
+  {
+    "codigo": "81220",
+    "descripcion": "CRAVO NORTE"
+  },
+  {
+    "codigo": "81300",
+    "descripcion": "FORTUL"
+  },
+  {
+    "codigo": "81591",
+    "descripcion": "PUERTO RONDÓN"
+  },
+  {
+    "codigo": "81736",
+    "descripcion": "SARAVENA"
+  },
+  {
+    "codigo": "81794",
+    "descripcion": "TAME"
+  },
+  {
+    "codigo": "85001",
+    "descripcion": "YOPAL"
+  },
+  {
+    "codigo": "85010",
+    "descripcion": "AGUAZUL"
+  },
+  {
+    "codigo": "85015",
+    "descripcion": "CHAMEZA"
+  },
+  {
+    "codigo": "85125",
+    "descripcion": "HATO COROZAL"
+  },
+  {
+    "codigo": "85136",
+    "descripcion": "LA SALINA"
+  },
+  {
+    "codigo": "85139",
+    "descripcion": "MANÍ"
+  },
+  {
+    "codigo": "85162",
+    "descripcion": "MONTERREY"
+  },
+  {
+    "codigo": "85225",
+    "descripcion": "NUNCHÍA"
+  },
+  {
+    "codigo": "85230",
+    "descripcion": "OROCUÉ"
+  },
+  {
+    "codigo": "85250",
+    "descripcion": "PAZ DE ARIPORO"
+  },
+  {
+    "codigo": "85263",
+    "descripcion": "PORE"
+  },
+  {
+    "codigo": "85279",
+    "descripcion": "RECETOR"
+  },
+  {
+    "codigo": "85300",
+    "descripcion": "SABANALARGA"
+  },
+  {
+    "codigo": "85315",
+    "descripcion": "SÁCAMA"
+  },
+  {
+    "codigo": "85325",
+    "descripcion": "SAN LUIS DE PALENQUE"
+  },
+  {
+    "codigo": "85380",
+    "descripcion": "TÁMARA"
+  },
+  {
+    "codigo": "85410",
+    "descripcion": "TAURAMENA"
+  },
+  {
+    "codigo": "85430",
+    "descripcion": "TRINIDAD"
+  },
+  {
+    "codigo": "85438",
+    "descripcion": "VILLANUEVA"
+  },
+  {
+    "codigo": "86001",
+    "descripcion": "MOCOA"
+  },
+  {
+    "codigo": "86219",
+    "descripcion": "COLÓN"
+  },
+  {
+    "codigo": "86320",
+    "descripcion": "ORITO"
+  },
+  {
+    "codigo": "86568",
+    "descripcion": "PUERTO ASÍS Códigos"
+  },
+  {
+    "codigo": "86569",
+    "descripcion": "PUERTO CAICEDO"
+  },
+  {
+    "codigo": "86571",
+    "descripcion": "PUERTO GUZMÁN"
+  },
+  {
+    "codigo": "86573",
+    "descripcion": "LEGUÍZAMO"
+  },
+  {
+    "codigo": "86749",
+    "descripcion": "SIBUNDOY"
+  },
+  {
+    "codigo": "86757",
+    "descripcion": "SAN MIGUEL"
+  },
+  {
+    "codigo": "86760",
+    "descripcion": "SANTIAGO"
+  },
+  {
+    "codigo": "86865",
+    "descripcion": "VALLE DEL GUAMUEZ"
+  },
+  {
+    "codigo": "86885",
+    "descripcion": "VILLAGARZÓN"
+  },
+  {
+    "codigo": "88001",
+    "descripcion": "SAN ANDRÉS"
+  },
+  {
+    "codigo": "88564",
+    "descripcion": "PROVIDENCIA"
+  },
+  {
+    "codigo": "91001",
+    "descripcion": "LETICIA"
+  },
+  {
+    "codigo": "91263",
+    "descripcion": "EL ENCANTO"
+  },
+  {
+    "codigo": "91385",
+    "descripcion": "LA CHORRERA"
+  },
+  {
+    "codigo": "91387",
+    "descripcion": "LA PEDRERA"
+  },
+  {
+    "codigo": "91430",
+    "descripcion": "LA VICTORIA"
+  },
+  {
+    "codigo": "91460",
+    "descripcion": "MIRITI - PARANÁ"
+  },
+  {
+    "codigo": "91530",
+    "descripcion": "PUERTO ALEGRÍA"
+  },
+  {
+    "codigo": "91536",
+    "descripcion": "PUERTO ARICA"
+  },
+  {
+    "codigo": "91538",
+    "descripcion": "PUERTO NARIÑO"
+  },
+  {
+    "codigo": "91669",
+    "descripcion": "PUERTO SANTANDER"
+  },
+  {
+    "codigo": "91798",
+    "descripcion": "TARAPACÁ"
+  },
+  {
+    "codigo": "93801",
+    "descripcion": "INÍRIDA"
+  },
+  {
+    "codigo": "94343",
+    "descripcion": "BARRANCO MINAS"
+  },
+  {
+    "codigo": "94663",
+    "descripcion": "MAPIRIPANA"
+  },
+  {
+    "codigo": "94883",
+    "descripcion": "SAN FELIPE"
+  },
+  {
+    "codigo": "94884",
+    "descripcion": "PUERTO COLOMBIA"
+  },
+  {
+    "codigo": "94885",
+    "descripcion": "LA GUADALUPE"
+  },
+  {
+    "codigo": "94886",
+    "descripcion": "CACAHUAL"
+  },
+  {
+    "codigo": "94887",
+    "descripcion": "PANA PANA"
+  },
+  {
+    "codigo": "94888",
+    "descripcion": "MORICHAL"
+  },
+  {
+    "codigo": "95001",
+    "descripcion": "SAN JOSÉ DEL GUAVIARE"
+  },
+  {
+    "codigo": "95015",
+    "descripcion": "CALAMAR"
+  },
+  {
+    "codigo": "95025",
+    "descripcion": "EL RETORNO"
+  },
+  {
+    "codigo": "95200",
+    "descripcion": "MIRAFLORES"
+  },
+  {
+    "codigo": "97001",
+    "descripcion": "MITÚ"
+  },
+  {
+    "codigo": "97161",
+    "descripcion": "CARURU"
+  },
+  {
+    "codigo": "97511",
+    "descripcion": "PACOA"
+  },
+  {
+    "codigo": "97666",
+    "descripcion": "TARAIRA"
+  },
+  {
+    "codigo": "97777",
+    "descripcion": "PAPUNAUA"
+  },
+  {
+    "codigo": "97889",
+    "descripcion": "YAVARATÉ"
+  },
+  {
+    "codigo": "99001",
+    "descripcion": "PUERTO CARREÑO"
+  },
+  {
+    "codigo": "99524",
+    "descripcion": "LA PRIMAVERA"
+  },
+  {
+    "codigo": "99624",
+    "descripcion": "SANTA ROSALÍA"
+  },
+  {
+    "codigo": "99773",
+    "descripcion": "CUMARIBO"
+  }
+]

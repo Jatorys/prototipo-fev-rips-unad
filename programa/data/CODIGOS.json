@@ -1,0 +1,1318 @@
+[
+  {
+    "codigo": "RVC001",
+    "descripcion": "El NIT del facturador electrónico en salud informado en RIPS no coincide con el NIT informado en la factura electrónica de venta."
+  },
+  {
+    "codigo": "RVC002",
+    "descripcion": "El NIT informado en la factura electrónica de venta o en RIPS no se encuentra en la tabla \"IPSCodHabilitación\" para prestadores de servicios de salud o en \"IPSnoREPS\" para para proveedores de tecnologías de salud o prestadores de regimenes especiales."
+  },
+  {
+    "codigo": "RVC003",
+    "descripcion": "Por ser un proveedor de tecnologlas de salud únicamente puede informar datos de usuarios"
+  },
+  {
+    "codigo": "RVC004",
+    "descripcion": "El número de la factura informado en RIPS no coincide con el informado en la factura electrónica de venta."
+  },
+  {
+    "codigo": "RVC005",
+    "descripcion": "El tipo de usuario no corresponde a un afiliado de la entidad responsable de pago informada en la factura electrónica de venta."
+  },
+  {
+    "codigo": "RVC006",
+    "descripcion": "No es posible que la fecha de nacimiento sea mayor a la fecha de validación de los RIPS."
+  },
+  {
+    "codigo": "RVC007",
+    "descripcion": "El tipo de documento informado no es válido para la edad del usuario."
+  },
+  {
+    "codigo": "RVC008",
+    "descripcion": "Está informando datos de recién nacido para un usuario menor a 9 años o mayor a 60 años."
+  },
+  {
+    "codigo": "RVC009",
+    "descripcion": "Está informando datos de recién nacido para un paciente con sexo diferente a \"Femenino\"."
+  },
+  {
+    "codigo": "RVC010",
+    "descripcion": "Está informando que se le realizó una interrupción voluntaria del embarazo — IVE a un paciente con sexo diferente a \"Femenino\"."
+  },
+  {
+    "codigo": "RVC011",
+    "descripcion": "El código del facturador electrónico en salud que otorga el Ministerio de Salud y Protección Social que fue informado en los RIPS no se encuentra registrado en SISPRO."
+  },
+  {
+    "codigo": "RVC012",
+    "descripcion": "El código del facturador electrónico en salud que otorga el Ministerio de Salud y Protección Social que fue informado en los RIPS no se encuentra relacionado con el número de identificación tributaria — NIT informado en los RIPS."
+  },
+  {
+    "codigo": "RVC013",
+    "descripcion": "La fecha y hora de la prestación del servicio es mayor a la fecha y hora actual."
+  },
+  {
+    "codigo": "RVC014",
+    "descripcion": "La fecha de la prestación del servicio se encuentra por fuera del periodo de facturación."
+  },
+  {
+    "codigo": "RVC015",
+    "descripcion": "El código CUPS informado no corresponde a una consulta."
+  },
+  {
+    "codigo": "RVC016",
+    "descripcion": "El código CUPS informado no corresponde a un CUPS para el sexo informado."
+  },
+  {
+    "codigo": "RVC017",
+    "descripcion": "El código CUPS informado no corresponde a un CUPS para la cobertura o plan de beneficios informada en la factura electrónica de venta."
+  },
+  {
+    "codigo": "RVC018",
+    "descripcion": "Tenga en cuenta que para el mismo paciente y en el mismo dia no se puede informar más de una vez el código CUPS informado."
+  },
+  {
+    "codigo": "RVC019",
+    "descripcion": "El código CUPS informado no corresponde a un código relacionado con el código de la Clasificación Internacional de Enfermedades — CIE."
+  },
+  {
+    "codigo": "RVC020",
+    "descripcion": "El código CUPS informado no corresponde a un procedimiento."
+  },
+  {
+    "codigo": "RVC021",
+    "descripcion": "Tenga en cuenta que para el código CUPS informado se requiere de un tiempo de estancia del paciente."
+  },
+  {
+    "codigo": "RVC022",
+    "descripcion": "Tenga en cuenta que"
+  },
+  {
+    "codigo": "RVC023",
+    "descripcion": "Tenga en cuenta que que el código CUPS corresponde a un procedimiento de parto - debe informar en los RIPS datos del recién nacido."
+  },
+  {
+    "codigo": "RVC024",
+    "descripcion": "El código informado del traslado"
+  },
+  {
+    "codigo": "RVC025",
+    "descripcion": "El código de servicios complementarios no corresponde a un código dado en la tabla de referencia de MIPRES."
+  },
+  {
+    "codigo": "RVC026",
+    "descripcion": "El código CUPS informado no corresponde a una cobertura de otros servicios."
+  },
+  {
+    "codigo": "RVC027",
+    "descripcion": "El código CUPS no es de consulta intrahospitalaria o interconsulta y tiene informado datos de hospitalización o urgencias."
+  },
+  {
+    "codigo": "RVC028",
+    "descripcion": "El código CIE no corresponde al sexo a la edad del paciente."
+  },
+  {
+    "codigo": "RVC029",
+    "descripcion": "El código CIE no se encuentra relacionado con el código CUPS de la consulta."
+  },
+  {
+    "codigo": "RVC030",
+    "descripcion": "El código CIE no se encuentra relacionado con el código CUPS del procedimiento."
+  },
+  {
+    "codigo": "RVC031",
+    "descripcion": "El código CIE informado no puede ser de causas externas de morbilidad y de mortalidad (CIE10: V01-Y98 o su equivalente en la CIE vigente)."
+  },
+  {
+    "codigo": "RVC032",
+    "descripcion": "El código CIE informado no puede ser de síntomas"
+  },
+  {
+    "codigo": "RVC033",
+    "descripcion": "Tener en cuenta que el código de CIE no puede ser de factores que influyen en el estado de salud y contacto con los servicios sanitarios (CIE10: Z00-Z99 o su equivalente en la CIE vigente)."
+  },
+  {
+    "codigo": "RVC034",
+    "descripcion": "Debe ingresar un valor mayor a cero porque la modalidad de pago corresponde a pago por evento."
+  },
+  {
+    "codigo": "RVC035",
+    "descripcion": "El cobro del pago moderador solamente aplica a pacientes del régimen contributivo."
+  },
+  {
+    "codigo": "RVC036",
+    "descripcion": "El valor del pago moderador informado en la factura electrónica de venta en salud"
+  },
+  {
+    "codigo": "RVC037",
+    "descripcion": "El cobro pagos moderadores de planes voluntarios no se realiza a pacientes del régimen contributivo."
+  },
+  {
+    "codigo": "RVC038",
+    "descripcion": "La fecha y hora de ingreso es mayor a la fecha y hora actual."
+  },
+  {
+    "codigo": "RVC039",
+    "descripcion": "La fecha y hora de ingreso es mayor a la fecha y hora de egreso."
+  },
+  {
+    "codigo": "RVC038",
+    "descripcion": "Tenga en cuenta que está informando una estancia en urgencias superior a 48 horas."
+  },
+  {
+    "codigo": "RVC041",
+    "descripcion": "Tenga en cuenta que está informando una estancia en hospitalización menor a 6 horas."
+  },
+  {
+    "codigo": "RVC042",
+    "descripcion": "No informó la causa básica de muerte la cual es necesaria ya que la condición y destino del usuario al egreso fue \"paciente muerte\"."
+  },
+  {
+    "codigo": "RVC043",
+    "descripcion": "La fecha y hora de egreso es mayor a la fecha y hora actual."
+  },
+  {
+    "codigo": "RVC044",
+    "descripcion": "La fecha de egreso se encuentra por fuera del periodo de facturación."
+  },
+  {
+    "codigo": "RVC045",
+    "descripcion": "La fecha y hora de nacimiento es mayor a la fecha y hora actual."
+  },
+  {
+    "codigo": "RVC046",
+    "descripcion": "La fecha y hora de egreso es mayor a la fecha y hora de nacimiento del recién nacido."
+  },
+  {
+    "codigo": "RVC048",
+    "descripcion": "El servicio o tecnologia de salud es financiado con presupuesto máximo y el número de autorización no corresponde al número de prescripción en MIPRES."
+  },
+  {
+    "codigo": "RVC049",
+    "descripcion": "El número de \"ID de entrega\" no corresponde al registrado en MIPRES."
+  },
+  {
+    "codigo": "RVC050",
+    "descripcion": "No ha registrado información sobre la persona que ordenó el dispositivo médico"
+  },
+  {
+    "codigo": "RVC051",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde al sexo o la edad del paciente."
+  },
+  {
+    "codigo": "RVC052",
+    "descripcion": "Tenga en cuenta que la finalidad de interrupción voluntaria del embarazo - IVE tiene que tener relación con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC053",
+    "descripcion": "Tenga en cuenta que la condición del paciente es \"Paciente muerto\" y está informando servidos con fecha y hora posterior a la muerte."
+  },
+  {
+    "codigo": "RVC054",
+    "descripcion": "El paciente no cuenta con servicios informados previo al ingreso a hospitalización."
+  },
+  {
+    "codigo": "RVC055",
+    "descripcion": "Tenga en cuenta que está informando un medicamento UNIRS que no se encuentra en el listado de UNIRS autorizado por la entidad competente."
+  },
+  {
+    "codigo": "RVC056",
+    "descripcion": "Hay información de estancia(s) pero no se encuentran registros de urgencias u hospitalizaciones que la(s) soporten."
+  },
+  {
+    "codigo": "RVC057",
+    "descripcion": "Tenga en cuenta que la edad gestacional no se encuentra entre las 20 y 46 semanas."
+  },
+  {
+    "codigo": "RVC058",
+    "descripcion": "El peso del recién nacido no se encuentra entre 500 a 5000 gramos."
+  },
+  {
+    "codigo": "RVC059",
+    "descripcion": "El código CUPS informado no se encuentra relacionado según el grupo de servicio"
+  },
+  {
+    "codigo": "RVC060",
+    "descripcion": "El valor del pago moderador no es correcto"
+  },
+  {
+    "codigo": "RVC061",
+    "descripcion": "No es posible informar el valor de un pago moderador si el pago moderador no aplica."
+  },
+  {
+    "codigo": "RVC062",
+    "descripcion": "El paciente fue derivado a otro servicio"
+  },
+  {
+    "codigo": "RVC063",
+    "descripcion": "El código IUM o CUM ingresado no se encuentra en el catálogo de datos de IUM o CUM"
+  },
+  {
+    "codigo": "RVC065",
+    "descripcion": "Tenga en cuenta que no es necesario que informe dato para el tipo de medicamento informado ya que el Ministerio de Salud y Protección Social obtiene los datos del medicamento informado a partir del código informado."
+  },
+  {
+    "codigo": "RVC066",
+    "descripcion": "Tenga en cuenta que no es necesario que informe dato para el tipo de otro servicio informado ya que el Ministerio de Salud y Protección Social obtiene los datos del servicio a partir del código informado."
+  },
+  {
+    "codigo": "RVC067",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC068",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC069",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC070",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC071",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC079",
+    "descripcion": "La fecha y hora de la prestación del servicio es menor a la fecha de nacimiento del usuario."
+  },
+  {
+    "codigo": "RVC080",
+    "descripcion": "La fecha y hora del egreso es menor a la fecha de nacimiento del usuario."
+  },
+  {
+    "codigo": "RVC081",
+    "descripcion": "La fecha y hora de ingreso es menor a la fecha de nacimiento del usuario."
+  },
+  {
+    "codigo": "RVC082",
+    "descripcion": "El código CUPS informado no corresponde al grupo de servicio informado."
+  },
+  {
+    "codigo": "RVC083",
+    "descripcion": "El código CUPS informado no corresponde a una intervención colectiva."
+  },
+  {
+    "codigo": "RVC084",
+    "descripcion": "Para la finalidad informada no le aplican pagos moderadores."
+  },
+  {
+    "codigo": "RVC085",
+    "descripcion": "Para la finalidad \"Valoración integral para la promoción y mantenimiento\" no puede informar como diagnóstico un código CIE diferente a factores que influyen en el estado de salud y contacto con los servicios sanitarios (CIE10: Z00-299 o su equivalente en la CIE vigente)."
+  },
+  {
+    "codigo": "RVC086",
+    "descripcion": "El código de diagnóstico relacionado es igual al código de diagnóstico principal."
+  },
+  {
+    "codigo": "RVC087",
+    "descripcion": "El código de diagnóstico relacionado es igual a otro código de diagnóstico relacionado."
+  },
+  {
+    "codigo": "RVC088",
+    "descripcion": "El código de diagnóstico relacionado de egreso es igual al código de diagnóstico principal de egreso."
+  },
+  {
+    "codigo": "RVC089",
+    "descripcion": "El código de diagnóstico relacionado de egreso es igual a otro código de diagnóstico relacionado de egreso."
+  },
+  {
+    "codigo": "RVC090",
+    "descripcion": "Tenga en cuenta que"
+  },
+  {
+    "codigo": "RVC091",
+    "descripcion": "Tenga en cuenta que está informando RIPS sin una FEV en salud y no es posible incluir un valor"
+  },
+  {
+    "codigo": "RVC092",
+    "descripcion": "Tener en cuenta que el concepto \"Anticipos\" aplica únicamente para el reporte de dichos valores en la FEV en salud y no debe utilizarse en la generación del RIPS como soporte de la FEV en salud."
+  },
+  {
+    "codigo": "RVG01",
+    "descripcion": "Los RIPS no cumplen con la estructura establecida."
+  },
+  {
+    "codigo": "RVG02",
+    "descripcion": "Los datos de RIPS no coinciden con los informados en la factura electrónica de venta y demás documentos electrónicos."
+  },
+  {
+    "codigo": "RVG03",
+    "descripcion": "No se encuentran servicios prestados relacionados con la factura."
+  },
+  {
+    "codigo": "RVG04",
+    "descripcion": "El dato informado no corresponde al tipo de dato requerido."
+  },
+  {
+    "codigo": "RVG05",
+    "descripcion": "El dato informado no corresponde al tamaño de dato requerido."
+  },
+  {
+    "codigo": "RVG06",
+    "descripcion": "El dato informado no corresponde al contenido requerido."
+  },
+  {
+    "codigo": "RVG07",
+    "descripcion": "Los usuarios informados deben estar informados en su totalidad en todos los tipos de registros."
+  },
+  {
+    "codigo": "RVG08",
+    "descripcion": "La sumatoria de los valores de los servicios prestados no corresponde al valor informado en la factura electrónica de venta."
+  },
+  {
+    "codigo": "RVG09",
+    "descripcion": "La sumatoria de los valores de los pagos moderadores no corresponde al valor informado en la factura electrónica de venta."
+  },
+  {
+    "codigo": "RVG10",
+    "descripcion": "Existen distintos facturadores de servicios de salud."
+  },
+  {
+    "codigo": "RVG11",
+    "descripcion": "El profesional no se encuentra registrado en RETHUS o inscrito en la plataforma MIPRES."
+  },
+  {
+    "codigo": "RVG12",
+    "descripcion": "Existen dos o más usuarios registrados con los mismos datos."
+  },
+  {
+    "codigo": "RVG13",
+    "descripcion": "Existe dos o más medicamentos con el mismo código registrados para el mismo usuario."
+  },
+  {
+    "codigo": "RVG14",
+    "descripcion": "Existen dos o más registros de nacidos y la madre no tiene registro de procedimiento de parto múltiple."
+  },
+  {
+    "codigo": "RVG15",
+    "descripcion": "Informó datos de urgencia sin informar la respectiva consulta de urgencia en los datos de urgencia con observación o viceversa."
+  },
+  {
+    "codigo": "RVG16",
+    "descripcion": "Informó causa que origina el servicio de salud diferente entre urgencia con observación y consulta de urgencia."
+  },
+  {
+    "codigo": "RVG17",
+    "descripcion": "Informó servicios o tecnologías de salud prestadas a recién nacido al usuario equivocado."
+  },
+  {
+    "codigo": "TOT003",
+    "descripcion": "expiración del token - pérdida de comunicación con el sistema central del Ministerio"
+  },
+  {
+    "codigo": "FED129",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED131",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "RVG19",
+    "descripcion": "No es permitido realizar la validación de una FEV en salud y su RIPS soporte emitida desde un PSS/PTS a otro PSS/PTS."
+  },
+  {
+    "codigo": "RVG18",
+    "descripcion": "El Código CUV ya fue aprobado previamente en otro proceso"
+  },
+  {
+    "codigo": "DND133",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "CFR003",
+    "descripcion": "NULL"
+  },
+  {
+    "codigo": "CFR004",
+    "descripcion": "NULL"
+  },
+  {
+    "codigo": "RVG018",
+    "descripcion": "No se pueden procesar facturas, cuyo período de facturación (fecha de inicio y fecha fin) sean anteriores al 2024-10-01 o al inicio del período de entrada en operación de cada Grupo definido en la Resolución 1884 de 2024."
+  },
+  {
+    "codigo": "CFR001",
+    "descripcion": "Hubo errores al almacenar los datos, por favor intente transmitir nuevamente."
+  },
+  {
+    "codigo": "RVC047",
+    "descripcion": "El documento de la madre no coincide con el documento informado en los datos de usuario."
+  },
+  {
+    "codigo": "VC049",
+    "descripcion": "El número de \"ID de entrega\" no corresponde al registrado en MIPRES."
+  },
+  {
+    "codigo": "RVC064",
+    "descripcion": "Informó un código de tecnología de salud para una preparación magistral y este tipo de tecnología desalud actualmenteno tiene codificación"
+  },
+  {
+    "codigo": "RVC072",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC073",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC074",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC075",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención"
+  },
+  {
+    "codigo": "RVC076",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC077",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "RVC078",
+    "descripcion": "Tenga en cuenta que la finalidad informada no corresponde con la causa que motiva la atención."
+  },
+  {
+    "codigo": "GI008",
+    "descripcion": "El tamaño del archivo Xml es mayor a 6MB"
+  },
+  {
+    "codigo": "GI005",
+    "descripcion": "Solo se admiten archivos con extensión XML, para el envío de las FEV, ND, NC"
+  },
+  {
+    "codigo": "GI006",
+    "descripcion": "El archivo XML está vacío"
+  },
+  {
+    "codigo": "VPQ004",
+    "descripcion": "Falta el archivo Xml en la carpeta"
+  },
+  {
+    "codigo": "VPQ005",
+    "descripcion": "Falta el archivo Json en la carpeta"
+  },
+  {
+    "codigo": "FEV001",
+    "descripcion": "Hay un error en la estructura del Xml en el apartado"
+  },
+  {
+    "codigo": "FEV002",
+    "descripcion": "Hay un error en la estructura del Xml en apartado"
+  },
+  {
+    "codigo": "FEV003",
+    "descripcion": "Hay un error en la estructura del Xml en el apartado"
+  },
+  {
+    "codigo": "FEV004",
+    "descripcion": "Atributo desconocido de la estructura del Xml"
+  },
+  {
+    "codigo": "FEV005",
+    "descripcion": "Nodo Desconocido de la estructura del Xml"
+  },
+  {
+    "codigo": "FEV006",
+    "descripcion": "Elemento desconocido de la estructura del Xml"
+  },
+  {
+    "codigo": "FEV007",
+    "descripcion": "Objeto no referenciado de la estructura del Xml"
+  },
+  {
+    "codigo": "FEV008",
+    "descripcion": "El Documento Electrónico seleccionado NO es una Factura Electrónica de Venta"
+  },
+  {
+    "codigo": "PFE001",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "PFE002",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "PFE003",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "PFE004",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "PFE005",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "PFE006",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "PFE007",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "PFE008",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED017",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED020",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED021",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED022",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED023",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED034",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED036",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED018",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED019",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED030",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED060",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "NCV001",
+    "descripcion": "Hay un error en la estructura del Xml en el paratado"
+  },
+  {
+    "codigo": "NCV002",
+    "descripcion": "Hay un error en la estructura del Xml en apartado"
+  },
+  {
+    "codigo": "NCV003",
+    "descripcion": "Hay un error en la estructura del Xml en el apartado"
+  },
+  {
+    "codigo": "NCV004",
+    "descripcion": "Atributo desconocido de la estructura del Xml"
+  },
+  {
+    "codigo": "NCV005",
+    "descripcion": "Nodo Desconocido de la estructura del Xm"
+  },
+  {
+    "codigo": "NCV006",
+    "descripcion": "Elemento desconocido de la estructura del Xml"
+  },
+  {
+    "codigo": "NCV007",
+    "descripcion": "Objeto no referenciado de la estructura del Xml"
+  },
+  {
+    "codigo": "NCV008",
+    "descripcion": "El Documento Electrónico seleccionado NO es una Nota Crédito"
+  },
+  {
+    "codigo": "NDV001",
+    "descripcion": "Hay un error en la estructura del Xml en el paratado"
+  },
+  {
+    "codigo": "NDV002",
+    "descripcion": "Hay un error en la estructura del Xml en apartado"
+  },
+  {
+    "codigo": "NDV003",
+    "descripcion": "Hay un error en la estructura del Xml en el apartado"
+  },
+  {
+    "codigo": "NDV004",
+    "descripcion": "Atributo desconocido de la estructura del Xml"
+  },
+  {
+    "codigo": "NDV005",
+    "descripcion": "Nodo desconocido de la estructura del Xml"
+  },
+  {
+    "codigo": "NDV006",
+    "descripcion": "Elemento desconocido de la estructura del Xml"
+  },
+  {
+    "codigo": "NDV007",
+    "descripcion": "Objeto no referenciado de la estructura del Xml"
+  },
+  {
+    "codigo": "NDV008",
+    "descripcion": "El Documento Electrónico seleccionado NO es una Nota Débito"
+  },
+  {
+    "codigo": "PNC001",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml de la Nota Crédito"
+  },
+  {
+    "codigo": "PNC002",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml de la Nota Crédito"
+  },
+  {
+    "codigo": "PNC003",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml de la Nota Crédito"
+  },
+  {
+    "codigo": "PNC012",
+    "descripcion": "No existe el Tag de la Factura Electrónica referenciada en el Xml"
+  },
+  {
+    "codigo": "CND001",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND003",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND004",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND005",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND017",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND020",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND021",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND022",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND023",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND031",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND034",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND036",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND018",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND019",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND030",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND060",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "PDN001",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml de la Nota Débito"
+  },
+  {
+    "codigo": "PDN002",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml de la Nota Débito"
+  },
+  {
+    "codigo": "PDN003",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml de la Nota Débito"
+  },
+  {
+    "codigo": "PDN012",
+    "descripcion": "No existe el Tag de la Factura Electrónica referenciada en el Xml"
+  },
+  {
+    "codigo": "CCV000",
+    "descripcion": "[ARCHIVO(S) INVALIDOS] El CUV generado a partir de los archivos Xml y/o Json adjuntos, no concuerdan con el CUV a consultar"
+  },
+  {
+    "codigo": "CCV001",
+    "descripcion": "El Código Unico de Validacion Suministrado NO está validado por el Ministerio de Salud y Protección Social"
+  },
+  {
+    "codigo": "DND001",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "VDI001",
+    "descripcion": "El directorio seleccionado que contiene los archivos a validar no es válido"
+  },
+  {
+    "codigo": "PFR001",
+    "descripcion": "El Código Único de Validación (CUV) generado por el MSPS no corresponde a los datos enviados de Xml y Json"
+  },
+  {
+    "codigo": "CND135",
+    "descripcion": "Hubo errores en los datos del Documento Electrónico, no cumple con las validaciones requeridas"
+  },
+  {
+    "codigo": "DND135",
+    "descripcion": "Hubo errores en los datos del Documento Electrónico, no cumple con las validaciones requeridas"
+  },
+  {
+    "codigo": "VFE001",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "VFE002",
+    "descripcion": "El valor reportado no es válido para Factura Electrónica"
+  },
+  {
+    "codigo": "VFE003",
+    "descripcion": "El valor reportado de la Factura Electrónica no es válido del sector Salud o está vacío"
+  },
+  {
+    "codigo": "VFE005",
+    "descripcion": "El valor reportado contiene caracteres inválidos o está vacío"
+  },
+  {
+    "codigo": "VFE006",
+    "descripcion": "El valor reportado contiene caracteres inválidos o está vacío"
+  },
+  {
+    "codigo": "VFE007",
+    "descripcion": "El valor reportado del documento electrónico está errado, no cumple con las especificaciones técnicas del código o está vacío"
+  },
+  {
+    "codigo": "VFE011",
+    "descripcion": "Debe informar literal '31'"
+  },
+  {
+    "codigo": "VFE012",
+    "descripcion": "Debe informar el Dígito de Verificación o está vacío"
+  },
+  {
+    "codigo": "VFE020",
+    "descripcion": "Debe reportar la fecha de inicio del periodo de la Factura Electrónica"
+  },
+  {
+    "codigo": "VFE021",
+    "descripcion": "Debe reportar la fecha final del periodo de la Factura Electrónica"
+  },
+  {
+    "codigo": "PFP001",
+    "descripcion": "El número de Factura Electrónica no corresponde al reportado por Rips"
+  },
+  {
+    "codigo": "GI012",
+    "descripcion": "No existe una Factura electrónica asociada a esta Nota Crédito"
+  },
+  {
+    "codigo": "GI013",
+    "descripcion": "El Código CUFE de la factura referenciada en la Nota Crédito, no está registrada en el Sistema del MSPS"
+  },
+  {
+    "codigo": "GI014",
+    "descripcion": "Factura electrónica no corresponde a la aprobada por la DIAN"
+  },
+  {
+    "codigo": "VCN001",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "VCN002",
+    "descripcion": "El valor reportado no es válido para Nota Crédito"
+  },
+  {
+    "codigo": "VCN004",
+    "descripcion": "El valor reportado contiene caracteres inválidos o está vacío"
+  },
+  {
+    "codigo": "VCN005",
+    "descripcion": "El valor reportado contiene caracteres inválidos o está vacío"
+  },
+  {
+    "codigo": "VCN006",
+    "descripcion": "El valor reportado del documento electrónico está errado, no cumple con las especificaciones técnicas del código o está vacío"
+  },
+  {
+    "codigo": "VCN010",
+    "descripcion": "Debe informar literal '31'"
+  },
+  {
+    "codigo": "VCN011",
+    "descripcion": "Debe informar el Dígito de Verificación o está vacío"
+  },
+  {
+    "codigo": "VCN019",
+    "descripcion": "Debe reportar la fecha de inicio del periodo de la Nota Crédito"
+  },
+  {
+    "codigo": "VCN020",
+    "descripcion": "Debe reportar la fecha final del periodo de la Nota Crédito"
+  },
+  {
+    "codigo": "GI016",
+    "descripcion": "No existe la Factura Electrónica referenciada en el sistema"
+  },
+  {
+    "codigo": "GI015",
+    "descripcion": "No existe una Factura electrónica asociada a esta Nota Débito"
+  },
+  {
+    "codigo": "GI017",
+    "descripcion": "La Nota Débito no corresponde a la aprobada por la DIAN"
+  },
+  {
+    "codigo": "VDN002",
+    "descripcion": "El valor reportado contiene caracteres inválidos o está vacío"
+  },
+  {
+    "codigo": "VDN003",
+    "descripcion": "El valor reportado contiene caracteres inválidos o está vacío"
+  },
+  {
+    "codigo": "VDN004",
+    "descripcion": "El valor reportado del documento electrónico está errado, no cumple con las especificaciones técnicas del código o está vacío"
+  },
+  {
+    "codigo": "VDN008",
+    "descripcion": "Debe informar literal '31'"
+  },
+  {
+    "codigo": "VDN009",
+    "descripcion": "Debe informar el Dígito de Verificación o está vacío"
+  },
+  {
+    "codigo": "VDN017",
+    "descripcion": "Debe reportar la fecha de inicio del periodo de la Nota Débito"
+  },
+  {
+    "codigo": "VDN018",
+    "descripcion": "Debe reportar la fecha final del periodo de la Nota Débito"
+  },
+  {
+    "codigo": "AAR001",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "GI010",
+    "descripcion": "El documento electrónico fue rechazado por la DIAN"
+  },
+  {
+    "codigo": "GI011",
+    "descripcion": "Factura electrónica no corresponde a la aprobada por la DIAN"
+  },
+  {
+    "codigo": "FED135",
+    "descripcion": "Hubo errores en los datos del Documento Electrónico, no cumple con las validaciones requeridas"
+  },
+  {
+    "codigo": "DND003",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND004",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND005",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND017",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND020",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND021",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND022",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND023",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND034",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND036",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND018",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND019",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND030",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND060",
+    "descripcion": "El apartado no existe en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND100",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND101",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND104",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND105",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND108",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND109",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND110",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND111",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND112",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND113",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND114",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND115",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND116",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND117",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND122",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND123",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND124",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "DND125",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND126",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "DND127",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND134",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "DND128",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "DND129",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND130",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "DND131",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "DND132",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "CND100",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND101",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "RCG018",
+    "descripcion": "No se pueden procesar facturas, cuyo período de facturación (fecha de inicio y fecha fin) sean anteriores al 2023-01-01"
+  },
+  {
+    "codigo": "CND104",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND105",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND108",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND109",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND110",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND111",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND112",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND113",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND114",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND115",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND116",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND117",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND122",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND123",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND124",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND125",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "CND133",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND126",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "CND127",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "CND134",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND128",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "CND129",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "CND130",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "CND131",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "CND132",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED100",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "FED101",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED104",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED105",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED108",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED109",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED110",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED111",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED112",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED113",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED114",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED115",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED116",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED117",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED122",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED123",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED124",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "FED125",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED133",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "FED126",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "FED127",
+    "descripcion": "El apartado no existe o no tiene valor en el Xml del documento electrónico"
+  },
+  {
+    "codigo": "FED134",
+    "descripcion": "El valor reportado no es válido o está vacío"
+  },
+  {
+    "codigo": "FED128",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "FED130",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  },
+  {
+    "codigo": "FED132",
+    "descripcion": "No Existe el grupo en la extensión salud del archivo XML del documento electrónico"
+  }
+]

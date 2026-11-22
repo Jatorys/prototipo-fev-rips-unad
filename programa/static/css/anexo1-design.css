@@ -1,0 +1,536 @@
+
+/* =====================================================================
+   ANEXO 1 — Estilos del MANUAL (scoped a .manual)
+   - Mantiene la paleta azul del sitio
+   - Mejora contraste, tablas y bloques de código
+   - Desactiva los "puntitos" raros en los enlaces
+   Coloca este archivo DESPUÉS de Tailwind/Bootstrap.
+   ===================================================================== */
+
+:root{
+  --brand: #0ea5e9;         /* azul primario del sitio */
+  --brand-600:#0284c7;
+  --brand-700:#0369a1;
+  --text:#0f172a;           /* slate-900 */
+  --text-muted:#475569;     /* slate-600 */
+  --bg:#ffffff;
+  --surface:#f8fafc;        /* slate-50 */
+  --border:#e2e8f0;         /* slate-200 */
+  --stripe:#f1f5f9;         /* slate-100 */
+  --code-bg:#0f172a;        /* navy oscuro legible */
+  --code-fg:#e2e8f0;        /* slate-200 */
+  --focus:#22c55e;          /* verde enfoque */
+}
+
+/* Modo oscuro: alto contraste y variables consistentes */
+@media (prefers-color-scheme: dark){
+  :root{
+    --brand:       #38bdf8;
+    --brand-600:   #0ea5e9;
+    --brand-700:   #0284c7;
+
+    --text:        #000000;   /* texto claro */
+    --text-muted:  #a8b3cf;
+    --bg:          #565b66;   /* fondo general */
+    --surface:     #565b66;   /* tarjetas / paneles */
+    --border:      #565b66;
+    --table-stripe:#6c6d6e;   /* OJO: mismo nombre que usas en tablas */
+    --code-bg:     #565b66;   /* fondo bloques de código */
+    --code-fg:     #e6edf3;   /* texto en código, alto contraste */
+    --focus:       #22c55e;
+  }
+}
+
+/* Asegura contraste en bloques de código (evita herencias raras) */
+.manual .contenedor-codigo,
+.manual .contenedor-codigo pre,
+.manual .contenedor-codigo code,
+.manual .contenedor-codigo p{
+  color: var(--code-fg) !important;
+  background: var(--code-bg) !important;
+  text-shadow: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* (Opcional) si no quieres que la página cambie con el dark mode del SO:
+.manual { color-scheme: light; }
+*/
+
+
+/* =========================
+   CABECERA DEL MANUAL
+   ========================= */
+.manual-top-banner{
+  position: relative;
+  overflow: hidden;
+  max-width: 1200px;
+  margin-inline: auto;
+  border-radius: 18px;
+  border: 1px solid #96bddb;
+  padding: 16px 18px 12px;
+  background:
+    radial-gradient(130% 180% at 100% -20%, rgba(87, 190, 238, .35) 0%, rgba(87, 190, 238, 0) 50%),
+    linear-gradient(120deg, #e7f1fb 0%, #ddebf8 58%, #d5e7f8 100%);
+  box-shadow: 0 14px 28px rgba(14, 54, 88, .1);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.manual-top-head{ margin-bottom: 10px; }
+
+.manual-top-kicker{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 3px 10px;
+  border: 1px solid #b8d5ee;
+  background: #ffffff;
+  color: #27557a;
+  font-size: .74rem;
+  text-transform: uppercase;
+  letter-spacing: .3px;
+  font-weight: 700;
+}
+
+.manual-top-title{
+  margin: 8px 0 4px;
+  font-size: clamp(1.15rem, 1.8vw + .8rem, 1.65rem);
+  color: #0f2a44;
+  font-weight: 800;
+  letter-spacing: .15px;
+}
+
+.manual-top-subtitle{
+  margin: 0;
+  color: #3b5b77;
+  font-size: .94rem;
+}
+
+.manual-top-actions{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.manual-top-btn{
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  border-radius: 10px;
+  border: 1px solid #6ea8d0;
+  color: #0d416e;
+  background: #ffffff;
+  font-size: .88rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all .18s ease;
+}
+
+.manual-top-btn:hover{
+  background: #0d76bf;
+  color: #ffffff;
+  border-color: #0d76bf;
+  transform: translateY(-1px);
+}
+
+.manual-top-btn--alt{
+  border-color: #8bcfc6;
+  color: #0f766e;
+}
+
+.manual-top-btn--alt:hover{
+  background: #0f766e;
+  border-color: #0f766e;
+}
+
+.manual-read-track{
+  height: 6px;
+  border-radius: 999px;
+  background: #cfe2f4;
+  overflow: hidden;
+}
+
+.manual-read-bar{
+  width: 0%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #14b8a6 0%, #0ea5e9 52%, #4f46e5 100%);
+  transition: width .2s ease;
+}
+
+/* =========================
+   ÁREA DEL MANUAL
+   ========================= */
+.manual{
+  color:var(--text);
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  border-radius: 18px;
+  border: 1px solid #d3e5f6;
+  box-shadow: 0 14px 28px rgba(16, 38, 63, .08);
+  font-size:1rem;                 /* base legible */
+  line-height:1.7;
+  max-width:1200px;               /* evita líneas larguísimas */
+  margin-inline:auto;
+}
+
+/* Reforzamos contraste de textos dentro del manual */
+.manual p, .manual li, .manual td, .manual th, .manual small{ 
+  color:var(--text) !important;
+  opacity:1 !important;
+}
+
+/* Encabezados */
+.manual h1,h2,h3{color:var(--text);line-height:1.25;margin-top:1.1rem;}
+.manual h1{font-weight:800;font-size:clamp(1.6rem, 2.5vw + 1rem, 2.25rem);}
+.manual h2{font-weight:700;font-size:clamp(1.2rem, 1.5vw + .9rem, 1.5rem);}
+.manual h3{font-weight:700;font-size:1.1rem;}
+
+.manual #json-menu{
+  margin-top: .85rem;
+  margin-bottom: .6rem;
+  padding: 10px 13px;
+  border-radius: 11px;
+  border: 1px solid #c6dbef;
+  background: linear-gradient(100deg, #eef7ff 0%, #f6fbff 100%);
+}
+
+.manual .manual-index-wrap{
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 1px solid #d1e2f2;
+  background: #ffffff;
+  padding: 10px 11px;
+}
+
+.manual .manual-index-head{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.manual .manual-index-hint{
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: .8rem;
+  font-weight: 700;
+  color: #355875;
+}
+
+.manual .manual-index-toggle{
+  border: 1px solid #bfd9ee;
+  background: #f5faff;
+  color: #31567a;
+  border-radius: 8px;
+  font-size: .76rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  line-height: 1;
+}
+
+.manual .manual-index-toggle:hover{
+  background: #e8f3fd;
+}
+
+.manual .manual-index-grid{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.manual .manual-index-wrap.is-collapsed .manual-index-grid{
+  display: none;
+}
+
+.manual .manual-index-item{
+  margin: 0;
+  padding: 6px 9px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: .97rem;
+  line-height: 1.3;
+  transition: background .14s ease, border-color .14s ease;
+}
+
+.manual .manual-index-item.parrafo-2-tab{
+  margin-left: 0;
+  padding-left: 20px;
+  color: #1b3f63;
+}
+
+.manual .manual-index-item.parrafo-2-tab::before{
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  margin-right: 7px;
+  margin-left: -12px;
+  background: #8ab8dc;
+  vertical-align: middle;
+}
+
+.manual .manual-index-item.is-heading{
+  margin-top: 4px;
+  padding: 8px 9px;
+  border: 1px solid #d3e4f4;
+  background: #f7fbff;
+  font-weight: 700;
+}
+
+.manual .manual-index-item:hover{
+  border-color: #c8def2;
+  background: #f7fbff;
+}
+
+.manual .manual-index-item a{
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px dashed #8cb5d8;
+}
+
+.manual .manual-index-item a:hover{
+  border-bottom-color: #0d4f8a;
+}
+
+.manual .manual-index-item a.is-active{
+  color: #0f766e;
+  border-bottom-color: #0f766e;
+}
+
+/* Párrafos con sangría */
+.manual .parrafo-1-tab{margin-left:1.0rem;}
+.manual .parrafo-2-tab{margin-left:2.0rem;}
+.manual .parrafo-centrado{text-align:center;}
+.manual .dividir-palabra{overflow-wrap:anywhere; word-break:break-word;}
+
+/* Color en IDs/strong de secciones */
+.manual #json-menu strong,
+.manual [id^="rips-json-"] > strong{ color:var(--brand-700); }
+
+/* -------- Enlaces dentro del manual
+   (quitamos los pill/bolitas y dejamos link limpio) ---------- */
+.manual a{ 
+  color:var(--brand-700); 
+  text-underline-offset:3px;
+  text-decoration: underline;
+}
+.manual a:hover{ color:var(--brand); }
+.manual a:focus-visible{
+  outline:3px solid var(--focus);
+  outline-offset:2px;
+  border-radius:.375rem;
+}
+.manual .parrafo-1-tab > a,
+.manual .parrafo-2-tab > a,
+.manual [id^="rips-json-"] a{
+  padding:0; border:0; background:transparent; 
+  border-radius:0; text-decoration:underline;
+}
+/* Blindaje ante pseudo-elementos heredados que dibujaban círculos */
+.manual a::before, .manual a::after{ content:none !important; }
+
+/* =========================
+   TABLAS
+   ========================= */
+.manual .table-responsive,
+.manual .tabla-responsive{
+  margin:1rem 0;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:auto;
+  box-shadow:0 10px 20px rgba(111, 113, 117, 0.05);
+}
+
+.manual .table-responsive table,
+.manual .tabla-responsive table{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  min-width:760px;             /* permite scroll en móvil */
+  font-size:.975rem;
+}
+
+.manual .table-responsive thead th,
+.manual .tabla-responsive thead th{
+  position:sticky; top:0; z-index:1;
+  background:
+    linear-gradient(0deg,
+      color-mix(in srgb, var(--brand) 10%, var(--surface)),
+      color-mix(in srgb, var(--brand) 10%, var(--surface)));
+  color:var(--text);
+  font-weight:700;
+  text-align:left;
+  padding:.85rem 1rem;
+  border-bottom:1px solid var(--border);
+}
+
+.manual .table-responsive tbody td,
+.manual .tabla-responsive tbody td{
+  padding:.75rem 1rem;
+  border-bottom:1px solid var(--border);
+  vertical-align:top;
+  color:var(--text);
+}
+
+/* Zebra + hover agradable */
+.manual .table-responsive tbody tr:nth-child(odd) td,
+.manual .tabla-responsive tbody tr:nth-child(odd) td{
+  background:var(--stripe);
+}
+.manual .table-responsive tbody tr:hover td,
+.manual .tabla-responsive tbody tr:hover td{
+  background:color-mix(in srgb, var(--brand) 8%, var(--surface));
+}
+
+/* Bordes redondeados */
+.manual .table-responsive table thead tr:first-child th:first-child,
+.manual .tabla-responsive table thead tr:first-child th:first-child{border-top-left-radius:14px;}
+.manual .table-responsive table thead tr:first-child th:last-child,
+.manual .tabla-responsive table thead tr:first-child th:last-child{border-top-right-radius:14px;}
+.manual .table-responsive table tbody tr:last-child td:first-child,
+.manual .tabla-responsive table tbody tr:last-child td:first-child{border-bottom-left-radius:14px;}
+.manual .table-responsive table tbody tr:last-child td:last-child,
+.manual .tabla-responsive table tbody tr:last-child td:last-child{border-bottom-right-radius:14px;}
+
+.manual td.parrafo-centrado, .manual th.parrafo-centrado{text-align:center;}
+
+/* =========================
+   CÓDIGO
+   ========================= */
+.manual .contenedor-codigo{
+  margin:1rem 0;
+  border:1px solid var(--border);
+  border-radius:14px;
+  background:linear-gradient(180deg, color-mix(in srgb, var(--code-bg) 92%, #0000), var(--code-bg));
+  color:var(--code-fg);
+  padding:1rem 1.1rem;
+  overflow:auto;
+  box-shadow:0 10px 20px rgba(2,8,23,.10);
+}
+.manual .contenedor-codigo,
+.manual .contenedor-codigo p,
+.manual .contenedor-codigo code,
+.manual .contenedor-codigo pre{
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size:.95rem;
+  line-height:1.65;
+  white-space:pre-wrap;
+}
+.manual .contenedor-codigo p{margin:0;}
+.manual .contenedor-codigo .nivel-1{margin-left:1rem;}
+.manual .contenedor-codigo .nivel-2{margin-left:2rem;}
+.manual .contenedor-codigo .nivel-3{margin-left:3rem;}
+.manual .contenedor-codigo .nivel-4{margin-left:4rem;}
+.manual .contenedor-codigo .btn-copy{
+  position:sticky; top:.25rem; float:right;
+  margin:-.25rem -.25rem 0 0;
+  padding:.35rem .6rem;
+  background:color-mix(in srgb, var(--brand) 18%, var(--code-bg));
+  border:1px solid var(--brand-700);
+  color:#fff;
+  border-radius:8px;
+  font-size:.8rem; cursor:pointer;
+}
+.manual .contenedor-codigo .btn-copy:hover{background:var(--brand-700);}
+
+/* =========================
+   HR, badges, utilidades
+   ========================= */
+.manual hr{
+  border:0;
+  border-top:1px solid var(--border);
+  margin:1.25rem 0;
+}
+.manual small, .manual .nota, .manual .note{color:var(--text-muted);}
+
+.manual .badge{
+  display:inline-flex; align-items:center; gap:.35rem;
+  padding:.18rem .6rem; border-radius:9999px;
+  background:color-mix(in srgb, var(--brand) 12%, var(--surface));
+  border:1px solid var(--brand-600);
+  color:var(--brand-700);
+  font-weight:600; font-size:.75rem;
+}
+
+/* =========================
+   Accesibilidad
+   ========================= */
+.manual .skip-link{
+  position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden;
+}
+.manual .skip-link:focus{
+  left:1rem; top:1rem; width:auto; height:auto;
+  background:var(--surface); border:2px solid var(--focus);
+  padding:.5rem .75rem; border-radius:.5rem; z-index:50;
+}
+
+/* =========================
+   Impresión
+   ========================= */
+@media print{
+  .manual a{color:inherit; text-decoration:none;}
+  .manual .contenedor-codigo{background:#fff; color:#000; border-color:#ccc; box-shadow:none;}
+  .manual .table-responsive, .manual .tabla-responsive{box-shadow:none;}
+}
+
+.manual-go-top{
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #83b7dc;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #ffffff 0%, #eef7ff 100%);
+  color: #0f4c84;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 22px rgba(10, 52, 88, .16);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: all .2s ease;
+  z-index: 1100;
+}
+
+.manual-go-top.show{
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.manual-go-top:hover{
+  background: #0d76bf;
+  color: #fff;
+  border-color: #0d76bf;
+}
+
+@media (max-width: 767px){
+  .manual-top-banner{ padding: 12px; }
+  .manual-go-top{ right: 14px; bottom: 14px; width: 38px; height: 38px; }
+}
+
+@media (min-width: 992px){
+  .manual-top-banner{
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 10px 16px;
+  }
+  .manual-top-head{
+    margin-bottom: 0;
+  }
+  .manual-read-track{
+    grid-column: 1 / -1;
+  }
+}

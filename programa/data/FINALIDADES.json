@@ -1,0 +1,178 @@
+[
+  {
+    "codigo": "01",
+    "descripcion": "ATENCIÓN DEL PARTO (PUERPERIO)"
+  },
+  {
+    "codigo": "02",
+    "descripcion": "ATENCIÓN DEL RECIÉN NACIDO"
+  },
+  {
+    "codigo": "03",
+    "descripcion": "ATENCIÓN EN PLANIFICACIÓN FAMILIAR"
+  },
+  {
+    "codigo": "04",
+    "descripcion": "DETECCIÓN DE ALTERACIONES DE CRECIMIENTO Y DESARROLLO DEL MENOR DE DIEZ AÑOS"
+  },
+  {
+    "codigo": "05",
+    "descripcion": "DETECCIÓN DE ALTERACIÓN DEL DESARROLLO JOVEN"
+  },
+  {
+    "codigo": "06",
+    "descripcion": "DETECCIÓN DE ALTERACIONES DEL EMBARAZO"
+  },
+  {
+    "codigo": "07",
+    "descripcion": "DETECCIÓN DE ALTERACIONES DEL ADULTO"
+  },
+  {
+    "codigo": "08",
+    "descripcion": "DETECCIÓN DE ALTERACIONES DE AGUDEZA VISUAL"
+  },
+  {
+    "codigo": "09",
+    "descripcion": "DETECCIÓN DE ENFERMEDAD PROFESIONAL"
+  },
+  {
+    "codigo": "10",
+    "descripcion": "NO APLICA"
+  },
+  {
+    "codigo": "11",
+    "descripcion": "VALORACION INTEGRAL PARA LA PROMOCION Y MANTENIMIENTO"
+  },
+  {
+    "codigo": "12",
+    "descripcion": "DETECCION TEMPRANA DE ENFERMEDAD GENERAL"
+  },
+  {
+    "codigo": "13",
+    "descripcion": "DETECCION TEMPRANA DE ENFERMEDAD LABORAL"
+  },
+  {
+    "codigo": "14",
+    "descripcion": "PROTECCION ESPECIFICA"
+  },
+  {
+    "codigo": "15",
+    "descripcion": "DIAGNOSTICO"
+  },
+  {
+    "codigo": "16",
+    "descripcion": "TRATAMIENTO"
+  },
+  {
+    "codigo": "17",
+    "descripcion": "REHABILITACION"
+  },
+  {
+    "codigo": "18",
+    "descripcion": "PALIACION"
+  },
+  {
+    "codigo": "19",
+    "descripcion": "PLANIFICACION FAMILIAR Y ANTICONCEPCION"
+  },
+  {
+    "codigo": "20",
+    "descripcion": "PROMOCION Y APOYO A LA LACTANCIA MATERNA"
+  },
+  {
+    "codigo": "21",
+    "descripcion": "ATENCION BASICA DE ORIENTACION FAMILIAR"
+  },
+  {
+    "codigo": "22",
+    "descripcion": "ATENCION PARA EL CUIDADO PRECONCEPCIONAL"
+  },
+  {
+    "codigo": "23",
+    "descripcion": "ATENCION PARA EL CUIDADO PRENATAL"
+  },
+  {
+    "codigo": "24",
+    "descripcion": "INTERRUPCION VOLUNTARIA DEL EMBARAZO"
+  },
+  {
+    "codigo": "25",
+    "descripcion": "ATENCION DEL PARTO Y PUERPERIO"
+  },
+  {
+    "codigo": "26",
+    "descripcion": "ATENCION PARA EL CUIDADO DEL RECIEN NACIDO"
+  },
+  {
+    "codigo": "27",
+    "descripcion": "ATENCION PARA EL SEGUIMIENTO DEL RECIEN NACIDO"
+  },
+  {
+    "codigo": "28",
+    "descripcion": "PREPARACION PARA LA MATERNIDAD Y LA PATERNIDAD"
+  },
+  {
+    "codigo": "29",
+    "descripcion": "PROMOCION DE ACTIVIDAD FISICA"
+  },
+  {
+    "codigo": "30",
+    "descripcion": "PROMOCION DE LA CESACION DEL TABAQUISMO"
+  },
+  {
+    "codigo": "31",
+    "descripcion": "PREVENCION DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS"
+  },
+  {
+    "codigo": "32",
+    "descripcion": "PROMOCION DE LA ALIMENTACION SALUDABLE"
+  },
+  {
+    "codigo": "33",
+    "descripcion": "PROMOCION PARA EL EJERCICIO DE LOS DERECHOS SEXUALES Y DERECHOS REPRODUCTIVOS"
+  },
+  {
+    "codigo": "34",
+    "descripcion": "PROMOCION PARA EL DESARROLLO DE HABILIDADES PARA LA VIDA"
+  },
+  {
+    "codigo": "35",
+    "descripcion": "PROMOCION PARA LA CONSTRUCCION DE ESTRATEGIAS DE AFRONTAMIENTO FRENTE A SUCESOS VITALES"
+  },
+  {
+    "codigo": "36",
+    "descripcion": "PROMOCION DE LA SANA CONVIVENCIA Y EL TEJIDO SOCIAL"
+  },
+  {
+    "codigo": "37",
+    "descripcion": "PROMOCION DE UN AMBIENTE SEGURO Y DE CUIDADO Y PROTECCION DEL AMBIENTE"
+  },
+  {
+    "codigo": "38",
+    "descripcion": "PROMOCION DEL EMPODERAMIENTO PARA EL EJERCICIO DEL DERECHO A LA SALUD"
+  },
+  {
+    "codigo": "39",
+    "descripcion": "PROMOCION PARA LA ADOPCION DE PRACTICAS DE CRIANZA Y CUIDADO PARA LA SALUD"
+  },
+  {
+    "codigo": "38",
+    "descripcion": "PROMOCION DE LA CAPACIDAD DE LA AGENCIA Y CUIDADO DE LA SALUD"
+  },
+  {
+    "codigo": "41",
+    "descripcion": "DESARROLLO DE HABILIDADES COGNITIVAS"
+  },
+  {
+    "codigo": "42",
+    "descripcion": "INTERVENCION COLECTIVA"
+  },
+  {
+    "codigo": "43",
+    "descripcion": "MODIFICACION DE LA ESTETICA CORPORAL FINES ESTETICOS"
+  },
+  {
+    "codigo": "44",
+    "descripcion": "OTRA"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "numFactura": "AULA101",
+  "usuarios": [
+    {
+      "tipoUsuario": "01",
+      "servicios": {
+        "consultas": [
+          {
+            "codConsulta": "CONSULTA-AULA"
+          }
+        ]
+      }
+    }
+  ]
+}

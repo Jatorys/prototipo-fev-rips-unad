@@ -1,0 +1,178 @@
+[
+  {
+    "codigo": "1",
+    "descripcion": "Accidente de Trabajo"
+  },
+  {
+    "codigo": "2",
+    "descripcion": "Accidente de Tránsito"
+  },
+  {
+    "codigo": "3",
+    "descripcion": "Accidente Rábico"
+  },
+  {
+    "codigo": "4",
+    "descripcion": "Accidente Ofídico"
+  },
+  {
+    "codigo": "5",
+    "descripcion": "Otro Tipo de Accidente"
+  },
+  {
+    "codigo": "6",
+    "descripcion": "Evento Catastrófico"
+  },
+  {
+    "codigo": "7",
+    "descripcion": "Lesión por Agresión"
+  },
+  {
+    "codigo": "8",
+    "descripcion": "Lesión Auto Infligida"
+  },
+  {
+    "codigo": "9",
+    "descripcion": "Sospecha de Maltrato Físico"
+  },
+  {
+    "codigo": "10",
+    "descripcion": "Sospecha de Abuso Sexual"
+  },
+  {
+    "codigo": "11",
+    "descripcion": "Sospecha de Violencia Sexual"
+  },
+  {
+    "codigo": "12",
+    "descripcion": "Sospecha de Maltrato Emocional"
+  },
+  {
+    "codigo": "13",
+    "descripcion": "Enfermedad General"
+  },
+  {
+    "codigo": "14",
+    "descripcion": "Enfermedad Profesional"
+  },
+  {
+    "codigo": "15",
+    "descripcion": "Otra"
+  },
+  {
+    "codigo": "21",
+    "descripcion": "ACCIDENTE DE TRABAJO"
+  },
+  {
+    "codigo": "22",
+    "descripcion": "ACCIDENTE EN EL HOGAR"
+  },
+  {
+    "codigo": "23",
+    "descripcion": "ACCIDENTE DE TRANSITO DE ORIGEN COMUN"
+  },
+  {
+    "codigo": "24",
+    "descripcion": "ACCIDENTE DE TRANSITO DE ORIGEN LABORAL"
+  },
+  {
+    "codigo": "25",
+    "descripcion": "ACCIDENTE EN EL ENTORNO EDUCATIVO"
+  },
+  {
+    "codigo": "26",
+    "descripcion": "OTRO TIPO DE ACCIDENTE"
+  },
+  {
+    "codigo": "27",
+    "descripcion": "EVENTO CATASTROFICO DE ORIGEN NATURAL"
+  },
+  {
+    "codigo": "28",
+    "descripcion": "LESION POR AGRESION"
+  },
+  {
+    "codigo": "29",
+    "descripcion": "LESION AUTO INFLIGIDA"
+  },
+  {
+    "codigo": "30",
+    "descripcion": "SOSPECHA DE VIOLENCIA FISICA"
+  },
+  {
+    "codigo": "31",
+    "descripcion": "SOSPECHA DE VIOLENCIA PSICOLOGICA"
+  },
+  {
+    "codigo": "32",
+    "descripcion": "SOSPECHA DE VIOLENCIA SEXUAL"
+  },
+  {
+    "codigo": "33",
+    "descripcion": "SOSPECHA DE NEGLIGENCIA Y ABANDONO"
+  },
+  {
+    "codigo": "34",
+    "descripcion": "IVE RELACIONADO CON PELIGRO A LA SALUD O VIDA DE LA MUJER"
+  },
+  {
+    "codigo": "35",
+    "descripcion": "IVE POR MALFORMACION CONGENITA INCOMPATIBLE CON LA VIDA"
+  },
+  {
+    "codigo": "36",
+    "descripcion": "IVE POR VIOLENCIA SEXUAL, INCESTO O POR INSEMINACION ARTIFICIAL O TRANSFERENCIA DE OVULO FECUNDADO NO CONSENTIDA"
+  },
+  {
+    "codigo": "37",
+    "descripcion": "EVENTO ADVERSO EN SALUD"
+  },
+  {
+    "codigo": "38",
+    "descripcion": "ENFERMEDAD GENERAL"
+  },
+  {
+    "codigo": "39",
+    "descripcion": "ENFERMEDAD LABORAL"
+  },
+  {
+    "codigo": "38",
+    "descripcion": "PROMOCION Y MANTENIMIENTO DE LA SALUD ? INTERVENCIONES INDIVIDUALES"
+  },
+  {
+    "codigo": "41",
+    "descripcion": "INTERVENCION COLECTIVA"
+  },
+  {
+    "codigo": "42",
+    "descripcion": "ATENCION DE POBLACION MATERNO PERINATAL"
+  },
+  {
+    "codigo": "43",
+    "descripcion": "RIESGO AMBIENTAL"
+  },
+  {
+    "codigo": "44",
+    "descripcion": "OTROS EVENTOS CATASTROFICOS"
+  },
+  {
+    "codigo": "45",
+    "descripcion": "ACCIDENTE DE MINA ANTIPERSONAL ? MAP"
+  },
+  {
+    "codigo": "46",
+    "descripcion": "ACCIDENTE DE ARTEFACTO EXPLOSIVO IMPROVISADO ? AEI"
+  },
+  {
+    "codigo": "47",
+    "descripcion": "ACCIDENTE DE MUNICION SIN EXPLOTAR- MUSE"
+  },
+  {
+    "codigo": "48",
+    "descripcion": "OTRA VICTIMA DE CONFLICTO ARMADO COLOMBIANO"
+  },
+  {
+    "codigo": "49",
+    "descripcion": "IVE POR DECISION O MANIFESTACION DE VOLUNTAD DE LA PERSONA GESTANTE HASTA LA SEMANA 24 DE GESTACION"
+  }
+]

@@ -1,0 +1,489 @@
+﻿<!-- ==================== 01 BASE (Estructura inicial y Jinja) ==================== -->
+{% extends "layout.html" %}
+{% block content %}
+
+
+<!-- ==================== 02 STYLES (CSS interno) ==================== -->
+<style>
+.card-soft{border:0;border-radius:14px;box-shadow:0 8px 24px rgba(16,24,38,.06)}
+  .btn-pill{border-radius:999px}
+  .bg-success{background-color:#22c55e !important}
+  .bg-warning{background-color:#f59e0b !important}
+  .bg-danger{background-color:#ef4444 !important}
+  .mono{font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;}
+  .text-cuvpath{color:#db2777;}
+  mark.cuv-hl{ background:#fde68a; padding:0 2px; border-radius:2px }
+
+  /* ==== RIPS modal: rediseño visual ==== */
+  .modal-rips .modal-dialog{max-width:min(1000px,96vw)}
+  .modal-rips .modal-content{
+    border:1px solid #b9d0f0;border-radius:22px;overflow:hidden;
+    box-shadow:0 16px 42px rgba(30,74,136,.22);
+    background:linear-gradient(180deg,#f8fbff 0%,#eef5ff 100%)
+  }
+  .modal-rips .modal-header{
+    border-bottom:1px solid rgba(255,255,255,.28);
+    background:linear-gradient(92deg,#2f6ed8 0%,#4a8ee5 52%,#67aff9 100%) !important
+  }
+  .modal-rips .modal-title{
+    font-size:1.28rem;font-weight:700;letter-spacing:.2px
+  }
+  .modal-rips .modal-body{
+    background:
+      radial-gradient(120% 90% at 100% -10%,rgba(149,194,255,.30) 0%,rgba(149,194,255,0) 64%),
+      radial-gradient(120% 90% at 0% 110%,rgba(190,214,255,.25) 0%,rgba(190,214,255,0) 70%),
+      linear-gradient(180deg,#f8fbff 0%,#edf4ff 100%);
+    padding:.92rem
+  }
+  .modal-rips .modal-footer{
+    border-top:1px solid #e0ebfb;background:rgba(255,255,255,.65)
+  }
+  .rips-ui{display:grid;gap:.78rem}
+  .rips-info{
+    border:1px solid #c8daf4;background:linear-gradient(180deg,#f8fbff 0%,#eef4ff 100%);
+    border-radius:16px;padding:.72rem .86rem
+  }
+  .rips-info .small{color:#456793}
+  .rips-total-chip{
+    display:inline-flex;align-items:center;
+    border:1px solid #7fb6eb;border-radius:10px;
+    padding:.24rem .62rem;font-size:1.07rem;font-weight:700;
+    color:#fff;background:linear-gradient(92deg,#58b2e4 0%,#3f95e0 52%,#4d79df 100%);
+    box-shadow:0 6px 14px rgba(51,122,204,.24)
+  }
+  .rips-ac .accordion-item{
+    border:1px solid #cfddf3;border-radius:16px;overflow:hidden;background:#f7fbff
+  }
+  .rips-ac .accordion-button{
+    padding:.74rem .95rem;font-weight:700;background:#eaf2ff;color:#203b66
+  }
+  .rips-ac .accordion-button:not(.collapsed){
+    background:linear-gradient(180deg,#e1ecff 0%,#d8e5ff 100%);color:#16335b
+  }
+  .rips-ac .accordion-body{
+    padding:.72rem .8rem .82rem;background:linear-gradient(180deg,#f8fbff 0%,#f2f8ff 100%)
+  }
+  .rips-meta-list{
+    list-style:none;margin:0;padding:0;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:.42rem .46rem
+  }
+  .rips-meta-list li{
+    border:1px solid #d9e5f7;border-radius:12px;background:#fff;padding:.38rem .56rem;
+    font-size:.94rem;color:#122b48;line-height:1.26
+  }
+  .rips-meta-list .k{
+    display:block;font-size:.78rem;font-weight:700;color:#34567d;margin-bottom:.08rem
+  }
+  .rips-sec-item{border-radius:14px;overflow:hidden}
+  .rips-sec-btn{
+    font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:.65rem;
+    padding:.58rem .78rem !important
+  }
+  .rips-sec-left{display:inline-flex;align-items:center;gap:.5rem}
+  .rips-sec-icon{
+    width:1.65rem;height:1.65rem;display:inline-flex;align-items:center;justify-content:center;
+    border-radius:999px;border:1px solid rgba(71,99,152,.24);background:#fff;color:#33507b;
+    font-size:.74rem;font-weight:700
+  }
+  .rips-sec-icon-img{
+    width:1.02rem;height:1.02rem;display:block;object-fit:contain
+  }
+  .rips-sec-count{
+    border:1px solid #bdd4f2;border-radius:999px;background:#fff;color:#24446d;
+    padding:.08rem .46rem;font-size:.76rem;font-weight:700
+  }
+  .rips-sec-cons .rips-sec-icon{background:#eef7ff;color:#0b5ea8}
+  .rips-sec-proc .rips-sec-icon{background:#f1f8ff;color:#2f699e}
+  .rips-sec-med .rips-sec-icon{background:#f0f8ff;color:#245f95}
+  .rips-sec-otros .rips-sec-icon{background:#f4f9ff;color:#3b628a}
+  .rips-entry-list{display:grid;gap:.48rem}
+  .rips-entry{
+    border:1px solid #d8e6f8;border-radius:13px;background:#fff;padding:.54rem .62rem;
+    box-shadow:0 6px 14px rgba(31,73,129,.07)
+  }
+  .rips-entry-head{display:flex;justify-content:space-between;align-items:flex-start;gap:.46rem}
+  .rips-entry-main{font-size:1.08rem;line-height:1.26;color:#172f54}
+  .rips-entry-code{font-weight:800;color:#1a3b70}
+  .rips-entry-name{font-weight:500}
+  .rips-entry-date{
+    border:1px solid #a8caee;border-radius:999px;
+    background:linear-gradient(180deg,#f4faff 0%,#e7f3ff 100%);
+    padding:.15rem .55rem;font-size:.78rem;font-weight:700;white-space:nowrap;color:#1e4f85
+  }
+  .rips-entry-grid{
+    margin-top:.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.25rem .58rem
+  }
+  .rips-entry-row{font-size:.96rem;line-height:1.32;color:#17345e;overflow-wrap:anywhere}
+  .rips-entry-row .k{font-weight:800;color:#1f3f6f;margin-right:.23rem}
+  .rips-entry-foot{margin-top:.34rem;text-align:right}
+  .rips-entry-money{
+    display:inline-flex;align-items:center;border:1px solid #9fc1e9;border-radius:999px;
+    background:linear-gradient(180deg,#f5faff 0%,#e8f2ff 100%);
+    padding:.2rem .68rem;font-weight:800;color:#1c3f6f;font-size:1.03rem
+  }
+  .rips-section-pre{
+    border:1px solid #dde8f7;border-radius:10px;background:#fff;
+    padding:.62rem .68rem;line-height:1.42;white-space:pre-wrap
+  }
+  .rips-list{margin:0;padding-left:1rem}
+  .rips-list li{margin:.1rem 0}
+
+  /* ==== XML modal: vista resumida ==== */
+  .xml-ui{display:grid;gap:.7rem}
+  .xml-card{
+    border:1px solid #dbe7f5;border-radius:12px;background:linear-gradient(180deg,#f8fbff 0%,#f3f9ff 100%);
+    padding:.62rem .72rem
+  }
+  .xml-title{font-size:.82rem;color:#4b6381;margin-bottom:.35rem;font-weight:700}
+  .xml-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .xml-field{
+    border:1px solid #e2ebf8;border-radius:10px;background:#fff;padding:.45rem .55rem
+  }
+  .xml-field .k{font-size:.72rem;color:#64748b;margin-bottom:.1rem}
+  .xml-field .v{font-size:.9rem;color:#0f172a;font-weight:600;line-height:1.25}
+  .xml-pills{display:flex;flex-wrap:wrap;gap:.45rem}
+  .xml-pill{
+    border:1px solid #d6e3f4;border-radius:999px;background:#fff;padding:.22rem .58rem;font-size:.8rem;color:#1f3b61
+  }
+  .xml-total .v{font-size:1rem;font-weight:700;color:#0b4a8b}
+
+  /* ==== CUV modal: diseno mas claro ==== */
+  .modal-cuv .cuv-tabs{gap:.35rem;border-bottom:1px solid #e5edf7;padding-bottom:.35rem}
+  .modal-cuv .cuv-tabs .nav-link{
+    border:1px solid #d7e3f4;border-radius:999px;padding:.35rem .75rem;font-size:.86rem;color:#20426b
+  }
+  .modal-cuv .cuv-tabs .nav-link.active{
+    border-color:#8fb3db;background:#eaf3ff;color:#13355d;font-weight:700
+  }
+  .cuv-ui{display:grid;gap:.7rem}
+  .cuv-card{
+    border:1px solid #dbe7f5;border-radius:12px;background:linear-gradient(180deg,#f8fbff 0%,#f3f9ff 100%);
+    padding:.62rem .72rem
+  }
+  .cuv-title{font-size:.82rem;color:#4b6381;margin-bottom:.35rem;font-weight:700}
+  .cuv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .cuv-field{
+    border:1px solid #e2ebf8;border-radius:10px;background:#fff;padding:.45rem .55rem
+  }
+  .cuv-field .k{font-size:.72rem;color:#64748b;margin-bottom:.1rem}
+  .cuv-field .v{font-size:.9rem;color:#0f172a;font-weight:600;line-height:1.25;overflow-wrap:anywhere;word-break:break-word}
+  .cuv-state-ok{color:#166534}
+  .cuv-state-bad{color:#9f1239}
+  .cuv-chip-wrap{display:flex;flex-wrap:wrap;gap:.4rem}
+  .cuv-chip{
+    border:1px solid #d4e1f3;border-radius:999px;background:#fff;padding:.2rem .56rem;font-size:.79rem;color:#1f3b61
+  }
+  .cuv-notif-list{display:grid;gap:.45rem;max-height:48vh;overflow:auto}
+  .cuv-notif{
+    border:1px solid #dce8f7;border-radius:10px;background:#fff;padding:.52rem .6rem
+  }
+  .cuv-notif-top{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-bottom:.25rem}
+  .cuv-code-badge{
+    background:#ef4444;color:#fff;border-radius:999px;padding:.14rem .52rem;font-size:.73rem;font-weight:700
+  }
+  .cuv-src-badge{
+    border:1px solid #d6e3f4;background:#f8fbff;color:#20426b;border-radius:999px;padding:.12rem .48rem;font-size:.73rem
+  }
+  .cuv-path{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-size:.77rem;color:#334155;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:.2rem .42rem;display:inline-block}
+  .modal-cuv .cuv-codes-pane .accordion-item{
+    border:1px solid #dce8f7;border-radius:10px;overflow:hidden;margin-bottom:.5rem
+  }
+  .modal-cuv .cuv-codes-pane .accordion-button{
+    background:#f5f9ff;color:#17355d;font-weight:600
+  }
+  .modal-cuv .cuv-codes-pane .accordion-button:not(.collapsed){
+    background:#eaf3ff
+  }
+  .modal-cuv .cuv-codes-pane .accordion-body{background:#fbfdff}
+  .cuv-user-err{
+    border:1px solid #dce8f7;border-radius:10px;background:#fff;padding:.5rem .56rem;margin-bottom:.45rem
+  }
+  .cuv-user-err:last-child{margin-bottom:0}
+  .cuv-help{display:grid;gap:.28rem}
+  .cuv-help-row{
+    display:grid;
+    grid-template-columns:minmax(120px,150px) minmax(0,1fr);
+    gap:.35rem;
+    align-items:flex-start;
+    font-size:.84rem;
+  }
+  .cuv-help-k{font-weight:700;color:#1f3b61}
+  .cuv-help-v{color:#0f172a;line-height:1.35;overflow-wrap:anywhere;word-break:break-word}
+  @media (max-width: 768px){
+
+
+    .xml-grid{grid-template-columns:1fr}
+    .cuv-grid{grid-template-columns:1fr}
+    .cuv-help-row{grid-template-columns:1fr}
+    .rips-entry-grid{grid-template-columns:1fr}
+    .rips-entry-head{flex-direction:column;align-items:flex-start}
+    .rips-sec-btn{padding:.55rem .62rem !important}
+  }
+
+</style>
+
+
+<!-- ==================== 03 CONTENT (HTML principal: tablas, cards, etc.) ==================== -->
+<h3 class="mb-3">AUDITORIA RIPS JSON</h3>
+{% if session.get('usuario') == 'admin' %}
+<form id="frmCarpetaUsb" method="post" action="{{ url_for('elegir_carpeta_portable') }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+</form>
+{% endif %}
+
+<form id="frmValidador" class="row gy-2 gx-3 align-items-end mb-4"
+      method="GET" action="{{ url_for('informe_bp.informe_facturas') }}"
+      data-progress-url="{{ url_for('informe_bp.informe_progress') }}">
+
+  <div class="col-auto">
+    <label class="form-label">Meses (YYYYMM)</label>
+    <input type="text" class="form-control form-control-sm" name="months" value="{{ months_text }}">
+  </div>
+
+  <div class="col-auto d-flex gap-2">
+    {% if session.get('usuario') == 'admin' %}
+    <button type="submit" form="frmCarpetaUsb" class="btn btn-outline-primary btn-sm btn-pill">Elegir carpeta de facturas</button>
+    {% endif %}
+    <button id="btnProcesar" type="submit" name="run" value="1" class="btn btn-primary btn-sm btn-pill">
+      <span class="label">Procesar</span>
+      <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+    </button>
+    <a class="btn btn-outline-secondary btn-sm btn-pill" data-bs-toggle="collapse"
+       href="#opcionesAvanzadas" role="button" aria-expanded="false"
+       aria-controls="opcionesAvanzadas">Opciones avanzadas</a>
+  </div>
+
+  <div class="collapse mt-2" id="opcionesAvanzadas">
+    <div class="card card-body p-2 card-soft">
+      <label class="form-label small mb-1">Ruta base (UNC o local)</label>
+      <input type="text" class="form-control form-control-sm" readonly value="{{ base }}" aria-label="Carpeta de facturas seleccionada">
+      <div class="form-text">Si no necesitas cambiarla, deja este panel cerrado.</div>
+      <label class="form-check mt-2"><input class="form-check-input" type="checkbox" name="refresh" value="1"><span class="form-check-label">Volver a leer archivos de la carpeta (si hubo cambios)</span></label>
+    </div>
+  </div>
+</form>
+
+<div id="informe-load-status" class="alert alert-info" role="status" aria-live="polite" hidden>
+  <strong id="informe-load-phase">Preparando consulta…</strong>
+  <div class="progress my-2" style="height:8px"><div id="informe-load-bar" class="progress-bar" role="progressbar" aria-label="Progreso del informe" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" style="width:0%"></div></div>
+  <small>Puedes navegar a otro módulo mientras se procesan los archivos. Los resultados anteriores, si los hay, no corresponden a esta nueva consulta.</small>
+</div>
+
+{% with flashes = get_flashed_messages(with_categories=True) %}
+  {% if flashes %}
+    <div id="flash-container">
+      {% for cat, msg in flashes %}
+        {% set cls = 'info' if cat=='info' else 'danger' if cat=='danger' else 'success' if cat=='success' else 'warning' %}
+        <div class="alert alert-{{ cls }} alert-dismissible fade show py-2 card-soft my-2" role="alert">
+          {{ msg }}
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+{% endwith %}
+
+{% if rows and rows|length > 0 %}
+
+<nav aria-label="Paginación de facturas" class="d-flex flex-wrap align-items-center gap-2 mb-3">
+  <label for="pg_size">Facturas por página</label>
+  <select id="pg_size" class="form-select form-select-sm w-auto">
+    <option>50</option><option selected>100</option><option>200</option><option>500</option><option value="0">Todas</option>
+  </select>
+  <button type="button" id="pg_prev" class="btn btn-sm btn-outline-secondary">Anterior</button>
+  <span aria-live="polite">Página <b id="pg_cur">1</b> de <b id="pg_total">1</b></span>
+  <button type="button" id="pg_next" class="btn btn-sm btn-outline-secondary">Siguiente</button>
+</nav>
+
+<div class="table-responsive card-soft">
+  <table id="tabla-facturas" class="table table-striped table-hover align-middle mb-0">
+    <thead class="table-info sticky-top">
+      <tr>
+        <th>EPS</th>
+        <th>FACTURA</th>
+        <th>FECHA DE EMISION</th>
+        <th>XML</th>
+        <th>RIPS</th>
+        <th>CUV</th>
+        <th>TIPO</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for r in rows %}
+      {% set rowid = loop.index %}
+      <tr class="data-row">
+        <td class="fw-medium text-primary">{{ r.EPS }}</td>
+        <td class="fw-semibold">{{ r.FACTURA }}</td>
+        <td>{{ r.FECHA }}</td>
+
+        <td>
+          <button type="button" class="btn btn-outline-primary btn-sm btn-pill"
+                  data-bs-toggle="modal" data-bs-target="#xmlModal{{ rowid }}">Ver XML</button>
+          <div class="modal fade modal-xml" id="xmlModal{{ rowid }}" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-scrollable">
+              <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                  <h5 class="modal-title">XML - {{ r.FACTURA }}</h5>
+                  <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body"><pre class="mono small mb-0 d-none xml-raw">{{ r.XML }}</pre></div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary btn-pill" data-bs-dismiss="modal">Cerrar</button></div>
+              </div>
+            </div>
+          </div>
+        </td>
+
+        <td>
+          {% if (r.FACT_TIPO or '') == 'PARTICULAR' %}
+            <span class="text-muted">-</span>
+          {% else %}
+            <button type="button" class="btn btn-outline-primary btn-sm btn-pill"
+                    data-bs-toggle="modal" data-bs-target="#ripsModal{{ rowid }}">Ver RIPS</button>
+            <div class="modal fade modal-rips" id="ripsModal{{ rowid }}" tabindex="-1" aria-hidden="true">
+              <div class="modal-dialog modal-xl modal-dialog-scrollable">
+                <div class="modal-content">
+                  <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">RIPS - {{ r.FACTURA }}</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                  </div>
+                  <div class="modal-body">
+                    <pre class="mono small mb-0 d-none rips-raw">{{ r.RIPS | format_rips }}</pre>
+                  </div>
+                  <div class="modal-footer"><button type="button" class="btn btn-secondary btn-pill" data-bs-dismiss="modal">Cerrar</button></div>
+                </div>
+              </div>
+            </div>
+          {% endif %}
+        </td>
+
+        <td>
+          {% if (r.FACT_TIPO or '') == 'PARTICULAR' %}
+            <span class="text-muted">-</span>
+          {% else %}
+            <button type="button" class="btn btn-outline-primary btn-sm btn-pill"
+                    data-bs-toggle="modal" data-bs-target="#cuvModal{{ rowid }}">Ver CUV</button>
+            <div class="modal fade modal-cuv" id="cuvModal{{ rowid }}" tabindex="-1" aria-hidden="true">
+              <div class="modal-dialog modal-xl modal-dialog-scrollable">
+                <div class="modal-content">
+                  <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">CUV - {{ r.FACTURA }}</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                  </div>
+                  <div class="modal-body">
+                    <ul class="nav nav-tabs cuv-tabs" id="cuvTabs{{ rowid }}" role="tablist">
+                      <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="cuv-text-tab-{{ rowid }}" data-bs-toggle="tab"
+                                data-bs-target="#cuv-text-{{ rowid }}" type="button" role="tab">Texto CUV</button>
+                      </li>
+                      <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="cuv-codes-tab-{{ rowid }}" data-bs-toggle="tab"
+                                data-bs-target="#cuv-codes-{{ rowid }}" type="button" role="tab">
+                          Explicacion de codigos{% if r.CUV_CODES %} ({{ r.CUV_CODES|length }}){% endif %}
+                        </button>
+                      </li>
+                    </ul>
+
+                    <div class="tab-content pt-3 cuv-tab-content">
+                      <div class="tab-pane fade show active cuv-text-pane" id="cuv-text-{{ rowid }}" role="tabpanel">
+                        <pre class="mono small mb-0 d-none cuv-raw">{{ r.CUV }}</pre>
+                      </div>
+                      <div class="tab-pane fade cuv-codes-pane" id="cuv-codes-{{ rowid }}" role="tabpanel">
+                        {% if r.CUV_CODES and r.CUV_CODES|length > 0 %}
+                          <div class="accordion cuv-codes-acc" id="acc-codes-{{ rowid }}">
+                            {% for code in r.CUV_CODES %}
+                            <div class="accordion-item cuv-code-item">
+                              <h2 class="accordion-header" id="h-{{ rowid }}-{{ loop.index }}">
+                                <button class="accordion-button collapsed" type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#col-{{ rowid }}-{{ loop.index }}">
+                                  <span class="badge bg-danger me-2">{{ code.code }}</span>
+                                  {{ code.title or 'Sin descripcion' }}
+                                  <span class="ms-2 text-muted">x{{ code.count }}</span>
+                                </button>
+                              </h2>
+                              <div id="col-{{ rowid }}-{{ loop.index }}" class="accordion-collapse collapse"
+                                   data-bs-parent="#acc-codes-{{ rowid }}">
+                                <div class="accordion-body">
+                                  {% if code.ai %}
+                                    <p class="mb-1"><strong>Descripcion IA:</strong></p>
+                                    <div class="alert alert-info py-2" style="white-space: pre-wrap;">{{ code.ai }}</div>
+                                  {% endif %}
+                                  {% if code.examples and code.examples|length > 0 %}
+                                    <div class="mt-2">
+                                      <strong>Errores factura:</strong>
+                                      <ul class="small mb-0">
+                                        {% for ex in code.examples %}
+                                        <li class="mb-2">
+                                          {% if ex.fuente %}<span class="text-muted">{{ ex.fuente }}</span>{% endif %}
+                                          {% if ex.path %}<code class="ms-1">{{ ex.path }}</code>{% endif %}
+                                          {% if ex.obs %}<div class="text-muted">Obs: {{ ex.obs }}</div>{% endif %}
+                                          {% if ex.descripcion %}<div>Descripcion: {{ ex.descripcion }}</div>{% endif %}
+                                        </li>
+                                        {% endfor %}
+                                      </ul>
+                                    </div>
+                                  {% endif %}
+                                </div>
+                              </div>
+                            </div>
+                            {% endfor %}
+                          </div>
+                        {% else %}
+                          <div class="text-muted">Sin codigos para explicar o no se cargaron catalogos.</div>
+                        {% endif %}
+                      </div>
+                    </div>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-pill" data-bs-dismiss="modal">Cerrar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          {% endif %}
+        </td>
+
+<td>
+  <span class="badge
+    {% if (r.FACT_TIPO or '')=='COPAGOS' or r.COPAGO_FLAG %}bg-success
+    {% elif (r.FACT_TIPO or '')=='EVENTO' %}bg-dark
+    {% elif (r.FACT_TIPO or '')=='PARTICULAR' %}bg-warning text-dark
+    {% else %}bg-secondary{% endif %}">
+    {{ 'COPAGOS' if ((r.FACT_TIPO or '')=='COPAGOS' or r.COPAGO_FLAG) else r.FACT_TIPO }}
+  </span>
+
+  {% if (r.FACT_TIPO or '')=='COPAGOS' or r.COPAGO_FLAG %}
+    <small class="text-muted ms-1">({{ r.COPAGO_CNT }} usu. tipo 12)</small>
+  {% else %}
+    <small class="text-muted ms-1">({{ r.USUARIOS_CNT or 0 }} usu.)</small>
+  {% endif %} 
+</td>
+
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+{% else %}
+<p class="text-secondary">Ingresa el mes, luego presiona <b>Procesar</b>.</p>
+{% endif %}
+
+<!-- ==================== 04 SCRIPTS (JS al final del documento) ==================== -->
+{% endblock %}
+
+{% block scripts %}
+<script id="municipio-catalog" type="application/json">{{ municipio_catalog|default({}, true)|tojson }}</script>
+<script id="rows-json" type="application/json">
+  {{ (rows_json|default([], true)|tojson) }}
+</script>
+
+<script src="{{ url_for('static', filename='js/informe_carga.js', v='20261120-limpio') }}"></script>
+<script src="{{ url_for('static', filename='js/informe_facturas.js', v='20261120-limpio') }}"></script>
+
+{% endblock %}
+
+
+
+
+

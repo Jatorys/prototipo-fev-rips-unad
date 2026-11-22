@@ -1,0 +1,22 @@
+[
+  {
+    "codigo": "01",
+    "descripcion": "Consulta externa"
+  },
+  {
+    "codigo": "02",
+    "descripcion": "Apoyo diagnóstico y complementación terapéutica"
+  },
+  {
+    "codigo": "03",
+    "descripcion": "Internación"
+  },
+  {
+    "codigo": "04",
+    "descripcion": "Quirúrgico"
+  },
+  {
+    "codigo": "05",
+    "descripcion": "Atención inmediata"
+  }
+]

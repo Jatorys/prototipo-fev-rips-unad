@@ -1,0 +1,42 @@
+[
+  {
+    "codigo": "1",
+    "descripcion": "Contributivo cotizante"
+  },
+  {
+    "codigo": "2",
+    "descripcion": "Contributivo beneficiario"
+  },
+  {
+    "codigo": "3",
+    "descripcion": "Contributivo adicional"
+  },
+  {
+    "codigo": "4",
+    "descripcion": "Subsidiado"
+  },
+  {
+    "codigo": "5",
+    "descripcion": "No afiliado"
+  },
+  {
+    "codigo": "6",
+    "descripcion": "Especial o Excepcion cotizante"
+  },
+  {
+    "codigo": "7",
+    "descripcion": "Especial o Excepcion beneficiario"
+  },
+  {
+    "codigo": "8",
+    "descripcion": "Personas privadas de la libertad a cargo del Fondo Nacional de Salud"
+  },
+  {
+    "codigo": "9",
+    "descripcion": "Tomador / Amparado ARL"
+  },
+  {
+    "codigo": "10",
+    "descripcion": "Tomador / Amparado SOAT"
+  }
+]
