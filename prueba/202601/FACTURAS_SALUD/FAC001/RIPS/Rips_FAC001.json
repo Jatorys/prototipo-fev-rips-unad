@@ -1,0 +1,37 @@
+{
+  "numDocumentoIdObligado": "000000002",
+  "numFactura": "FAC001",
+  "tipoNota": null,
+  "numNota": null,
+  "usuarios": [
+    {
+      "tipoDocumentoIdentificacion": "CC",
+      "numDocumentoIdentificacion": "PERSONA-EJEMPLO-1",
+      "tipoUsuario": "01",
+      "consecutivo": 1,
+      "servicios": {
+        "consultas": [
+          {
+            "codConsulta": "CONSULTA-EJEMPLO",
+            "codPrestador": "PRESTADOR-EJEMPLO",
+            "numDocumentoIdentificacion": "PROFESIONAL-EJEMPLO",
+            "tipoDocumentoIdentificacion": "CC",
+            "vrServicio": 10000,
+            "fechaInicioAtencion": "2026-01-01 09:00",
+            "finalidadTecnologiaSalud": "15",
+            "consecutivo": 1,
+            "valorPagoModerador": 0
+          }
+        ],
+        "urgencias": [
+          {
+            "codPrestador": "PRESTADOR-EJEMPLO",
+            "fechaInicioAtencion": "2026-01-01 09:00",
+            "fechaEgreso": "2026-01-01 10:00",
+            "consecutivo": 1
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,32 +1,36 @@
 __pycache__/
-*.py[cod]
-.venv/
+*.pyc
+*.pyo
 .env
 .env.*
-runtime/
-programa/config/
-programa/logs/
-*.log
+*.local.json
+carpeta-usb.json
+config/
+logs/
 *.pid
+*.log
 *.lock
-FACTURACION/
-PRUEBA/
-*.zip
+*.key
+*.pem
 *.pdf
 *.docx
-*.pem
-*.key
-*.json
+FACTURACION/
 *.xml
-!programa/data/CAUSAEXTERNA.json
-!programa/data/CIE10.json
-!programa/data/CODIGOS.json
-!programa/data/CUPS.json
-!programa/data/FINALIDADES.json
-!programa/data/GRUPOSERVICIOS.json
-!programa/data/MUNICIPIO.json
-!programa/data/USUARIO.json
-!programa/data/ENTIDADES_NIT.json
-!ejemplo/CLASE/FACTURAS_SALUD/AULA101/adAULA101.xml
-!ejemplo/CLASE/FACTURAS_SALUD/AULA101/RIPS/ResultadosDoker_AULA101.json
-!ejemplo/CLASE/FACTURAS_SALUD/AULA101/RIPS/Rips_AULA101.json
+*.json
+*.zip
+!Prototipo FEV-RIPS USB/runtime/python313.zip
+!Prototipo FEV-RIPS USB/programa/data/CAUSAEXTERNA.json
+!Prototipo FEV-RIPS USB/programa/data/CIE10.json
+!Prototipo FEV-RIPS USB/programa/data/CODIGOS.json
+!Prototipo FEV-RIPS USB/programa/data/CUPS.json
+!Prototipo FEV-RIPS USB/programa/data/FINALIDADES.json
+!Prototipo FEV-RIPS USB/programa/data/GRUPOSERVICIOS.json
+!Prototipo FEV-RIPS USB/programa/data/MUNICIPIO.json
+!Prototipo FEV-RIPS USB/programa/data/NIT.json
+!Prototipo FEV-RIPS USB/programa/data/USUARIO.json
+!prueba/202601/FACTURAS_SALUD/FAC001/adFAC001.xml
+!prueba/202601/FACTURAS_SALUD/FAC001/RIPS/ResultadosDoker_FAC001.json
+!prueba/202601/FACTURAS_SALUD/FAC001/RIPS/Rips_FAC001.json
+!prueba/202601/FACTURAS_SALUD/FAC002/adFAC002.xml
+!prueba/202601/FACTURAS_SALUD/FAC002/RIPS/ResultadosDoker_FAC002.json
+!prueba/202601/FACTURAS_SALUD/FAC002/RIPS/Rips_FAC002.json

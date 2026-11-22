@@ -1,0 +1,32 @@
+{
+  "NumFactura": "FAC001",
+  "Ambiente": "Ejercicio académico",
+  "ModalidadPago": "Pago por evento",
+  "ResultState": true,
+  "ResultadosValidacion": [
+    {
+      "Clase": "NOTIFICACION",
+      "Codigo": "RVC017",
+      "Fuente": "RIPS",
+      "PathFuente": "usuarios[0].servicios.consulta[0].codConsulta",
+      "Descripcion": "El código CUPS informado no corresponde a un CUPS para la cobertura o plan de beneficios informada en la factura electrónica de venta.",
+      "Observaciones": "Ejemplo didáctico. Los datos del caso se sustituyeron para su publicación."
+    },
+    {
+      "Clase": "NOTIFICACION",
+      "Codigo": "RVC019",
+      "Fuente": "RIPS",
+      "PathFuente": "usuarios[0].servicios.consulta[0].codConsulta",
+      "Descripcion": "El código CUPS informado no corresponde a un código relacionado con el código de la Clasificación Internacional de Enfermedades — CIE.",
+      "Observaciones": "Ejemplo didáctico. Los datos del caso se sustituyeron para su publicación."
+    },
+    {
+      "Clase": "NOTIFICACION",
+      "Codigo": "RVC059",
+      "Fuente": "RIPS",
+      "PathFuente": "usuarios[0].servicios.consulta[0].codConsulta",
+      "Descripcion": "El código CUPS informado no se encuentra relacionado según el grupo de servicio",
+      "Observaciones": "Ejemplo didáctico. Los datos del caso se sustituyeron para su publicación."
+    }
+  ]
+}

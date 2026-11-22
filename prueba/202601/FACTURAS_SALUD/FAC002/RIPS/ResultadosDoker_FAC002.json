@@ -1,0 +1,48 @@
+{
+  "NumFactura": "FAC002",
+  "Ambiente": "Ejercicio académico",
+  "ModalidadPago": "Pago por evento",
+  "ResultState": true,
+  "ResultadosValidacion": [
+    {
+      "Clase": "NOTIFICACION",
+      "Codigo": "FED137",
+      "Fuente": "FEV",
+      "PathFuente": "",
+      "Descripcion": "Notificación de la factura de ejemplo.",
+      "Observaciones": "Ejemplo didáctico. Los datos del caso se sustituyeron para su publicación."
+    },
+    {
+      "Clase": "NOTIFICACION",
+      "Codigo": "RVC017",
+      "Fuente": "RIPS",
+      "PathFuente": "usuarios[0].servicios.procedimiento[0].codProcedimiento",
+      "Descripcion": "El código CUPS informado no corresponde a un CUPS para la cobertura o plan de beneficios informada en la factura electrónica de venta.",
+      "Observaciones": "Ejemplo didáctico. Los datos del caso se sustituyeron para su publicación."
+    },
+    {
+      "Clase": "NOTIFICACION",
+      "Codigo": "RVC019",
+      "Fuente": "RIPS",
+      "PathFuente": "usuarios[0].servicios.procedimiento[0].codProcedimiento",
+      "Descripcion": "El código CUPS informado no corresponde a un código relacionado con el código de la Clasificación Internacional de Enfermedades — CIE.",
+      "Observaciones": "Ejemplo didáctico. Los datos del caso se sustituyeron para su publicación."
+    },
+    {
+      "Clase": "NOTIFICACION",
+      "Codigo": "RVC051",
+      "Fuente": "RIPS",
+      "PathFuente": "usuarios[0].servicios.procedimiento[0].finalidadTecnologiaSalud",
+      "Descripcion": "Tenga en cuenta que la finalidad informada no corresponde al sexo o la edad del paciente.",
+      "Observaciones": "Ejemplo didáctico. Los datos del caso se sustituyeron para su publicación."
+    },
+    {
+      "Clase": "NOTIFICACION",
+      "Codigo": "RVC059",
+      "Fuente": "RIPS",
+      "PathFuente": "usuarios[0].servicios.procedimiento[0].codProcedimiento",
+      "Descripcion": "El código CUPS informado no se encuentra relacionado según el grupo de servicio",
+      "Observaciones": "Ejemplo didáctico. Los datos del caso se sustituyeron para su publicación."
+    }
+  ]
+}

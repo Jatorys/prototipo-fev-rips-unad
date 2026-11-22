@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<AttachedDocument xmlns="urn:oasis:names:specification:ubl:schema:xsd:AttachedDocument-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:ParentDocumentID>FAC001</cbc:ParentDocumentID>
+  <cac:Attachment>
+    <cac:ExternalReference>
+      <cbc:Description><![CDATA[<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"><cbc:ID>FAC001</cbc:ID><cbc:IssueDate>2026-01-01</cbc:IssueDate><cbc:Note>Copia didáctica de pago por evento con datos de ejemplo.</cbc:Note><cbc:DocumentCurrencyCode>COP</cbc:DocumentCurrencyCode><cac:AccountingSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>000000002</cbc:ID></cac:PartyIdentification><cac:PartyName><cbc:Name>Prestador de ejemplo</cbc:Name></cac:PartyName></cac:Party></cac:AccountingSupplierParty><cac:AccountingCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>000000001</cbc:ID></cac:PartyIdentification><cac:PartyName><cbc:Name>Pagador de ejemplo</cbc:Name></cac:PartyName></cac:Party></cac:AccountingCustomerParty><cac:LegalMonetaryTotal><cbc:PayableAmount currencyID="COP">10000</cbc:PayableAmount></cac:LegalMonetaryTotal><cac:InvoiceLine><cbc:ID>1</cbc:ID><cbc:InvoicedQuantity>1</cbc:InvoicedQuantity><cbc:LineExtensionAmount currencyID="COP">10000</cbc:LineExtensionAmount><cac:Item><cbc:Description>Servicio de ejemplo</cbc:Description></cac:Item></cac:InvoiceLine></Invoice>]]></cbc:Description>
+    </cac:ExternalReference>
+  </cac:Attachment>
+</AttachedDocument>
