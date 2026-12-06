@@ -1,0 +1,112 @@
+/* ========= VARIABLES Y BASE ========= */
+:root {
+  --azul1: #33c7e6;
+  --azul2: #0074e8;
+  --azul3: #2e3760;
+  --azul4: #349cf4;
+  --azul4-dark: #217bd0;
+  --azul-btn: #33aaff;
+  --gris-fondo: #f6f8fa;
+  --gris-caja: #f5f8fa;
+  --negro: #181d2b;
+}
+
+body {
+  background-color: var(--gris-fondo);
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+body.login-bg {
+    background: linear-gradient(120deg, #deeef7 0%, #c9e9fc 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    max-width: 390px;
+    margin: auto;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+    background: #fff;
+    padding: 2rem 2.5rem 2.5rem 2.5rem;
+    border: 1px solid #e3e3e3;
+}
+
+.login-card img {
+    width: 90px;
+    margin-bottom: 1rem;
+}
+
+.login-card .form-control {
+    border-radius: 1rem;
+}
+
+.login-card .btn {
+    border-radius: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.login-title {
+    font-weight: 700;
+    color: #1766a7;
+}
+
+.login-subtitle {
+    color: #495057;
+}
+/* Monoespaciado para los pre */
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  white-space: pre-wrap;
+}
+
+/* Fondo suave */
+body {
+  background: #f4fbff; /* azul muy claro */
+}
+
+/* Cabecera de tabla fija y clara */
+.table thead.sticky-top th {
+  top: 0;
+  background: #e7f5ff; /* celeste */
+  color: #0b4f6c;      /* azul hospital */
+  border-bottom: 2px solid #b6e0fe;
+  z-index: 2;
+}
+
+/* Borde y sombra suave a la tabla */
+.table {
+  background: #ffffff;
+}
+.table-responsive {
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(16, 24, 38, 0.08);
+}
+
+/* Botones outline primarios */
+.btn-outline-primary {
+  border-color: #0ea5e9;
+  color: #0ea5e9;
+}
+.btn-outline-primary:hover {
+  background: #0ea5e9;
+  color: #fff;
+}
+
+/* Encabezados de modales */
+.modal-header.bg-primary {
+  background: #0ea5e9 !important;
+}
+@media (min-width: 1200px) {
+  .modal-cuv .modal-dialog {
+    max-width: 100vw; /* usa 90% del ancho de la ventana */
+  }
+}
+.semaforo-dot{
+  display:inline-block;width:14px;height:14px;border-radius:50%;
+  box-shadow: inset 0 0 0 2px #fff, 0 0 0 1px rgba(0,0,0,.15);
+  vertical-align:middle;
+}

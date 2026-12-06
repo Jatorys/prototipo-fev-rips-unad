@@ -1,0 +1,8 @@
+FEVRIPSUNAD USB para Windows 10 y 11 de 64 bits
+
+1. Extraiga todo el ZIP en una carpeta con permiso de escritura.
+2. Abra INICIAR.cmd. En el primer inicio, cree una contraseña de al menos 12 caracteres para el usuario admin. Mantenga abierta la ventana del programa.
+3. Si el navegador no se abre automáticamente, visite http://127.0.0.4:8084/ en este equipo.
+4. Para usar las dos facturas incluidas, abra Opciones avanzadas > Elegir carpeta de facturas. Seleccione la carpeta prueba que está junto a FEVRIPSUNAD USB. Escriba 202601 en Meses y pulse Procesar.
+5. En cada fila puede consultar el XML, el RIPS y el CUV. En las opciones del informe puede consultar los resúmenes y descargar los CUPS de consultas y procedimientos en Excel.
+6. Pulse Ctrl+C en la ventana del programa para cerrar el servidor. CAMBIAR CLAVE.cmd permite actualizar la contraseña local con el programa cerrado.

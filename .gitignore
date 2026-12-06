@@ -18,16 +18,16 @@ FACTURACION/
 *.xml
 *.json
 *.zip
-!Prototipo FEV-RIPS USB/runtime/python313.zip
-!Prototipo FEV-RIPS USB/programa/data/CAUSAEXTERNA.json
-!Prototipo FEV-RIPS USB/programa/data/CIE10.json
-!Prototipo FEV-RIPS USB/programa/data/CODIGOS.json
-!Prototipo FEV-RIPS USB/programa/data/CUPS.json
-!Prototipo FEV-RIPS USB/programa/data/FINALIDADES.json
-!Prototipo FEV-RIPS USB/programa/data/GRUPOSERVICIOS.json
-!Prototipo FEV-RIPS USB/programa/data/MUNICIPIO.json
-!Prototipo FEV-RIPS USB/programa/data/NIT.json
-!Prototipo FEV-RIPS USB/programa/data/USUARIO.json
+!FEVRIPSUNAD USB/runtime/python313.zip
+!FEVRIPSUNAD USB/programa/data/CAUSAEXTERNA.json
+!FEVRIPSUNAD USB/programa/data/CIE10.json
+!FEVRIPSUNAD USB/programa/data/CODIGOS.json
+!FEVRIPSUNAD USB/programa/data/CUPS.json
+!FEVRIPSUNAD USB/programa/data/FINALIDADES.json
+!FEVRIPSUNAD USB/programa/data/GRUPOSERVICIOS.json
+!FEVRIPSUNAD USB/programa/data/MUNICIPIO.json
+!FEVRIPSUNAD USB/programa/data/NIT.json
+!FEVRIPSUNAD USB/programa/data/USUARIO.json
 !prueba/202601/FACTURAS_SALUD/FAC001/adFAC001.xml
 !prueba/202601/FACTURAS_SALUD/FAC001/RIPS/ResultadosDoker_FAC001.json
 !prueba/202601/FACTURAS_SALUD/FAC001/RIPS/Rips_FAC001.json

@@ -1,21 +1,18 @@
-# Prototipo FEV-RIPS USB
+# FEVRIPSUNAD USB · Prototipo final
 
-Esta entrega contiene el prototipo portátil de Windows y dos facturas de ejemplo para la sustentación de Ingeniería de Sistemas de la UNAD. El intérprete de Python y las bibliotecas se incluyen en la carpeta del programa.
+Proyecto aplicado de Ingeniería de Sistemas de la UNAD, Campoalegre, Huila. El prototipo permite consultar la factura electrónica, el RIPS y la respuesta de validación desde una misma fila. Esta versión incorpora filtros del listado, resúmenes y exportaciones de CUPS de consultas y procedimientos a Excel.
 
-## Abrir el prototipo
+**[Descargar el prototipo final para Windows x64](https://github.com/Jatorys/prototipo-fev-rips-unad/releases/download/prototipo-final-2026/FEVRIPSUNAD_USB_final.zip)**
 
-1. Descargue [el paquete completo](https://github.com/Jatorys/prototipo-fev-rips-unad/archive/refs/heads/main.zip) y extraiga el ZIP en una carpeta con permiso de escritura.
-2. Abra **Prototipo FEV-RIPS USB** y haga doble clic en **INICIAR.cmd**. En el primer inicio, cree una contraseña propia para el usuario **admin**. Mantenga abierta la ventana de inicio mientras usa el programa.
-3. Inicie sesión en el navegador. En **Elegir carpeta de facturas**, seleccione la carpeta **prueba** que se extrajo junto a **Prototipo FEV-RIPS USB**.
-4. En **Meses**, escriba **202601** y pulse **Procesar**. Aparecerán dos filas de pago por evento. En cada una puede abrir **Ver XML**, **Ver RIPS** y **Ver CUV**.
+## Probar las dos facturas de ejemplo
 
-## Facturas de ejemplo
+1. Extraiga todo el ZIP. Abra **FEVRIPSUNAD USB** y ejecute **INICIAR.cmd**. La primera vez se le pedirá crear una contraseña para **admin**.
+2. Inicie sesión. En **Opciones avanzadas**, pulse **Elegir carpeta de facturas** y seleccione **prueba**, la carpeta ubicada al lado de **FEVRIPSUNAD USB**.
+3. Escriba **202601** en **Meses** y pulse **Procesar**. Para **FAC001**, abra **Ver CUV** y consulte **RVC017**. Para **FAC002**, abra **Ver CUV** y consulte **RVC059**.
+4. Para consultar los archivos de origen utilice **Ver XML** y **Ver RIPS**. Los resúmenes de CUPS del informe ofrecen las descargas de consultas y procedimientos.
 
-| Factura | Qué se puede revisar |
-| --- | --- |
-| FAC001 | Respuesta de una factura con consulta y urgencias. En **Ver CUV**, el código RVC017 señala el campo de la consulta. |
-| FAC002 | Respuesta de una factura con procedimiento. En **Ver CUV**, el código RVC059 señala el campo del procedimiento. |
+El programa se ejecuta en el equipo y abre el navegador en [la dirección local del prototipo](http://127.0.0.4:8084/). El paquete incluye el intérprete de Python y las bibliotecas. Mantenga abierta la ventana de inicio mientras lo usa.
 
-Las dos copias proceden de facturas distintas del lote académico. Conservan los tipos de servicio, los códigos de notificación y las rutas observadas. Para compartirlas se sustituyeron los identificadores y valores individuales, y se retiraron las firmas y documentos electrónicos originales. Los ejemplos son de uso didáctico.
+Las dos facturas se adaptaron para uso académico. Los identificadores y valores individuales fueron sustituidos. El lote operativo y las credenciales se conservan fuera de la entrega pública.
 
-[Carpeta del programa](Prototipo%20FEV-RIPS%20USB/) · [Código fuente](Prototipo%20FEV-RIPS%20USB/programa/) · [Dos facturas de ejemplo](prueba/202601/FACTURAS_SALUD/)
+[Código del programa](FEVRIPSUNAD%20USB/programa/) · [Carpeta de ejemplos](prueba/202601/FACTURAS_SALUD/)

@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block title %}{{ status_code }} | FEVRIPSUNAD{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+  <div class="alert alert-danger shadow-sm" role="alert">
+    <h1 class="h4 mb-2">{{ title }}</h1>
+    <p class="mb-3">{{ message }}</p>
+    <a class="btn btn-outline-danger" href="{{ url_for('home') if session.get('usuario') else url_for('login') }}">
+      Volver a FEVRIPSUNAD
+    </a>
+  </div>
+</div>
+{% endblock %}

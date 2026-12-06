@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <meta name="theme-color" content="#142c43">
+  <title>{% block title %}Validador de facturas | FEVRIPSUNAD{% endblock %}</title>
+  <link href="{{ url_for('static', filename='vendor/bootstrap-5.3.2/bootstrap.min.css') }}" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/fevripsunad-ui.css') }}">
+</head>
+{% set ep = request.endpoint or '' %}
+{% macro nav_link(endpoint, label, symbol) -%}
+<a class="nav-link {% if ep == endpoint %}active{% endif %}" href="{{ url_for(endpoint) }}"{% if ep == endpoint %} aria-current="page"{% endif %}>
+  <span class="fl-nav-symbol" aria-hidden="true">{{ symbol }}</span><span>{{ label }}</span>
+</a>
+{%- endmacro %}
+<body class="fevripsunad-app">
+  <a class="fl-skip" href="#main-content">Saltar al contenido</a>
+  <div class="fl-app">
+    <aside id="sidebar" aria-label="Navegación principal">
+      <a class="fl-brand" href="{{ url_for('home') }}">
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="" width="44" height="44">
+        <span><strong>Sistema FEVRIPS</strong><small>FEVRIPSUNAD · USB</small></span>
+      </a>
+      <button class="fl-menu-close" type="button" aria-label="Cerrar menú">×</button>
+      <nav class="fl-nav">
+        {{ nav_link('informe_bp.informe_facturas', 'Validador de facturas', '✓') }}
+      </nav>
+      {% if session.get('usuario') %}
+      <div class="fl-account">
+        <span class="fl-avatar" aria-hidden="true">{{ session['usuario'][:1]|upper }}</span>
+        <div><strong>{{ session['usuario']|capitalize }}</strong><small>Sesión activa</small></div>
+        <form method="post" action="{{ url_for('logout') }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <button type="submit" class="fl-logout" title="Cerrar sesión" aria-label="Cerrar sesión">↪</button>
+        </form>
+      </div>
+      {% endif %}
+    </aside>
+    <button class="fl-backdrop" type="button" aria-label="Cerrar menú" tabindex="-1" hidden></button>
+    <div class="fl-main">
+      <header class="fl-topbar">
+        <button id="fl-menu-toggle" class="fl-menu-toggle" type="button" aria-label="Alternar menú de navegación" aria-controls="sidebar" aria-expanded="true">☰</button>
+        <div class="fl-breadcrumb"><span>FEVRIPSUNAD</span><span aria-hidden="true">/</span><strong>{{ 'Validador de facturas' if ep == 'informe_bp.informe_facturas' else 'Acceso' }}</strong></div>
+      </header>
+      <main id="main-content" class="fl-content" tabindex="-1">{% block content %}{% endblock %}</main>
+      <footer class="fl-footer">FEVRIPSUNAD · Validador de facturas</footer>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='vendor/bootstrap-5.3.2/bootstrap.bundle.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/fevripsunad-ui.js') }}"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.bootstrap) document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) { new bootstrap.Tooltip(el); });
+    });
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
